@@ -39,6 +39,17 @@ This is not legal or tax advice. Rules follow where the *customers* are, not onl
 - **US copyright:** prompts alone are not enough for protection; human contributions can be. [Copyright Office](https://www.copyright.gov/ai/)
 - US state chatbot laws were not checked.
 
+## AI crawlers and `robots.txt`
+
+Search and training use different names, so a site can allow one and refuse the other. This is the owner's decision. `robots.txt` is a request, not a lock.
+
+| Company | Being found in its answers | Training | Notes |
+| --- | --- | --- | --- |
+| [OpenAI](https://developers.openai.com/api/docs/bots) | `OAI-SearchBot` | `GPTBot` | Changes take about 24 hours |
+| [Anthropic](https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler) | `Claude-SearchBot`, `Claude-User` | `ClaudeBot` | |
+| [Perplexity](https://docs.perplexity.ai/guides/bots) | `PerplexityBot` | | `Perplexity-User` generally ignores `robots.txt` |
+| [Google](https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers) | `Googlebot` | `Google-Extended` | The second is only a name in `robots.txt`, not a crawler, and does not affect Search |
+
 ## Email senders
 
 - Gmail: over 5,000 messages a day needs SPF, DKIM, DMARC and one-click unsubscribe; spam rate below 0.3%. [Google](https://support.google.com/a/answer/81126) Yahoo is similar. Microsoft requires the same sign-in records above 5,000 a day †.
@@ -54,6 +65,7 @@ This is not legal or tax advice. Rules follow where the *customers* are, not onl
 - **Node.js:** 26 is Active LTS. 24 is in maintenance until April 2028 and 22 until April 2027. 20 is no longer supported. [Schedule](https://github.com/nodejs/Release)
 - **Expo:** SDK 58 with React Native 0.88 is stable. Use the React Native version the SDK names, not the newest. [Changelog](https://expo.dev/changelog)
 - **Front end:** React 19.3, Next.js 16.5, Astro 7.5, Vite 8.4, Tailwind CSS 4.3, TypeScript 7.1, React Router 8.5. Run `npm view <package> version` for the latest.
+- **Next.js security:** use at least 16.5.2, or 15.5.31 on version 15 (fixes published 15 December 2026). Critical flaws were fixed in 16.4.1 and 15.5.28. [Notices](https://github.com/vercel/next.js/security/advisories)
 - **Back end:** Express 5.3, Fastify 5.12, Prisma 8.0. PostgreSQL 19 came out on 19 November 2026; each major version is supported for five years. [Policy](https://www.postgresql.org/support/versioning/)
 - **AWS free plan:** new customers get up to $200 in credits over 6 months. [AWS](https://aws.amazon.com/free/)
 - **HTTPS certificates:** at most 200 days now, 100 from 15 March 2027, 47 from 15 March 2029. Automate renewal. [CA/B Forum](https://cabforum.org/working-groups/server/baseline-requirements/requirements/)

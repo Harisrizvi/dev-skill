@@ -61,6 +61,7 @@ For selling, payments and bookings read `growth-commerce.md`. For building and s
 - Fix the interface before adding a tutorial. Swipe-through intro cards did not improve performance. Help people in the moment instead. **(source)**
 - Empty states explain what goes there and offer the first action. Never show "no records" while still loading. **(source)**
 - Preview, edit and undo beat confirmation boxes. Keep confirmation for things that cannot be undone.
+- Loading, failure and too-late states are designed with the main screen, not left to the end. The full table is in `quality.md` section 2.
 
 ## 6. Honest design
 

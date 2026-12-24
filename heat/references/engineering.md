@@ -41,7 +41,7 @@ Contents: 1 Architecture · 2 APIs and webhooks · 3 Access and login · 4 Web s
 - **Packages:** lockfile, `npm ci`, install scripts blocked by default, and a short wait before taking brand-new versions, except urgent security fixes. Check a package is real, maintained and suitably licensed.
 - **Leaked key:** revoke, replace, remove, investigate, in that order. Deleting it from Git does not fix it. Anything in a web bundle or mobile app is public.
 - **Uploads:** allow listed types, check real content, limit size, rename, store outside the web root, serve from a separate domain.
-- Limit costly actions (SMS, email, AI calls, exports) per user as well as per IP. Protect sign-up, coupons and checkout as whole flows.
+- Limit costly actions (SMS, email, AI calls, exports) per user as well as per IP. Many people share one address (schools, offices, phone networks), so general limits count pages, not images and styles. Protect sign-up, coupons and checkout as whole flows.
 - Publish `security.txt` with a contact someone reads.
 - **Payments:** use the provider's hosted page or fields. Never handle or log card numbers. Keep ads, chat and test scripts off payment pages. Calculate the amount on the server.
 
@@ -55,10 +55,11 @@ Contents: 1 Architecture · 2 APIs and webhooks · 3 Access and login · 4 Web s
 
 ## 6. Releases and data changes
 
-- Ship small changes through the same automated checks each time. Keep "deployed" separate from "switched on" with feature flags, and remove old flags.
+- Ship small changes through the same automated checks each time. Keep "deployed" separate from "switched on" with feature flags. Give each flag one purpose, an owner and a removal date when it is made, and test the site with it on and off.
 - Decide how to undo a change before making it. Roll code back; move the database forward.
 - **Change a live database in steps:** add the new column or table → write both → fill old rows in batches → switch reading → stop old writes → remove in a later release. Never rename or drop in the same release that stops using it.
 - Watch errors and key actions after each release.
+- **Risky release:** give it to a small share first, beside an unchanged group of the same size, with the pass and stop figures written beforehand. One change at a time. Settings changes need the same care as code; they cause many outages.
 - Useful measures (DORA, now five): lead time, deployment frequency, failed-deployment recovery time, change fail rate, rework rate. Learn from them; do not rank people by them.
 
 ## 7. Moving a site
@@ -74,9 +75,11 @@ Contents: 1 Architecture · 2 APIs and webhooks · 3 Access and login · 4 Web s
 
 - Agree two numbers with the owner: how much data may be lost (RPO) and how long it may be down (RTO). They decide backup frequency and cost.
 - Keep several copies, at least one offline or beyond the reach of production logins. An untested backup is a hope: do a timed restore before launch and every quarter.
+- At least one copy that production logins cannot delete or change, in a separate account. Copies to another server are not backups: they copy the mistake too.
 - Watch from outside (is it up, can someone check out?) as well as inside (errors, slow requests, queues).
 - Alert on what users feel, and only when someone must act. Every alert has an owner and a first step.
-- Set a target for important journeys, and agree what happens when it is missed, such as pausing features to fix reliability.
+- **Reliability target (SLO):** good events divided by all valid events for a journey, such as 99.5% of bookings answered within a second over four weeks. Start from what you measure now, never 100%. What is left over is the error budget; agree beforehand what happens when it is spent, such as pausing features.
+- Alert on how fast the budget is burning, not on single errors. Google's starting point for a 30-day target: call someone at 2% used in an hour or 5% in six hours, and open a ticket at 10% in three days. Tiny sites have too little traffic for this; use simple checks.
 - Plan for failure of each outside service: timeout, limited retries, and a reduced but working page.
 
 ## 9. Incidents
@@ -87,6 +90,8 @@ Contents: 1 Architecture · 2 APIs and webhooks · 3 Access and login · 4 Web s
 - Review without blame and look for several contributing causes, not one "root cause". Each action has an owner and date.
 
 ## 10. Testing
+
+What to test and how to tell whether tests are any good is in `quality.md`. This part is planning.
 
 - Test hardest where failure costs most: money, login, permissions, data loss.
 - **Severity** is the harm done; **priority** is how soon to fix it. A misspelt company name is low severity, high priority.
@@ -99,4 +104,5 @@ Contents: 1 Architecture · 2 APIs and webhooks · 3 Access and login · 4 Web s
 ## 11. Cost and footprint
 
 - Budget alerts, limits on scaling and paid APIs, previews switched off when idle. Track cost per customer or order.
+- To cut a bill, in this order: stop what nobody uses, shrink what is oversized (from real usage figures), then commit to longer terms for steady use. Name an owner for each cost, and check what breaks before removing anything.
 - Smaller images, less JavaScript, fewer third-party scripts and shorter data retention cut cost, speed up pages and save energy together.

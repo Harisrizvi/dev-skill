@@ -22,7 +22,7 @@ A playbook built from studying top-rated GitHub repositories and advanced CodePe
 2. **Pick the sections that apply.** A landing page does not need the database rules. Do not recite the rules; let them show in the work.
 3. **Aim higher than a template.** For visual work, choose one memorable idea that suits the subject and build it well. When looking for inspiration, search by specific keywords for advanced work; trending pages alone are too shallow. Ordinary stacked sections with small effects read as amateur, however tidy they are.
 4. **Write original code.** Learn how an effect works, then build your own version. Check the licence before using anyone's code or components.
-5. **Check the result.** Open it at phone and desktop widths, use it by keyboard, try bad data, and look for console errors. If you cannot run it here, say what was not checked.
+5. **Check the result.** Open it at phone and desktop widths, use it by keyboard, try bad data, and look for console errors. For anything people sign in to, book, buy or cancel, go through the awkward situations in `references/quality.md` too: repeats, too late, already done, signed out, failed half way. If you cannot run it here, say what was not checked.
 6. **Preview before publishing.** Show the result and wait for a yes before anything goes live. Save the old version first so it can be restored, then test the real address afterwards.
 7. **Explain in plain language.** Say what changed and what is left, briefly.
 
@@ -38,6 +38,8 @@ The rules in this file are the short version. Before starting, read the guides t
 | HTML, CSS, Tailwind, JavaScript, TypeScript, React, Next.js, Astro, front-end tools and speed | `references/stack-frontend.md` |
 | Node.js, REST, JWT and OAuth, PostgreSQL, Redis, Git, Linux, Docker, AWS, CI/CD, Terraform, monitoring tools | `references/stack-backend.md` |
 | Back end, APIs, login, security, releases, moving a site, monitoring, test planning | `references/engineering.md` |
+| Fixing a bug, reviewing code, writing tests, checking a feature before release | `references/quality.md` |
+| Choosing a look, colours, a dashboard or staff screen, or a design that feels generic | `references/design-quality.md` |
 | Ads, analytics, A/B tests, email sending, shops, subscriptions, marketplaces, bookings, app stores | `references/growth-commerce.md` |
 | A chatbot, AI feature or agent, or safe use of AI for coding | `references/ai-features.md` |
 | Writing or editing any words | `references/writing.md` |
@@ -76,6 +78,8 @@ If the user corrects you while heat is in use and the correction would help next
 - Nested corners: inner radius = outer radius minus the gap.
 - Show real product screens, large and cropped, instead of small floating mockups.
 - Test with bad data: long names, empty lists, huge numbers.
+- Avoid the generic look: purple gradients, pill above the headline, three equal icon cards, everything boxed and centred. Never invent figures, logos or faces.
+- Staff screens answer "what needs me now?" first, with finished and cancelled items out of the way.
 
 ### Animation
 
@@ -88,6 +92,7 @@ If the user corrects you while heat is in use and the correction would help next
 - Use transitions or springs where the user can interrupt. Keyframes restart from zero.
 - While dragging, follow the finger exactly. On release, use a spring that starts at the finger's speed.
 - Always support `prefers-reduced-motion`.
+- Anything that moves by itself for over five seconds beside other content also needs a pause button.
 
 ### Techniques from the pens
 
@@ -107,6 +112,7 @@ Write our own versions of these. Do not copy pen code or artwork.
 - Fake the glow with additive planes or sprites. Full-screen bloom is heavy on integrated graphics.
 - Lower the resolution automatically when frames run slow, and move by elapsed time, so a slow screen still shows the opening on time.
 - Give a normal page with real images when WebGL or scripts are missing, and still camera stops for reduced motion.
+- Words and buttons appear before heavy graphics finish loading.
 - Check every stop by eye at desktop, upright phone, sideways phone and a very short phone. Text over a bright screen is the usual failure.
 
 ### Front end
@@ -158,6 +164,7 @@ Write our own versions of these. Do not copy pen code or artwork.
 - Rate limits, body size limits, secure headers, and limits on login attempts.
 - Hash passwords with Argon2id; scrypt if it is unavailable, bcrypt only in older systems.
 - On every request, check on the server that this user may act on this exact record. Being logged in is not enough.
+- A limit per request is not a limit per person. Try to beat each business rule by repeating, going late, going twice at once and skipping steps.
 - Least privilege; never run as root. Check redirects. Hide error details from users.
 - Scan dependencies regularly and use two-factor sign-in on publishing accounts.
 
@@ -190,6 +197,9 @@ These rules always apply:
 - Measure animation speed on the real graphics chip with the window in front. Covered windows and preview panes are slowed down. If a number looks bad, compare it with a blank page before blaming the code.
 - Test contact forms with a simulated send, and tell the owner that a real message is still untested.
 - Cover failures too: timeouts, slow replies and server errors.
+- Prove the tests work: break the code on purpose and see a test fail. Tests that never fail are decoration.
+- Fixing a bug: find the cause in one sentence before changing anything, then add a test that would have caught it.
+- After any refused or failed form, everything typed is still there.
 - One simple browser test that visits every page is cheap and catches a lot.
 
 ## Lesson log
@@ -200,9 +210,11 @@ These rules always apply:
 - 2026-12-24: Writing guide for every content format, and SEO rules checked against Google, usability research, WCAG and US/UK advertising rules.
 - 2026-12-24: Product, engineering, growth and selling, AI and laws guides, from the author's own digital product framework plus research. Corrected the password hashing rule.
 - 2026-12-24: Front-end and back-end tool guides, after checking heat against the roadmap.sh full-stack roadmap and the roadmaps it links to.
+- 2026-12-24: Quality and design-quality guides, plus databases, Kubernetes, reliability targets, pricing, retention and AI crawlers, from public Claude skills on GitHub. Key facts were checked against official documentation, because some popular skills were wrong or out of date.
 
 ## Sources
 
+- Public Claude skills on GitHub (December 2026), read for ideas and written in our own words. Main ones are listed at the end of `references/quality.md` and `references/design-quality.md`. Also [timescale/pg-aiguide](https://github.com/timescale/pg-aiguide), [mongodb/agent-skills](https://github.com/mongodb/agent-skills), [LukasNiessen/kubernetes-skill](https://github.com/LukasNiessen/kubernetes-skill), [paulip114/sre-practice-skills](https://github.com/paulip114/sre-practice-skills), [laguagu/claude-code-nextjs-skills](https://github.com/laguagu/claude-code-nextjs-skills), [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills), [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo), [DenisSergeevitch/agents-best-practices](https://github.com/DenisSergeevitch/agents-best-practices), [heydamir/unslop](https://github.com/heydamir/unslop) (CC BY 4.0), [content-designer/ux-writing-skill](https://github.com/content-designer/ux-writing-skill), [rampstackco/claude-skills](https://github.com/rampstackco/claude-skills)
 - [roadmap.sh full-stack](https://roadmap.sh/full-stack): used as a checklist of topics. Its text is copyrighted, so never copy it
 - [react.dev](https://github.com/reactjs/react.dev), [bulletproof-react](https://github.com/alan2207/bulletproof-react), [OWASP Cheat Sheets](https://github.com/OWASP/CheatSheetSeries), [How To Secure A Linux Server](https://github.com/imthenachoman/How-To-Secure-A-Linux-Server) (section list and SSH parts), and the official Next.js, TypeScript, Tailwind, Docker, GitHub, PostgreSQL, Redis, AWS and MDN documentation
 - Two frameworks by the author, on digital products and on website content and SEO, corrected and extended in `references/`

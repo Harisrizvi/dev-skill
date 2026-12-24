@@ -63,6 +63,8 @@ Use what the project already has. For something new, pick the simplest row that 
 - Describe states so impossible ones cannot be written: `{ status: 'loading' } | { status: 'error', message } | { status: 'done', data }`.
 - Version 7 is a much faster rewrite. It removed `target: es5` and `baseUrl`, and changed defaults such as `types: []`. Version 7.0 had no programming interface for other tools; 7.1 added a new, different one. Check that linters, framework plugins and build tools support it before upgrading, or keep version 6 beside it.
 
+- TypeScript 7 crashed for us on Windows inside a very long folder path. If the type check dies without a type error, try a short path.
+
 ## 7. React
 
 - Organise by feature (`features/booking/…`), with shared pieces in `components`. Features do not import from each other; pages combine them. Import files directly rather than through big `index` files. *(bulletproof-react)*
@@ -82,7 +84,8 @@ Use what the project already has. For something new, pick the simplest row that 
 - Only `NEXT_PUBLIC_` variables reach the browser, and those are visible to everyone.
 - **Caching changed between versions; read the docs for the installed one.** With Cache Components on, nothing is cached unless marked `'use cache'` with a `cacheLife`, and per-request parts sit inside `<Suspense>`. Never cache one person's data for another.
 - Use the built-in image, font, metadata, sitemap and robots features. Give images real `sizes`.
-- Install security updates quickly. React Server Components had a critical remote-code flaw in December 2025.
+- Install security updates quickly, and check the project's version against `laws-and-dates.md` before other work. Critical flaws that let strangers run code were fixed in December 2025 and again in October 2026.
+- From version 16: `cookies()`, `headers()`, `params` and `searchParams` must be awaited, `middleware.ts` became `proxy.ts`, `next lint` is gone, and `revalidateTag` takes a second argument. Older tutorials are wrong on all four.
 
 ## 9. Data and state
 
@@ -109,6 +112,7 @@ After saving, refresh the affected data. For instant updates, show the change at
 
 - Add a service worker only when offline use or push is a real need. A bad one can keep serving an old site for a long time.
 - Save versioned files first; ask the network first for pages. Delete old caches, and tell users a new version is ready. Know how to remove it before shipping it.
+- **Apps that must work without a signal:** decide what works in aeroplane mode, then test that, after the app is force-closed, and after updating from the previous version with old data on the phone. Save on the device first and send later, give records their ID on the device, make sending safe to repeat, and decide what wins when two devices changed the same thing. Show what is not sent yet.
 
 ## 12. Tools and tests
 

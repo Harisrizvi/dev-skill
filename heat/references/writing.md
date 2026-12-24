@@ -85,6 +85,11 @@ Choose by what the reader is trying to do. For search topics, look at what curre
 - Buttons name the action and its result: "Get my quote", "Download the size guide". A vague "Get started" attracts clicks but misleads people. **(research)**
 - One main action per page. Repeat it on long pages with the same wording.
 
+**Messages in the interface**
+- Error: what happened, why if known, what to do now. "Something went wrong" gives none of these. Never blame the reader or joke.
+- Say only what is true for this action, and never "done" before it is.
+- Same thing, same word everywhere: not "booking" here and "reservation" there.
+
 **Signs of lazy or machine-made writing to remove**
 - Stock phrases: delve, unlock, elevate, seamless, game-changer, "whether you're X or Y", "it's not just X, it's Y", "look no further", "in conclusion".
 - Groups of three everywhere, every paragraph the same length, a summary that repeats the page, emoji or bold used as decoration.

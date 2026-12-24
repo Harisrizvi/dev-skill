@@ -22,6 +22,8 @@ Contents: 1 Channels · 2 Analytics · 3 A/B tests · 4 Email delivery · 5 Loca
 - No personal data in addresses, page titles or events.
 - **Google Consent Mode:** four signals (`ad_storage`, `analytics_storage`, `ad_user_data`, `ad_personalization`). Basic mode sends nothing without consent. Advanced mode still sends cookieless signals, so it is a legal decision; use Basic where rules are strict. Server-side tagging does not remove the need for consent.
 - Chrome kept third-party cookies; Safari and Firefox block them. Ignore advice that Chrome is about to remove them.
+- Record an outcome after it is saved, from the server. Record a click in the click handler, never while drawing the page, or it counts twice.
+- **Review each launch on a set date** against the target written beforehand: keep, fix once, or remove. Check first that the numbers were being recorded. Before and after figures alone do not prove the feature caused the change.
 
 ## 3. A/B tests
 
@@ -63,11 +65,25 @@ Contents: 1 Channels · 2 Analytics · 3 A/B tests · 4 Email delivery · 5 Loca
 
 ## 7. Subscriptions
 
+**Price**
+- Charge by something that grows as the customer gains (orders, seats, projects). Three plans at most, told apart by who they suit.
+- Ask buyers what they paid before and what they use instead, not "would you pay". Existing customers get notice before a rise.
+
+**First days**
+- Define the moment a new customer first gets the benefit, and shorten the way there. Check that people who reach it really stay longer; that shows a link, not a cause.
+- Start with a useful example or their own data, rather than a tour.
+
+**Leaving**
+- Separate people who chose to leave from failed payments: the causes and the fixes are different.
+- Ask why in one optional question. Any offer matches the reason (pause, smaller plan, help) and can be skipped.
+
+**Billing**
 - Give access from verified billing events, not the browser. Extend on a paid invoice when the subscription is active; remove on cancelled or unpaid.
 - Code checks features ("can export"), not plan names. Combine web, Apple and Google purchases in one record. Compare with the billing provider daily.
 - Upgrade now and charge the difference; downgrade or cancel at the end of the period.
 - **Failed payments:** retry, tell the customer in the app and by email, allow a short grace period, then restrict rather than delete.
 - Decide on proration, refunds and disputes before launch. Send renewal reminders.
+- **Testing payments:** test keys and test cards only. Cover declined, extra bank check (3-D Secure), abandoned, refunded and disputed. Send the same webhook twice and in the wrong order. Check its signature against the raw body. Use Stripe test clocks to move through renewals instead of waiting.
 
 ## 8. Marketplaces
 

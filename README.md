@@ -4,7 +4,7 @@ A developer skill for [Claude](https://claude.com/claude-code). The skill is cal
 
 ## heat
 
-It helps Claude plan, design, build, write and check websites and apps. It is a set of short rules, plus nine detailed guides that Claude opens only when a job needs them.
+It helps Claude plan, design, build, write and check websites and apps. It is a set of short rules, plus eleven detailed guides that Claude opens only when a job needs them.
 
 ![The first screen of a demonstration site built with heat: a cross-section of a rocky shore under water, with the headline "Walk where the sea was"](docs/example-desktop.png)
 
@@ -19,6 +19,8 @@ It helps Claude plan, design, build, write and check websites and apps. It is a 
 | [stack-frontend.md](heat/references/stack-frontend.md) | HTML, CSS, Tailwind, TypeScript, React, Next.js, speed |
 | [stack-backend.md](heat/references/stack-backend.md) | Node.js, PostgreSQL, Redis, Docker, AWS, CI/CD, monitoring |
 | [engineering.md](heat/references/engineering.md) | Architecture, access, security, releases, incidents |
+| [quality.md](heat/references/quality.md) | Fixing bugs, awkward situations, business-rule abuse, tests that notice, code review |
+| [design-quality.md](heat/references/design-quality.md) | Avoiding the generic AI look, colour, dashboards, charts |
 | [writing.md](heat/references/writing.md) | Every kind of web copy, and which format to use when |
 | [content-seo.md](heat/references/content-seo.md) | Keywords, technical SEO, audits |
 | [growth-commerce.md](heat/references/growth-commerce.md) | Analytics, tests, email, shops, bookings, app stores |
@@ -60,7 +62,15 @@ To update, run `git pull` in the cloned folder and copy `heat` across again. Thi
 
 - It is guidance, not a guarantee. Check the result, above all for security, accessibility and anything legal.
 - Laws and versions were checked on 24 December 2026 and go out of date. Lines marked † still need confirming.
-- It has been tried on one full demonstration project, with no comparison against working without it. The guides for Next.js, Tailwind, PostgreSQL, Docker, AWS, mobile apps, shops and AI features have not been tried on a project yet.
+- It has been tried on one full demonstration project only. We rebuilt parts of that project after adding the quality guides and compared:
+
+  | Same project | Before | After |
+  | --- | --- | --- |
+  | Awkward situations handled (repeat bookings, too late, done twice, failures) | 0 of 7 | 7 of 7 |
+  | Small automatic breakages noticed by its tests | 39 of 74 (53%) | 85 of 97 (88%) |
+
+  Read this with care. The same author wrote the rules, the project and the checks, the seven situations were chosen because they looked weak, and some tests were added after seeing which breakages were missed. The first run with the new guides, before that, scored 65%.
+- The guides for Next.js, Tailwind, PostgreSQL, Kubernetes, Docker, AWS, mobile apps, shops, pricing and AI features have not been tried on a project yet.
 - It is not made or endorsed by Anthropic or by the projects listed as sources.
 
 ## Help improve it
@@ -69,4 +79,4 @@ Open an issue or pull request. A good rule is short, general, gives its reason a
 
 ## Credit and licence
 
-The rules are written in our own words. The projects and documentation they draw on are listed at the end of [SKILL.md](heat/SKILL.md). Released under the [MIT licence](LICENSE).
+The rules are written in our own words. The projects and documentation they draw on are listed at the end of [SKILL.md](heat/SKILL.md), [quality.md](heat/references/quality.md) and [design-quality.md](heat/references/design-quality.md). Released under the [MIT licence](LICENSE).

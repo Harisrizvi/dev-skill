@@ -104,7 +104,9 @@ Policies and search features change. Check the official documentation (section 1
 
 **Myths Google rejects:** an ideal word count · the keywords meta tag · a duplicate-content penalty for ordinary duplicates on your own site · keywords in the domain giving much benefit · a required number or order of headings for ranking · E-E-A-T as a ranking factor.
 
-**AI answers in Google (AI Overviews, AI Mode):** ordinary good SEO applies. A page must be indexed and allowed to show a snippet. Special files such as `llms.txt`, splitting text into chunks, rewriting for AI and special markup are not needed for Google. This says nothing about other AI search products.
+**AI answers in Google (AI Overviews, AI Mode):** ordinary good SEO applies. A page must be indexed and allowed to show a snippet. Special files such as `llms.txt`, splitting text into chunks, rewriting for AI and special markup are not needed for Google. Google ignores `llms.txt`; it neither helps nor harms there. Other AI products have their own crawlers: `laws-and-dates.md` lists which to allow for being found and which are for training. Allowing one does not promise a mention.
+
+**Many pages from one template** (places, products, integrations): each must hold facts the others lack and be useful alone. Swapping only the town name is a doorway page. Publish a few, see whether they are indexed and used, then add more.
 
 ## 7. Technical SEO
 
@@ -114,7 +116,7 @@ Find the issue, explain its effect, and write a clear fix even if a developer wi
 - To keep a page out of Google use `noindex` or a password, and leave it crawlable so the `noindex` can be seen. `robots.txt` only controls crawling; a blocked address can still be listed.
 - Duplicates: 301 redirect where possible, otherwise `rel="canonical"` with a full address. Link internally to the preferred version.
 - Page 2, 3 and so on each need their own address and their own canonical, linked with normal links. "Load more" buttons alone hide content from Google.
-- Languages: each version lists itself and all others with `hreflang`, they link back, and an `x-default` covers the rest. Use `en-GB`, not `en-UK`.
+- Languages: each version lists itself and all others with `hreflang`, they link back, and an `x-default` covers the rest. Use `en-GB`, not `en-UK`. If two pages do not point at each other, Google ignores the pair.
 - Look for dead links, wrong status codes, redirect chains, and mistakes in the sitemap, `robots.txt` and canonicals.
 - Check mobile-first indexing, JavaScript rendering and HTTPS.
 - Core Web Vitals, good at the 75th percentile of real visits: LCP 2.5 seconds or less, INP 200 ms or less, CLS 0.1 or less.

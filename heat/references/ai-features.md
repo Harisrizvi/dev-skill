@@ -15,6 +15,8 @@ Contents: 1 Should it use AI? · 2 Building · 3 Searching documents (RAG) · 4 
 - Give clear instructions, the needed facts and a few varied examples. Leave out what does not help.
 - When code reads the answer, use structured output, check why the model stopped, then validate. Correct shape does not mean correct content.
 - **Tools:** a few, each covering a whole task, with clear names and errors that say how to fix the call.
+- **Agents:** the model proposes, your code decides. Code checks each action, its limits and the permission. Reading is allowed by default, changing is not. Set a maximum number of steps, time and money, and what counts as finished.
+- Have it report what really happened from the tool's result, not from its own account.
 - Use plain function calls for your own tools. Use MCP (Model Context Protocol) when several AI apps need the same connection. It does not provide security by itself, and tutorials from 2025 are out of date; read the current specification.
 
 ## 3. Searching documents (RAG)
@@ -39,6 +41,8 @@ Contents: 1 Should it use AI? · 2 Building · 3 Searching documents (RAG) · 4 
 - Assume hidden instructions in a page, email or file will sometimes fool the model (prompt injection). A better prompt does not fix this. Limit what it can do.
 - Avoid giving one agent all three: private data, untrusted content, and a way to send data out.
 - Tools act with the signed-in user's rights, checked on the server, never a shared admin key.
+- Saved memory can be poisoned: text from outside that gets remembered steers later sessions. Record where each memory came from, keep users apart, and let people see and delete it.
+- Skills, plugins and MCP servers are code from strangers. Read them before installing, and give them the least access.
 - A person approves anything irreversible, public, paid or sharing data. Show the exact action, recipient and amount, not the model's summary. Do not ask approval for everything, or people stop reading.
 - Treat output as untrusted: escape it, clean Markdown, block automatic remote images, never run it as code or SQL.
 - Call the model from the server. No keys in web pages or apps, and no secrets in prompts.

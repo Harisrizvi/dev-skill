@@ -70,10 +70,19 @@ Contents: 1 Choosing · 2 Git and GitHub · 3 npm · 4 Node.js · 5 REST and oth
 **Safety**
 - Changes that belong together go in one transaction. Keep it short and never call an outside service inside it.
 - Default isolation does not stop two people overwriting each other. Update in one statement (`set stock = stock - 1 where stock > 0`), lock with `select … for update`, or use a version column. At stricter levels be ready to retry.
-- On a busy table: `create index concurrently`, set a `lock_timeout`, and add constraints as `not valid` before validating.
+- On a busy table: `create index concurrently`, set a `lock_timeout`, and add constraints as `not valid` before validating. Even a quick `alter table` that has to wait makes everyone behind it wait, which is why the timeout matters.
+- A failed `create index concurrently` leaves an invalid index behind. Drop it, then try again.
+- Adding a column with a fixed default is quick, and so is `now()`. A default worked out per row (`gen_random_uuid()`, `clock_timestamp()`), an identity column or a stored generated column rewrites the whole table: add it empty and fill it in batches.
+- `unique` allows many nulls. Use `unique nulls not distinct` if only one is allowed.
 - The app's database user is not the owner and cannot drop tables. Never expose the database to the internet.
 
 **ORMs:** Prisma or Drizzle save time and give types. Read the SQL they produce, review generated migrations, and write plain SQL for reports.
+
+**Meaning search (pgvector)**
+- Without an index the search is exact, and often fast enough. Measure before adding one. Then HNSW first.
+- **It can quietly return too few rows.** An HNSW index looks at 40 candidates by default (`hnsw.ef_search`), and `where` filters apply afterwards. Raise it, or turn on `hnsw.iterative_scan`. Compare with an exact search to see what is missed.
+- The same model must make the stored and the searched vectors. Changing model means remaking them all. An index holds up to 2,000 dimensions as `vector`, 4,000 as `halfvec`.
+- Names, codes and short words need keyword search as well. Join the two lists by rank (reciprocal rank fusion), not by adding unlike scores.
 
 ## 8. Redis and caching
 
@@ -164,10 +173,17 @@ CMD ["node", "dist/server.js"]
 - No manual changes in the console afterwards; they get lost or fought over. Pin versions.
 - Terraform's licence is no longer open source (BSL). OpenTofu is the open-source fork. For most companies using it internally either is fine.
 
+**If Kubernetes is already in use**
+- The liveness check covers only the process. Checking the database there restarts everything when the database is slow, which makes it worse. Use readiness for that, and a startup check for slow starters.
+- Set memory and CPU requests and a memory limit. Run at least two copies, spread out, with a disruption budget, and update without going below the needed number.
+- Exact image version, never `latest`. Not root, no extra privileges, and no service token mounted unless used.
+- See the difference (`kubectl diff`) before applying, and check the context: many accidents are the right command on the wrong cluster.
+
 ## 15. Monitoring
 
 - **Start with:** an outside uptime check, error tracking, structured logs and alerts on disk, memory and failed backups. A managed service is quickest.
 - Next: request rate, errors, slowness (95th percentile, not the average) and queue length. OpenTelemetry keeps you free to change supplier. Prometheus with Grafana if you can look after it.
+- Tracing (following one request through several services) pays off once there are several services. Pass the request ID along, keep all errors and a sample of the rest, and leave personal data out.
 - `/health` says the process is alive. A separate readiness check covers the database. If the alive check fails whenever the database does, every server restarts at once.
 - Monit and pm2 restart things on one server. They do not tell you whether customers can check out.
 
@@ -188,7 +204,7 @@ Do not switch a working project to any of these for fashion.
 | Need | Common choices | Rule of thumb |
 | --- | --- | --- |
 | Relational database | PostgreSQL, MySQL, MariaDB, SQL Server | Keep what the client has. New: PostgreSQL |
-| Document or key-value | MongoDB, DynamoDB, Firebase | Only when access patterns are known and simple. DynamoDB tables are designed around the queries |
+| Document or key-value | MongoDB, DynamoDB, Firebase | Only when access patterns are known and simple. Design around the queries, not like SQL tables. MongoDB: keep together what is read together, but link lists that can grow without end (a document holds 16 MiB at most), and turn on schema validation |
 | Search | PostgreSQL search, then Elasticsearch, OpenSearch, Meilisearch or Typesense | Move when ranking or typo handling falls short |
 | Analytics over huge tables | ClickHouse, BigQuery | Keep reports off the live database |
 | Queues | PostgreSQL table, BullMQ, SQS, RabbitMQ, Kafka | In that rough order of effort |
