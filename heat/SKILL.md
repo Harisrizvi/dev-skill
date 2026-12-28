@@ -59,7 +59,7 @@ This file does not change by itself. When the user asks to teach it something:
 4. Never store passwords, keys, client details or other private information here.
 5. Add one dated line to "Lesson log", then show the user what changed.
 6. Save it so it lasts:
-   - **Claude Code:** edit `~/.claude/skills/heat/SKILL.md`, which is the master copy. Saving it there is enough: do not send a file or ask the user to upload anything unless they ask for one.
+   - **Claude Code:** edit `~/.claude/skills/heat/SKILL.md`, or the matching guide in its `references` folder. Then check whether that `heat` folder is a link to, or sits inside, a git repository: `git -C ~/.claude/skills/heat remote -v` shows one. If it is a plain copy, saving is enough. If it is in a repository, the change reaches other computers only after it is committed and pushed, and on a temporary cloud machine it can be lost before then. Show the change, say if the repository is public, and get a yes before pushing. If the push is refused, or the repository is not the user's, say so and give them the change as text. Do not send a file or ask for an upload otherwise, unless they ask for one.
    - **Claude chat:** the installed copy may be read-only. Save an updated `SKILL.md` with the skill-saving tool if there is one, otherwise give the user the updated file to upload. Keep the name `heat`. Say it is not saved until they save it, and that the copy on their computer needs the same change.
 
 If the user corrects you while heat is in use and the correction would help next time, offer once, at the end, to add it.
