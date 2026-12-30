@@ -2,6 +2,22 @@
 
 A developer skill for [Claude](https://claude.com/claude-code). The skill is called **heat**, so you start it with `/heat`.
 
+## See what it makes: Abgil, one day
+
+**[Open the live demo](https://harisrizvi.github.io/dev-skill/demos/abgil/)** on a computer or a phone.
+
+[![The first screen of the Abgil demo: a square glass bottle on a turquoise ledge, star-shaped sunlight on the wall, and the hour painted in light above the headline "A perfume is a clock"](docs/abgil-desktop.jpg)](https://harisrizvi.github.io/dev-skill/demos/abgil/)
+
+**Abgil is a made-up brand.** There is no such perfume house, nothing is for sale, and the reservation is only a demo: it asks for no details and sends nothing.
+
+A perfume is a clock, so the whole site is one day of the same light: dawn on the bottle, rain in the story, noon on the perfume page, an oil lamp for the reservation.
+
+![Four more desktop screens: rain over hills, a copper still in sunlight, the perfume page at noon, and the bottle beside an oil lamp at night](docs/abgil-sections.jpg)
+
+![Four phone screens: the bottle at midday, the word Tomorrow cut out in orange light, the copper still, and the perfume page](docs/abgil-phone.jpg)
+
+The bottle, ledge and lamp are 3D renders. The three photographs are by Syrio, Hari Samynaath and Gannu03, from Wikimedia Commons, cropped and recoloured. The [code and all licences](demos/abgil) are in this repository.
+
 ## heat
 
 It helps Claude plan, design, build, write and check websites and apps. It is a set of short rules, plus thirteen detailed guides that Claude opens only when a job needs them.
@@ -71,7 +87,7 @@ To update, run `git pull` in the cloned folder and copy `heat` across again. Thi
 
 - It is guidance, not a guarantee. Check the result, above all for security, accessibility and anything legal.
 - Laws were checked on 24 December 2026, package versions and browser support on 30 December 2026. All go out of date. Lines marked † still need confirming.
-- It has been tried on one full demonstration project only. We rebuilt parts of that project after adding the quality guides and compared:
+- It has been tried on two full demonstration projects only: Slackwater, and Abgil for design. Abgil has not been tested on a real phone, in Safari or in Firefox. We rebuilt parts of Slackwater after adding the quality guides and compared:
 
   | Same project | Before | After |
   | --- | --- | --- |
@@ -95,4 +111,4 @@ Open an issue or pull request. A good rule is short, general, gives its reason a
 
 ## Credit and licence
 
-The rules are written in our own words. The projects and documentation they draw on are listed in [sources.md](heat/references/sources.md) and at the end of [quality.md](heat/references/quality.md), [design-quality.md](heat/references/design-quality.md) and [cloudflare-supabase.md](heat/references/cloudflare-supabase.md). Released under the [MIT licence](LICENSE).
+The rules are written in our own words. The projects and documentation they draw on are listed in [sources.md](heat/references/sources.md) and at the end of [quality.md](heat/references/quality.md), [design-quality.md](heat/references/design-quality.md) and [cloudflare-supabase.md](heat/references/cloudflare-supabase.md). Released under the [MIT licence](LICENSE), except the photographs, fonts and libraries in the demo, which keep [their own licences](demos/abgil/README.md#licences).

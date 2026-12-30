@@ -2,7 +2,7 @@
 
 What heat learns next, in order. This file sits outside the `heat` folder, so installing the skill stays small. The rules for each round are in [improving.md](heat/references/improving.md).
 
-**Now:** stage 1, round 1 (design and motion).
+**Now:** stage 1. Round 1 is finished. Next is round 2 (3D and WebGL).
 
 ## Commands
 
@@ -28,7 +28,7 @@ Proof: one full website for a made-up luxury brand.
 
 | Round | Topic | State |
 | --- | --- | --- |
-| 1 | Design and motion | In progress: guide written, three directions made, the chosen one built whole. Waiting for the owner's OK |
+| 1 | Design and motion | Done: guide written, three directions made, the chosen one built whole and approved. Not yet tried on a real phone, Safari or Firefox |
 | 2 | 3D and WebGL: models, light, materials, loading, weak phones | Not started |
 | 3 | Front end: structure, components, forms, accessibility | Not started |
 | 4 | Back end and databases | Not started |
