@@ -28,7 +28,7 @@ Proof: one full website for a made-up luxury brand.
 
 | Round | Topic | State |
 | --- | --- | --- |
-| 1 | Design and motion | In progress: guide written, three directions made. The chosen one is still to be built whole |
+| 1 | Design and motion | In progress: guide written, three directions made, the chosen one built whole. Waiting for the owner's OK |
 | 2 | 3D and WebGL: models, light, materials, loading, weak phones | Not started |
 | 3 | Front end: structure, components, forms, accessibility | Not started |
 | 4 | Back end and databases | Not started |

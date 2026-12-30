@@ -53,6 +53,7 @@ Each needs a working first screen, two or three more moments and its own phone v
 - Hold gestures build up and fall back when let go. Say on the button that it is a hold.
 - Pin a scene only while something is changing. Leave a stop with nothing arriving, so people can read.
 - **Stop the scroll anywhere and look.** Headlines tied directly to scroll freeze half cut. Let the scroll start them and let them run on their own clock.
+- **One line at a time.** When headlines take turns in the same place, the old one must be fully gone before the next starts. On a fast scroll, jump to the newest and skip the ones between. Prove it: scroll slowly, fast, and back and forth while a script counts the visible headlines on every frame. The answer must never be two.
 - Reveals should come from the subject. Fading up in every section is the generic one.
 - Reduced motion is its own design: the same story in still frames. It is not a blank page or a missing button.
 
@@ -64,6 +65,8 @@ Use it when the idea needs matter: liquid, light, smoke, cloth, depth. If CSS ca
 - A shader over good pictures often beats real-time 3D: two renders of the same view, joined by a simulation, look rich and run on phones.
 - Paint or light needs two layers: colour that stays fixed to the world, and texture that moves. Move both and it looks like a filter.
 - For a fixed camera, a sequence of rendered frames driven by scroll gives film quality. Load a few frames spread over the whole sequence first, then fill in between. If you make in-between frames by software, rest only on the truly rendered ones.
+- **Lighter frame sequences:** send only the true frames, plus one small picture that says how things move between each pair, and let a shader bend one frame into the next. In one test this cut the opening on phones from 4.4 MB to 1.1 MB. Check it by leaving out every second true frame, rebuilding it, and comparing with the real one: it must beat a plain fade.
+- Two renders of one scene, one shaded and one in full light, joined through a moving shape, let a light travel across the picture for the price of two pictures.
 - Simulations: run them small, draw them large. Limit the time step, or a slow frame makes them explode.
 - Steps down, never up: resolution first, effects next. A quality change in the middle of a scroll is noticed. Stop drawing when off screen.
 - Give the smallest screens their own settings from the first day. Use `highp` and simple noise, because sine-based noise breaks on some phones.
@@ -75,6 +78,8 @@ Use it when the idea needs matter: liquid, light, smoke, cloth, depth. If CSS ca
 - Ask the owner for photos and video first. Say exactly which: subject, angle, light, shape, room for text.
 - Otherwise use properly licensed ones and keep the licence, the author and the link. "Found online" is not a licence. If a library blocks automated access, do not work around it: ask.
 - 3D renders are fine for a product that does not exist yet. Say on the page that they are renders. Spend the time on material and light: small dents, uneven roughness, one strong low light, something out of focus.
+- Read the licence on the photo's own page, not in a search list. CC BY needs the author, the licence and a note of changes. CC BY-SA also asks you to share your edited version under the same licence, so ask before using it for a client.
+- Bright flat shapes in a render, such as a flame, look like paper. Give them a coloured edge, a pale centre and a soft glow.
 - Grade everything to one palette so that photos, renders and page colours feel like one place.
 - Never fake people, places, reviews or results.
 
@@ -84,6 +89,7 @@ Use it when the idea needs matter: liquid, light, smoke, cloth, depth. If CSS ca
 - Button words say what happens, and change while it happens.
 - Give curious people one or two things to find. Nothing important may be hidden there.
 - Sound is off until asked for.
+- **No weak section.** After the opening, put a screenshot of every section side by side. If one looks like it came from a plainer site, it is not finished. Give each section its own trick, but take every trick from the same material, such as one light seen at different hours.
 - Look at the joins: the end of a pinned scene, the menu over changing colours, the last line of text, the footer.
 
 ## 9. Phone
