@@ -12,6 +12,7 @@ Nothing here is needed to do a job. It records where the rules came from. Guides
 - 2026-12-24: Front-end and back-end tool guides, after checking heat against the roadmap.sh full-stack roadmap and the roadmaps it links to.
 - 2026-12-24: Quality and design-quality guides, plus databases, Kubernetes, reliability targets, pricing, retention and AI crawlers, from public Claude skills on GitHub. Key facts were checked against official documentation, because some popular skills were wrong or out of date.
 - 2026-12-30: Cloudflare and Supabase guide; better steps for finding bugs, API and database changes, stretch-testing screens, newer browser features, and missing pages in single-page apps. The improvement process is now written down in `improving.md`. This log and the sources moved here so `SKILL.md` loads faster.
+- 2026-12-30: Every `improve` now ends with one small original demo, shown first and added to GitHub only after its own yes.
 
 ## Read on 30 December 2026
 

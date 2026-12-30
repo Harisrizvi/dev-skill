@@ -54,7 +54,7 @@ The rules in this file are the short version. Before starting, read the guides t
 
 ## Improving heat
 
-This skill does not change by itself. For `improve` and `learn`, read `references/improving.md` first and follow all of it. Always: pick the best few sources over thousands, say what was really read, keep private details out, show the changes, and ask "Ready to push?" before pushing.
+This skill does not change by itself. For `improve` and `learn`, read `references/improving.md` first and follow all of it. Always: pick the best few sources over thousands, say what was really read, keep private details out, show the changes, and ask "Ready to push?" before pushing. After an `improve`, make one small demo and show it; it goes on GitHub only after its own yes.
 
 If the user corrects you while heat is in use and the correction would help next time, offer once, at the end, to add it. Where the rules came from is in `references/sources.md`; it is not needed for a job.
 
