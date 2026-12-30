@@ -4,7 +4,7 @@ A developer skill for [Claude](https://claude.com/claude-code). The skill is cal
 
 ## heat
 
-It helps Claude plan, design, build, write and check websites and apps. It is a set of short rules, plus eleven detailed guides that Claude opens only when a job needs them.
+It helps Claude plan, design, build, write and check websites and apps. It is a set of short rules, plus twelve detailed guides that Claude opens only when a job needs them.
 
 ![The first screen of a demonstration site built with heat: a cross-section of a rocky shore under water, with the headline "Walk where the sea was"](docs/example-desktop.png)
 
@@ -18,6 +18,7 @@ It helps Claude plan, design, build, write and check websites and apps. It is a 
 | [product.md](heat/references/product.md) | Scope, research, forms, accessibility, languages, handover |
 | [stack-frontend.md](heat/references/stack-frontend.md) | HTML, CSS, Tailwind, TypeScript, React, Next.js, speed |
 | [stack-backend.md](heat/references/stack-backend.md) | Node.js, PostgreSQL, Redis, Docker, AWS, CI/CD, monitoring |
+| [cloudflare-supabase.md](heat/references/cloudflare-supabase.md) | Workers, D1, Turnstile, R2, row level security, keys, launch checks |
 | [engineering.md](heat/references/engineering.md) | Architecture, access, security, releases, incidents |
 | [quality.md](heat/references/quality.md) | Fixing bugs, awkward situations, business-rule abuse, tests that notice, code review |
 | [design-quality.md](heat/references/design-quality.md) | Avoiding the generic AI look, colour, dashboards, charts |
@@ -25,7 +26,9 @@ It helps Claude plan, design, build, write and check websites and apps. It is a 
 | [content-seo.md](heat/references/content-seo.md) | Keywords, technical SEO, audits |
 | [growth-commerce.md](heat/references/growth-commerce.md) | Analytics, tests, email, shops, bookings, app stores |
 | [ai-features.md](heat/references/ai-features.md) | Chatbots, AI features and agents |
-| [laws-and-dates.md](heat/references/laws-and-dates.md) | Laws, deadlines and versions, with links and the date checked |
+| [laws-and-dates.md](heat/references/laws-and-dates.md) | Laws, deadlines, versions and browser support, with links and the date checked |
+
+Two more files are not guides for a job: [improving.md](heat/references/improving.md) says how the skill improves itself, and [sources.md](heat/references/sources.md) holds the lesson log and an honest record of what was read.
 
 ## Install
 
@@ -53,15 +56,18 @@ If you already have a skill folder called `heat`, rename it first. Start a new s
 | --- | --- |
 | `/heat build a booking page for a dog groomer` | Claude does the job using the rules |
 | `.heat` | Claude applies the rules to the work already in the conversation |
-| `.heat learn` and a lesson or link | Claude studies it and adds it to your copy |
-| `.heat improve` | Claude looks for lessons in the current conversation |
+| `/heat improve` | Claude finds the weakest part of the skill, researches it and improves it |
+| `/heat improve design` | The same, for one topic |
+| `/heat learn: <something>` | Claude saves one lesson or link to your copy |
+
+Both show you the changes first and never push without a yes.
 
 To update, run `git pull` in the cloned folder and copy `heat` across again. This replaces any lessons you taught your own copy, so save those first.
 
 ## Know its limits
 
 - It is guidance, not a guarantee. Check the result, above all for security, accessibility and anything legal.
-- Laws and versions were checked on 24 December 2026 and go out of date. Lines marked † still need confirming.
+- Laws were checked on 24 December 2026, package versions and browser support on 30 December 2026. All go out of date. Lines marked † still need confirming.
 - It has been tried on one full demonstration project only. We rebuilt parts of that project after adding the quality guides and compared:
 
   | Same project | Before | After |
@@ -70,6 +76,13 @@ To update, run `git pull` in the cloned folder and copy `heat` across again. Thi
   | Small automatic breakages noticed by its tests | 39 of 74 (53%) | 85 of 97 (88%) |
 
   Read this with care. The same author wrote the rules, the project and the checks, the seven situations were chosen because they looked weak, and some tests were added after seeing which breakages were missed. The first run with the new guides, before that, scored 65%.
+- The Supabase rules were tried on one small task: a bookings table where people see only their own rows. We attacked it on a real PostgreSQL database set up like an older Supabase project.
+
+  | Same task, 13 checks | Old rules only | New rules |
+  | --- | --- | --- |
+  | Passed | 2 | 13 |
+
+  This flatters the new rules. The old ones never mentioned Supabase, and only what they say was applied; Claude would often add some protection from its own knowledge. The same author wrote the rules, both versions and the checks. The Cloudflare half was read from official documentation but not tried.
 - The guides for Next.js, Tailwind, PostgreSQL, Kubernetes, Docker, AWS, mobile apps, shops, pricing and AI features have not been tried on a project yet.
 - It is not made or endorsed by Anthropic or by the projects listed as sources.
 
@@ -79,4 +92,4 @@ Open an issue or pull request. A good rule is short, general, gives its reason a
 
 ## Credit and licence
 
-The rules are written in our own words. The projects and documentation they draw on are listed at the end of [SKILL.md](heat/SKILL.md), [quality.md](heat/references/quality.md) and [design-quality.md](heat/references/design-quality.md). Released under the [MIT licence](LICENSE).
+The rules are written in our own words. The projects and documentation they draw on are listed in [sources.md](heat/references/sources.md) and at the end of [quality.md](heat/references/quality.md), [design-quality.md](heat/references/design-quality.md) and [cloudflare-supabase.md](heat/references/cloudflare-supabase.md). Released under the [MIT licence](LICENSE).

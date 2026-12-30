@@ -118,7 +118,12 @@ Find the issue, explain its effect, and write a clear fix even if a developer wi
 - Page 2, 3 and so on each need their own address and their own canonical, linked with normal links. "Load more" buttons alone hide content from Google.
 - Languages: each version lists itself and all others with `hreflang`, they link back, and an `x-default` covers the rest. Use `en-GB`, not `en-UK`. If two pages do not point at each other, Google ignores the pair.
 - Look for dead links, wrong status codes, redirect chains, and mistakes in the sitemap, `robots.txt` and canonicals.
-- Check mobile-first indexing, JavaScript rendering and HTTPS.
+- Check mobile-first indexing and HTTPS.
+- **Sites built with JavaScript** †:
+  - Look at the HTML the server sends, not the page in the browser. The title, description, canonical, main text and links should already be there.
+  - Open a made-up address. If it answers `200`, Google treats it as a soft 404. Return a real `404` from the server; if that is impossible, add `noindex` to the error view or redirect to an address that returns `404`.
+  - Every view worth finding has its own address, not a `#` part, and is reached by a real link.
+- **Pictures that should be found** †: use `<img>` with `src`, alt text and a sensible file name. Google does not index CSS background images. Set a share picture with `og:image`.
 - Core Web Vitals, good at the 75th percentile of real visits: LCP 2.5 seconds or less, INP 200 ms or less, CLS 0.1 or less.
 - Use structured data where Google supports it and the page backs it up. Test it in the Rich Results Test, then the Schema.org Validator.
   - Use JSON-LD. Often useful: Organization, LocalBusiness (needs name and address), Product (needs name plus a review, rating or offer), Breadcrumb, and Article or BlogPosting (author, dates, headline, image). Check Google's search gallery for the current list and required fields.
@@ -186,6 +191,8 @@ Google's own documentation and free tools cover most jobs. Pay for a platform or
 
 **Writing and law**
 - [GOV.UK clear language](https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/writing-guidelines/clear-language/) · [Digital.gov plain language](https://digital.gov/guides/plain-language) · [FTC advertising FAQ](https://www.ftc.gov/business-guidance/resources/advertising-faqs-guide-small-business) · [FTC reviews rule](https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers) · [FTC CAN-SPAM](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) · [UK ASA](https://www.asa.org.uk/advice-online/misleading-advertising.html)
+
+† From search summaries of Google's pages on [JavaScript](https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics) and [images](https://developers.google.com/search/docs/appearance/google-images) (30 December 2026), and general practice. The pages were blocked, so confirm there.
 
 **Not studied:** Moz and Semrush blocked reading, and the Ahrefs Academy page only lists courses (some Ahrefs blog guides were read). Do not present anything here as coming from Moz or Semrush.
 

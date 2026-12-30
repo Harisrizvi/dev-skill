@@ -1,0 +1,55 @@
+# Lesson log and sources
+
+Nothing here is needed to do a job. It records where the rules came from. Guides also list their own sources at the end.
+
+## Lesson log
+
+- 2026-12-24: First version, from parts of about ten GitHub guides and three CodePen pens.
+- 2026-12-24: Lessons from a portfolio that took three designs: keep the original's character, one continuous 3D world, fair speed tests, safer publishing.
+- 2026-12-24: Website content, SEO, trust and handover, from the author's own website content and SEO framework.
+- 2026-12-24: Writing guide for every content format, and SEO rules checked against Google, usability research, WCAG and US/UK advertising rules.
+- 2026-12-24: Product, engineering, growth and selling, AI and laws guides, from the author's own digital product framework plus research. Corrected the password hashing rule.
+- 2026-12-24: Front-end and back-end tool guides, after checking heat against the roadmap.sh full-stack roadmap and the roadmaps it links to.
+- 2026-12-24: Quality and design-quality guides, plus databases, Kubernetes, reliability targets, pricing, retention and AI crawlers, from public Claude skills on GitHub. Key facts were checked against official documentation, because some popular skills were wrong or out of date.
+- 2026-12-30: Cloudflare and Supabase guide; better steps for finding bugs, API and database changes, stretch-testing screens, newer browser features, and missing pages in single-page apps. The improvement process is now written down in `improving.md`. This log and the sources moved here so `SKILL.md` loads faster.
+
+## Read on 30 December 2026
+
+What was really read, and how much. "Last change" is the newest change in the repository on that day.
+
+| Source | Read | Last change |
+| --- | --- | --- |
+| [Cloudflare docs](https://github.com/cloudflare/cloudflare-docs): Workers static assets, limits, secrets, previews, version skew, D1, Turnstile, R2 | Part: about 20 pages, several cut short | 2026-12-30 |
+| [cloudflare/skills](https://github.com/cloudflare/skills), Workers best practices | Whole main file; most of two of its guides | 2026-12-17 |
+| [Supabase docs](https://github.com/supabase/supabase): access rules and their speed, API security, keys, production, migrations | Mostly whole; two pages in part | 2026-12-30 |
+| [supabase/agent-skills](https://github.com/supabase/agent-skills), main skill | Whole file | 2026-10-02 |
+| [Google engineering practices](https://github.com/google/eng-practices) | Whole, except one page in part | 2024-09-18 (stable) |
+| [TigerBeetle style](https://github.com/tigerbeetle/tigerbeetle/blob/main/docs/TIGER_STYLE.md) | Whole file | 2026-12-18 |
+| [Basecamp Fizzy](https://github.com/basecamp/fizzy), style and agent files | Whole files | 2026-12-30 |
+| [Ghostty](https://github.com/ghostty-org/ghostty), AI policy and contributing | Whole, and part | 2026-12-29 |
+| [strong_migrations](https://github.com/ankane/strong_migrations) | Part: the list of checks | 2026-12-26 |
+| [Brandur Leach's site](https://github.com/brandur/sorg), soft deletion, log lines, idempotency, paging | Three whole, three in part | 2026-12-30 |
+| [mattpocock/skills](https://github.com/mattpocock/skills), debugging, design, tests, review and others | Whole main files; one in part | 2026-12-28 |
+| [emilkowalski/skills](https://github.com/emilkowalski/skills), break-ui and fix-layout-shift | Whole, and most | 2026-12-27 |
+| [Zalando API guidelines](https://github.com/zalando/restful-api-guidelines), compatibility | Part of the chapter | 2026-12-09 |
+| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills), deprecation | Part | 2026-12-29 |
+| [Vercel React practices](https://github.com/vercel-labs/agent-skills) | Part: the list of rules, not the rules | 2026-12-11 |
+| [web-features](https://github.com/web-platform-dx/web-features), official browser-support data | Looked up 34 features | version 3.51.0 |
+| Google Search documentation | **Blocked.** Search summaries only | not known |
+| Browser news on web.dev | Search summary only | not known |
+
+## Earlier sources
+
+- Public Claude skills on GitHub (December 2026), read for ideas and written in our own words. Main ones are listed at the end of `references/quality.md` and `references/design-quality.md`. Also [timescale/pg-aiguide](https://github.com/timescale/pg-aiguide), [mongodb/agent-skills](https://github.com/mongodb/agent-skills), [LukasNiessen/kubernetes-skill](https://github.com/LukasNiessen/kubernetes-skill), [paulip114/sre-practice-skills](https://github.com/paulip114/sre-practice-skills), [laguagu/claude-code-nextjs-skills](https://github.com/laguagu/claude-code-nextjs-skills), [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills), [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo), [DenisSergeevitch/agents-best-practices](https://github.com/DenisSergeevitch/agents-best-practices), [heydamir/unslop](https://github.com/heydamir/unslop) (CC BY 4.0), [content-designer/ux-writing-skill](https://github.com/content-designer/ux-writing-skill), [rampstackco/claude-skills](https://github.com/rampstackco/claude-skills)
+- [roadmap.sh full-stack](https://roadmap.sh/full-stack): used as a checklist of topics. Its text is copyrighted, so never copy it
+- [react.dev](https://github.com/reactjs/react.dev), [bulletproof-react](https://github.com/alan2207/bulletproof-react), [OWASP Cheat Sheets](https://github.com/OWASP/CheatSheetSeries), [How To Secure A Linux Server](https://github.com/imthenachoman/How-To-Secure-A-Linux-Server) (section list and SSH parts), and the official Next.js, TypeScript, Tailwind, Docker, GitHub, PostgreSQL, Redis, AWS and MDN documentation
+- Two frameworks by the author, on digital products and on website content and SEO, corrected and extended in `references/`
+- [goldbergyoni/nodebestpractices](https://github.com/goldbergyoni/nodebestpractices)
+- [goldbergyoni/javascript-testing-best-practices](https://github.com/goldbergyoni/javascript-testing-best-practices)
+- [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer)
+- [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist)
+- [emilkowalski/skills](https://github.com/emilkowalski/skills)
+- [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)
+- [mithi/react-philosophies](https://github.com/mithi/react-philosophies)
+- [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance)
+- Headings only: [clean-code-javascript](https://github.com/ryanmcdermott/clean-code-javascript), [css-protips](https://github.com/AllThingsSmitty/css-protips), [domain-driven-hexagon](https://github.com/Sairyss/domain-driven-hexagon), [karanpratapsingh/system-design](https://github.com/karanpratapsingh/system-design)

@@ -1,6 +1,6 @@
 # Laws, versions and deadlines
 
-**Checked 24 December 2026.** Everything here goes out of date. Before relying on a line, open its link or search for the current position, and update this file when it has changed. If it is more than three months old, treat it as a list of things to check.
+**Checked 24 December 2026. Package versions, Browser features and Search updates: 30 December 2026.** Everything here goes out of date. Before relying on a line, open its link or search for the current position, and update this file when it has changed. If it is more than three months old, treat it as a list of things to check.
 
 This is not legal or tax advice. Rules follow where the *customers* are, not only the business. Say so to the user, name the likely rules, and send decisions to a qualified person. Lines marked † rest on a summary or secondary source and need confirming first.
 
@@ -66,10 +66,24 @@ Search and training use different names, so a site can allow one and refuse the 
 - **Expo:** SDK 58 with React Native 0.88 is stable. Use the React Native version the SDK names, not the newest. [Changelog](https://expo.dev/changelog)
 - **Front end:** React 19.3, Next.js 16.5, Astro 7.5, Vite 8.4, Tailwind CSS 4.3, TypeScript 7.1, React Router 8.5. Run `npm view <package> version` for the latest.
 - **Next.js security:** use at least 16.5.2, or 15.5.31 on version 15 (fixes published 15 December 2026). Critical flaws were fixed in 16.4.1 and 15.5.28. [Notices](https://github.com/vercel/next.js/security/advisories)
+- **Cloudflare and Supabase:** Wrangler 4.177 (previews need 4.135), Hono 5.0, `@supabase/supabase-js` 2.121, `@supabase/ssr` 0.12. Cloudflare now recommends its newer `cf` tool for new projects; its database commands act on the live database unless given `--local`.
 - **Back end:** Express 5.3, Fastify 5.12, Prisma 8.0. PostgreSQL 19 came out on 19 November 2026; each major version is supported for five years. [Policy](https://www.postgresql.org/support/versioning/)
 - **AWS free plan:** new customers get up to $200 in credits over 6 months. [AWS](https://aws.amazon.com/free/)
 - **HTTPS certificates:** at most 200 days now, 100 from 15 March 2027, 47 from 15 March 2029. Automate renewal. [CA/B Forum](https://cabforum.org/working-groups/server/baseline-requirements/requirements/)
 - **OWASP:** Top 10 2025, API Top 10 2023, ASVS 5.0.0, LLM Top 10 2026 †. [OWASP](https://owasp.org/)
+
+## Browser features
+
+From the official [web-features](https://github.com/web-platform-dx/web-features) data, 3.51.0. Look one up at [webstatus.dev](https://webstatus.dev/).
+
+- **Safe (widely available):** `dialog`, container size queries, `:has()`, nesting, subgrid, `light-dark()`, `text-wrap: balance`, cascade layers, OKLCH, `Intl.Segmenter`.
+- **In all main browsers, older ones need a fallback:** `popover`, `@starting-style`, `<details name>`, `scrollbar-gutter`, `content-visibility`, relative colours, view transitions within a page, button commands (`commandfor`), `field-sizing`, `@scope`.
+- **Only since late 2026, so extra polish only:** scroll-driven animation (October), anchor positioning and view transitions between pages (8 December), `popover=hint` and `dialog closedby` (14 December).
+- **Not in every main browser:** `text-wrap: pretty`, `interpolate-size`, styled `<select>`, speculation rules.
+
+## Google Search updates †
+
+Core update 2 to 18 December 2026, spam update 8 to 9 December. Compare a traffic drop with these dates before changing a site. [Dashboard](https://status.search.google.com/)
 
 ## Not checked
 

@@ -33,6 +33,9 @@ Use what the project already has. For something new, pick the simplest row that 
 - Fluid sizes with `clamp()`. Components that adapt to their container use container queries; page layout uses media queries.
 - Put colours, spacing and type sizes in custom properties. Use `@layer` to control which styles win instead of `!important`.
 - Before using a new feature check its Baseline status. "Widely available" is safe; "newly available" needs a fallback for older browsers.
+- **Let the browser do it:** `popover` for menus and tips, `dialog` for modals, `<details name>` for accordions, `@starting-style` to animate things appearing, view transitions between pages, anchor positioning to attach a tip to its button. They replace JavaScript packages and handle focus and Escape better. Current support is in `laws-and-dates.md`; the page must still work without the newer ones.
+- `text-wrap: balance` on headings, `scrollbar-gutter: stable` so pages do not shift, `light-dark()` for themes.
+- **Rows that survive long content:** `min-width: 0` on the text part, `flex-shrink: 0` on avatars, badges and buttons, `overflow-wrap: anywhere` on emails and links.
 - Style `:focus-visible`, never remove outlines without a replacement. Support dark mode only if it is designed and tested.
 
 ## 4. Tailwind
@@ -72,6 +75,7 @@ Use what the project already has. For something new, pick the simplest row that 
 - Lists need a stable `key` from the data, not the index, when items can move.
 - React Compiler is stable and handles most `useMemo`, `useCallback` and `memo`. Turn it on for new work and follow the Rules of React. Measure before optimising by hand.
 - Keep state as low as possible. Things a user would bookmark or share (filters, tab, page) belong in the URL.
+- Start independent requests together, and wait for each only where it is used. Requests made one after another are the usual cause of slow pages.
 - Every data view has loading, empty, error and success. Put error boundaries around sections so one failure does not blank the page.
 - Do not start new projects with Create React App.
 
@@ -103,7 +107,7 @@ After saving, refresh the affected data. For instant updates, show the change at
 
 - **Main image or heading (LCP):** in the HTML from the start, never lazy-loaded, `fetchpriority="high"`, right size, modern format, near the visitor.
 - **Response to taps (INP):** short event handlers, split long work, fewer elements, fewer outside scripts.
-- **Jumping (CLS):** reserve space for images, ads, embeds and late content.
+- **Jumping (CLS):** reserve space for images, ads, embeds and late content. Check on a slow connection with an empty cache, and after loading too: error messages that push the button down, "Save" becoming "Saving…", a menu that removes the scrollbar. Give the fallback font matching sizes (`size-adjust`).
 - Fonts: one or two families, only needed weights, WOFF2, hosted with the site, preload the main one.
 - Load heavy parts (maps, editors, charts, 3D) when needed. Check the size of a package before adding it.
 - Test on a mid-range phone with a slow connection, then trust field data over lab scores.
