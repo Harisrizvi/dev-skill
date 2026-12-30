@@ -79,10 +79,13 @@ Do not swap one uniform for another: cream paper with a serif, or black with one
 
 - Look at the real page, not the code, at 320, 375, 768, 1024, 1440 and one very wide size. Layouts often break *between* the usual sizes.
 - Photos: check the crop at each size. Heads and products get cut off.
-- Real content: longest name, longest translation, no photo, one item, two hundred items.
+- **Stretch it with believable data**, never "aaaaaa". Put the bad data in through the same place as the demo data:
+  - a long name with accents and a one-letter name; a long email; a missing photo or job title (no stray dash left behind)
+  - counts of 0, 1 and 1,284; a thousand rows; the longest translation; browser text at 200%
+- For each long text decide: **wrap** names and titles, **cut the end** of extra details with a way to see the rest, **cut the middle** of file names, and **never cut** prices, dates or totals.
 - States: hover, focus, pressed, disabled, loading, empty, error.
 - Write scores or opinions only next to what was seen. Do not grade your own work "10/10".
 
 ## 9. Sources
 
-Rules are in our own words. Facts: [WCAG 2.2.2](https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide.html). Ideas from: [Nutlope/hallmark](https://github.com/Nutlope/hallmark), [abdiraimov-otabek/dashboard-design-skill](https://github.com/abdiraimov-otabek/dashboard-design-skill), [meodai/skill.color-expert](https://github.com/meodai/skill.color-expert) (CC BY 4.0), [oil-oil/oil-ui](https://github.com/oil-oil/oil-ui), [nateherkai/scroll-craft](https://github.com/nateherkai/scroll-craft), [tw93/Waza](https://github.com/tw93/Waza), [MengTo/Skills](https://github.com/MengTo/Skills), [jezweb/claude-skills](https://github.com/jezweb/claude-skills).
+Rules are in our own words. Facts: [WCAG 2.2.2](https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide.html). Ideas from: [emilkowalski/skills](https://github.com/emilkowalski/skills) (read 30 December 2026), [Nutlope/hallmark](https://github.com/Nutlope/hallmark), [abdiraimov-otabek/dashboard-design-skill](https://github.com/abdiraimov-otabek/dashboard-design-skill), [meodai/skill.color-expert](https://github.com/meodai/skill.color-expert) (CC BY 4.0), [oil-oil/oil-ui](https://github.com/oil-oil/oil-ui), [nateherkai/scroll-craft](https://github.com/nateherkai/scroll-craft), [tw93/Waza](https://github.com/tw93/Waza), [MengTo/Skills](https://github.com/MengTo/Skills), [jezweb/claude-skills](https://github.com/jezweb/claude-skills).

@@ -6,13 +6,13 @@ Contents: 1 Fixing bugs · 2 Awkward situations · 3 Breaking the business rules
 
 ## 1. Fixing bugs
 
-1. Make it happen on demand, with the fewest steps. If you cannot, collect evidence; do not guess at a fix.
+1. **Build one quick command that fails because of this exact bug**, before forming theories. Then cut it down to the fewest steps and least data that still fail. If it fails only sometimes, repeat it many times or add load until it fails often. If you cannot make it fail, collect evidence; do not guess at a fix.
 2. **Change nothing until you can say the cause in one sentence that explains every symptom.** A cause that explains only some of them is wrong or incomplete.
-3. Test that sentence with one check that would fail if you were wrong. Drop ideas the evidence rules out.
+3. Write down three to five possible causes, likeliest first, each with what you would see if it were true. The first idea alone is a trap. Test them one change at a time and drop what the evidence rules out.
 4. If it used to work, find the change that broke it (`git bisect`) before reading everything.
 5. Write a test that fails because of the bug, fix the cause rather than the place it showed, and see the test pass.
 6. Search for the same mistake elsewhere. It is rarely alone.
-7. Remove temporary logging.
+7. Start every temporary log line with the same odd tag, such as `[DBG-7f]`, so one search finds and removes them all. Put the cause in the commit message.
 
 The same symptom after a fix means the cause was wrong: start again, do not stack a second fix on top. After three failed ideas, stop and report what is known, what is ruled out and what is missing.
 
@@ -87,6 +87,7 @@ Breaks that suites most often miss:
 
 - Check results a user or the database would see, not that a function was called.
 - Fake only what is outside your control (payments, email, time). A fake that accepts anything tests nothing.
+- Work out the expected answer another way: by hand, or from the written rule. A test that repeats the code's own sum agrees with its mistakes.
 - Email journeys: open the captured message and follow its link. Wait for it by checking repeatedly, never a fixed pause.
 - Accessibility checks must include pages after a form is sent and behind sign-in, not only the home page. Automatic tools find only some problems, so use a keyboard too.
 - Picture comparisons: same machine type, fixed clock and data, moving parts hidden. Look at a change before approving it.
@@ -102,7 +103,10 @@ A test that sometimes fails has a cause: waiting a fixed time, sharing data, dep
 - Keep changes small. Google calls about 100 lines reasonable and 1,000 usually too many. Tidying goes in a separate change from new behaviour.
 - For each finding: where, what input or state makes it fail, and the smallest fix. If you cannot describe the failure, ask a question instead.
 - Before reporting a security problem, confirm an outsider controls the input and can really reach the code. False alarms bury real ones.
-- Order by harm. Mark what must be fixed and what is optional. Leave formatting to tools.
+- Order by harm. Mark each point as must fix, optional or for information. Leave formatting to tools.
+- Check two things separately: does it do what was asked, and is it well made? Good code can still solve the wrong problem.
+- Approve when it clearly leaves the code better, even if not perfect. If a reader does not understand a part, make the code clearer; an explanation in the review is lost.
+- **Describing a change:** the first line says what it does, as an order ("Limit bookings per person"). Below: why, how it was checked, what else it could affect, and how to undo it.
 - Look for what is missing: the test, the error path, the limit, the undo.
 
 ## 8. Messy old code
@@ -119,4 +123,4 @@ A test that sometimes fails has a cause: waiting a fixed time, sharing data, dep
 
 ## 10. Sources
 
-Rules are in our own words. Facts: [OWASP threat modelling](https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html) and [SSRF](https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html), [Google on small changes](https://google.github.io/eng-practices/review/developer/small-cls.html). Ideas from: [tw93/Waza](https://github.com/tw93/Waza), [Trystan-SA/product-engineer-skills](https://github.com/Trystan-SA/product-engineer-skills), [petrkindlmann/qa-skills](https://github.com/petrkindlmann/qa-skills), [amElnagdy/guard-skills](https://github.com/amElnagdy/guard-skills), [utkusen/sast-skills](https://github.com/utkusen/sast-skills), [UnitOneAI/SecuritySkills](https://github.com/UnitOneAI/SecuritySkills), [agamm/claude-code-owasp](https://github.com/agamm/claude-code-owasp), [awesome-skills/code-review-skill](https://github.com/awesome-skills/code-review-skill), [ksimback/tech-debt-skill](https://github.com/ksimback/tech-debt-skill), [Leonxlnx/unlazy](https://github.com/Leonxlnx/unlazy). The awkward-situation and test lists also come from breaking our own demonstration site.
+Rules are in our own words. Facts: [OWASP threat modelling](https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html) and [SSRF](https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html), [Google on small changes](https://google.github.io/eng-practices/review/developer/small-cls.html). Ideas from: [Google's review guide](https://google.github.io/eng-practices/) and [mattpocock/skills](https://github.com/mattpocock/skills) (read 30 December 2026), [tw93/Waza](https://github.com/tw93/Waza), [Trystan-SA/product-engineer-skills](https://github.com/Trystan-SA/product-engineer-skills), [petrkindlmann/qa-skills](https://github.com/petrkindlmann/qa-skills), [amElnagdy/guard-skills](https://github.com/amElnagdy/guard-skills), [utkusen/sast-skills](https://github.com/utkusen/sast-skills), [UnitOneAI/SecuritySkills](https://github.com/UnitOneAI/SecuritySkills), [agamm/claude-code-owasp](https://github.com/agamm/claude-code-owasp), [awesome-skills/code-review-skill](https://github.com/awesome-skills/code-review-skill), [ksimback/tech-debt-skill](https://github.com/ksimback/tech-debt-skill), [Leonxlnx/unlazy](https://github.com/Leonxlnx/unlazy). The awkward-situation and test lists also come from breaking our own demonstration site.

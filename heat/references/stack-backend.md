@@ -73,6 +73,8 @@ Contents: 1 Choosing · 2 Git and GitHub · 3 npm · 4 Node.js · 5 REST and oth
 - On a busy table: `create index concurrently`, set a `lock_timeout`, and add constraints as `not valid` before validating. Even a quick `alter table` that has to wait makes everyone behind it wait, which is why the timeout matters.
 - A failed `create index concurrently` leaves an invalid index behind. Drop it, then try again.
 - Adding a column with a fixed default is quick, and so is `now()`. A default worked out per row (`gen_random_uuid()`, `clock_timestamp()`), an identity column or a stored generated column rewrites the whole table: add it empty and fill it in batches.
+- **Big tables, one step per release or transaction:** unique rule: build the index `concurrently`, then attach it with `add constraint … unique using index`. Not null: add `check (x is not null) not valid`, validate, `set not null`, drop the check. Filling old rows: small batches with pauses, outside the migration's transaction.
+- **Avoid a `deleted_at` column by default.** Every query must remember it, and foreign keys no longer protect you. Move deleted rows to an archive table instead, unless people really need undo. Personal data must truly go.
 - `unique` allows many nulls. Use `unique nulls not distinct` if only one is allowed.
 - The app's database user is not the owner and cannot drop tables. Never expose the database to the internet.
 
@@ -182,6 +184,7 @@ CMD ["node", "dist/server.js"]
 ## 15. Monitoring
 
 - **Start with:** an outside uptime check, error tracking, structured logs and alerts on disk, memory and failed backups. A managed service is quickest.
+- **One summary line per request**, written at the end: route, status, user ID, time taken, database time, request ID, release. It answers most questions during an incident. No emails, tokens or typed content.
 - Next: request rate, errors, slowness (95th percentile, not the average) and queue length. OpenTelemetry keeps you free to change supplier. Prometheus with Grafana if you can look after it.
 - Tracing (following one request through several services) pays off once there are several services. Pass the request ID along, keep all errors and a sample of the rest, and leave personal data out.
 - `/health` says the process is alive. A separate readiness check covers the database. If the alive check fails whenever the database does, every server restarts at once.
@@ -208,7 +211,7 @@ Do not switch a working project to any of these for fashion.
 | Search | PostgreSQL search, then Elasticsearch, OpenSearch, Meilisearch or Typesense | Move when ranking or typo handling falls short |
 | Analytics over huge tables | ClickHouse, BigQuery | Keep reports off the live database |
 | Queues | PostgreSQL table, BullMQ, SQS, RabbitMQ, Kafka | In that rough order of effort |
-| Simple hosting | Vercel, Netlify, Cloudflare, Render, Railway | Check commercial-use terms, limits and price at higher traffic |
+| Simple hosting | Vercel, Netlify, Cloudflare, Render, Railway | Check commercial-use terms, limits and price at higher traffic. Cloudflare and Supabase: `cloudflare-supabase.md` |
 | CI | GitHub Actions, GitLab CI, Jenkins | Use the one beside the code. Jenkins must be maintained |
 | Secrets | The platform's own store, AWS Secrets Manager, Vault, SOPS | Platform store first |
 | Kubernetes deployment | Helm, Argo CD, Flux | Only if Kubernetes is already justified |

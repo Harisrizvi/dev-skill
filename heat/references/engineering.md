@@ -11,12 +11,23 @@ Contents: 1 Architecture · 2 APIs and webhooks · 3 Access and login · 4 Web s
 - Hosting: static or CDN for content; managed platform and database for apps; your own cluster only with people to run it.
 - Buy login, payments, email delivery and error tracking. Build what makes the product different. Before buying check data export, exit cost, limits and the price at ten times the use.
 
+**Shaping code**
+- Prefer few parts that each do a lot behind a small, simple interface. Test: imagine deleting a part. If its work would spread over many callers, it earns its place; if nothing much changes, it was only a layer.
+- Do not add an interface or plug-in point for one implementation. Wait for the second.
+- Keep decisions in one place and the helpers free of side effects.
+- Put a limit on everything that can grow: loops, retries, queues, lists, uploads, waiting time.
+- Put the unit in the name: `timeout_ms`, `price_cents`.
+- Handle the small errors properly. Serious failures often begin with a minor one that was caught and ignored.
+- Record a decision only when it is hard to undo, would surprise a newcomer, and had a real alternative.
+
 ## 2. APIs and webhooks
 
 - Page every list from day one; adding it later breaks clients. Cap the page size. Page tokens never grant access.
 - Errors: one standard format (`application/problem+json`, RFC 9457). Never leak stack traces.
-- Add fields freely; make a new version only for breaking changes, with an end date. Installed mobile apps keep calling old versions.
-- Writes that may be retried take a random idempotency key. Reject the same key with different data.
+- **What breaks clients:** removing or renaming a field, changing what it means, making an optional input required, stricter checks, or a **new value in a returned list of choices**, which old clients may not expect. Clients ignore fields they do not know and have a default for unknown values.
+- Adding returned fields or optional inputs is safe. Make a new version only for breaking changes, with an end date. Before removing the old one, move its users across and confirm from the logs that nobody calls it. Installed mobile apps keep calling old versions.
+- Writes that may be retried take a random idempotency key, stored per user with the request and the saved reply. Reject the same key with different data. A timeout does not mean the write failed.
+- An action that calls an outside service: save your own state first, call, then save the result, so a retry knows where it stopped.
 - Over a limit: `429` with `Retry-After`. Clients retry only safe calls, with growing random delays and a cap. Every outgoing call has a timeout.
 - Accept and return only listed fields. Never bind a whole request to a model or return a whole record.
 - If the server fetches an address supplied by a user, allow only known destinations and block internal ones.
