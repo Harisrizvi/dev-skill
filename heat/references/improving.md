@@ -4,9 +4,9 @@ Read this for `.heat improve` and `.heat learn` (also typed `/heat …`). The us
 
 | Message | Do |
 | --- | --- |
-| `/heat improve` | Find the weakest area yourself, then run all the steps on it |
-| `/heat improve design` | Run all the steps on that topic only |
-| `/heat learn: <something>` | Save that one lesson: steps 4, 5, 7 and 8. Research only if it is a link, or a fact that needs checking |
+| `/heat improve` | Find the weakest area yourself, then run all the steps on it, and make a demo |
+| `/heat improve design` | Run all the steps on that topic only, and make a demo |
+| `/heat learn: <something>` | Save that one lesson: steps 4, 5, 7 and 8. Research only if it is a link, or a fact that needs checking. No demo unless the user asks |
 
 **If the request is huge** ("read 2,000 repos"), do not try and do not pretend. Say why: reading that much means skimming, most of it repeats, and a longer skill works worse. Pick about 25 of the best sources and carry on.
 
@@ -20,6 +20,22 @@ Read this for `.heat improve` and `.heat learn` (also typed `/heat …`). The us
 6. **Test old against new.** Do one small, realistic task with the old version (`git show HEAD:…`) and the new one, with the same wording. Write the checks before starting, and run the results for real where possible. Report every check, including ties and losses. If the new version is not better, say so and cut the change. Say what weakens the test: the same author, one task, or checks chosen to fit. Separate helpers who see only one version make it fairer, when the user allows helpers.
 7. **Check before showing.** Links and guide names work, no line contradicts another, nothing private is in it: no passwords, client names, personal details or notes from other projects. Add one dated line to the log in `sources.md`.
 8. **Show, then ask.** What changed and why, the reading record, the test result, what is still unchecked. Say if the repository is public. End with **"Ready to push?"** and push only after a yes.
+
+## The demo
+
+After every `improve`, build **one original demo** that shows what was learned. It may be short, but it must look like a premium studio made it. A tidy diagram or a page of boxes is not a demo.
+
+1. Follow `studio-design.md`: read the design log, show **three very different directions** with their scores and what was rejected, and wait for a choice. Nothing under 9 is shown.
+2. Pick one idea from the new lessons that people can see or try. Made-up data only, no real database or account, and say on the page that it is made up.
+3. No client names, copied designs or personal details.
+4. Build it outside the repository, so nothing is published by accident. Test it on phone and desktop sizes, by keyboard, with reduced motion and for console errors. If it claims to show how something behaves, check it against the real thing where possible.
+5. Show screenshots of both sizes and a private preview, say what was not tested, then stop and wait.
+6. Only if the user likes it, ask **"Add this to GitHub?"**. This is a separate question from "Ready to push?", and a yes to one is not a yes to the other.
+7. Only after that yes: put it in `demos/<name>/`, beside the `heat` folder and never inside it, so installing heat stays small. Add its picture, one line and a live link to the README. Check that the live link works. If hosting must be switched on for the link to work, say so and ask first.
+
+## Rounds and stages
+
+The long plan is in `ROADMAP.md`, beside the `heat` folder. `/heat continue` does its next unfinished round and `/heat next stage` moves on after a check and a yes. Each round is saved on its own branch, never straight on `main`, and `ROADMAP.md` is updated in the same change. An installed copy of heat may not have the file: read it from the repository listed as `origin`, or ask the user for it.
 
 ## Where to save
 

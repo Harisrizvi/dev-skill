@@ -1,0 +1,64 @@
+# Roadmap
+
+What heat learns next, in order. This file sits outside the `heat` folder, so installing the skill stays small. The rules for each round are in [improving.md](heat/references/improving.md).
+
+**Now:** stage 1. Round 1 is finished. Next is round 2 (3D and WebGL).
+
+## Commands
+
+| Write | What happens |
+| --- | --- |
+| `/heat next stage` | Check that the current stage is really finished, list what is still weak, and ask. After a yes, start round 1 of the next stage |
+| `/heat continue` | Carry on with the current stage: the next unfinished round below |
+| `/heat monthly update` | Look after a live shop or site for the month: new products, sale banners, stock, backups, updates, a short report. The full checklist is written in stage 2. Until then, say so and do the parts that can be done safely |
+
+A plain "continue", without `/heat`, is not this command. It means whatever the project's own instructions say.
+
+## How a round works
+
+1. Work on one topic only, on its own branch: `heat/stage-<n>-round-<n>-<topic>`. Never straight to `main`.
+2. Read the best sources whole. Record honestly what was read, what was read in part, and what was blocked.
+3. Test old against new. Keep only what makes the work better, and say what lost.
+4. Update this file, the guides and the lesson log. Show the changes and ask before pushing.
+5. A stage ends with something real that proves it, not with a longer skill.
+
+## Stage 1: Websites
+
+Proof: one full website for a made-up luxury brand.
+
+| Round | Topic | State |
+| --- | --- | --- |
+| 1 | Design and motion | Done: guide written, three directions made, the chosen one built whole and approved. Not yet tried on a real phone, Safari or Firefox |
+| 2 | 3D and WebGL: models, light, materials, loading, weak phones | Not started |
+| 3 | Front end: structure, components, forms, accessibility | Not started |
+| 4 | Back end and databases | Not started |
+| 5 | Login and security | Not started |
+| 6 | Speed and SEO | Not started |
+| 7 | Testing and launch | Not started |
+
+## Stage 2: E-commerce websites
+
+A normal website with a shop built in, not a shop with a website stuck on.
+
+- **Shop:** products, sizes, stock, search, cart, checkout, discounts, orders, delivery, returns
+- **Paying:** cash on delivery, cards, JazzCash, Easypaisa, bank transfer. Read each provider's own current documents first, and test with its test account
+- **Owner's page:** adding a product, changing a price and handling an order must be easy for someone who is not technical
+- **Monthly upkeep:** new products, sale banners, stock, backups, updates, reports. This becomes `/heat monthly update`
+- **Choosing:** when Shopify, WooCommerce or a custom shop is right, with real yearly costs
+- **Awkward cases:** the last item bought twice, a payment that arrives late or twice, a parcel refused at the door, a discount used again, a return after a sale
+
+Proof: a working shop for a made-up brand, ordered from on a phone by each payment type in test mode.
+
+## Stage 3: Apps
+
+Gym, health and booking apps: accounts, plans, reminders, working offline, store rules, and extra care with health data.
+
+Proof: one booking app running on a phone.
+
+## Stage 4: Money apps
+
+Banking-style design, security and privacy: clear balances, safe transfers, limits, records that cannot be quietly changed, and what the law asks for.
+
+A guide does not make heat a bank, a lawyer or a security auditor. Anything that moves real money needs a licensed partner and an independent security test first.
+
+Proof: a demonstration with made-up money only, attacked on purpose, with the results written down.

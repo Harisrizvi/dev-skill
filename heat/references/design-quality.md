@@ -1,6 +1,6 @@
 # Design that does not look generated
 
-Read this when designing or judging how something looks, choosing colours, or building a dashboard or staff screen. The short design and animation rules are in `SKILL.md`.
+For a website or demo that has to impress, read `studio-design.md` as well. Read this one when judging how something looks, choosing colours, or building a dashboard or staff screen. The short design and animation rules are in `SKILL.md`.
 
 Contents: 1 Before drawing · 2 Signs of a generic design · 3 Fixing an existing design · 4 Colour · 5 Dashboards and staff screens · 6 Charts · 7 Motion on long pages · 8 Checking · 9 Sources
 
@@ -84,7 +84,7 @@ Do not swap one uniform for another: cream paper with a serif, or black with one
   - counts of 0, 1 and 1,284; a thousand rows; the longest translation; browser text at 200%
 - For each long text decide: **wrap** names and titles, **cut the end** of extra details with a way to see the rest, **cut the middle** of file names, and **never cut** prices, dates or totals.
 - States: hover, focus, pressed, disabled, loading, empty, error.
-- Write scores or opinions only next to what was seen. Do not grade your own work "10/10".
+- Write scores only next to what was seen. Score your own work before showing it (`studio-design.md`, section 11), and call it a filter, not proof.
 
 ## 9. Sources
 

@@ -12,6 +12,8 @@ Nothing here is needed to do a job. It records where the rules came from. Guides
 - 2026-12-24: Front-end and back-end tool guides, after checking heat against the roadmap.sh full-stack roadmap and the roadmaps it links to.
 - 2026-12-24: Quality and design-quality guides, plus databases, Kubernetes, reliability targets, pricing, retention and AI crawlers, from public Claude skills on GitHub. Key facts were checked against official documentation, because some popular skills were wrong or out of date.
 - 2026-12-30: Cloudflare and Supabase guide; better steps for finding bugs, API and database changes, stretch-testing screens, newer browser features, and missing pages in single-page apps. The improvement process is now written down in `improving.md`. This log and the sources moved here so `SKILL.md` loads faster.
+- 2026-12-30: Every `improve` now ends with one small original demo, shown first and added to GitHub only after its own yes.
+- 2026-12-30: Stage 1, round 1. The first demo was rejected for looking basic, so the bar was raised: new `studio-design.md` and `design-log.md`, three directions before any build, strict scoring, and a long plan in `ROADMAP.md`.
 
 ## Read on 30 December 2026
 
@@ -53,3 +55,20 @@ What was really read, and how much. "Last change" is the newest change in the re
 - [mithi/react-philosophies](https://github.com/mithi/react-philosophies)
 - [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance)
 - Headings only: [clean-code-javascript](https://github.com/ryanmcdermott/clean-code-javascript), [css-protips](https://github.com/AllThingsSmitty/css-protips), [domain-driven-hexagon](https://github.com/Sairyss/domain-driven-hexagon), [karanpratapsingh/system-design](https://github.com/karanpratapsingh/system-design)
+
+## Read for stage 1, round 1 (design and motion), 30 December 2026
+
+| Source | Read |
+| --- | --- |
+| Codrops case studies by the studios themselves: [Bonhomme](https://tympanus.net/codrops/2026/08/03/the-story-is-in-the-interaction-bonhommes-digital-experiences-for-luxury-brands), [Emotion Agency](https://tympanus.net/codrops/2026/12/18/emotion-agency/), [The Spark](https://tympanus.net/codrops/2026/01/09/the-spark-engineering-an-immersive-story-first-web-experience/), [Telha Clarke](https://tympanus.net/codrops/2026/02/25/reshaping-telha-clarkes-digital-home-from-wordmark-to-motion-system/), [What the Rain Saw](https://tympanus.net/codrops/2026/12/02/what-the-rain-saw), [kinetic type with GSAP](https://tympanus.net/codrops/2026/11/10/kinetic-typography-gsap) | Whole text. Some code samples did not load |
+| Codrops case studies: [Noho](https://tympanus.net/codrops/2026/10/15/noho-redesign), [Trionn](https://tympanus.net/codrops/2026/07/15/the-architecture-behind-trionn-coordinating-gsap-three-js-lenis-and-web-audio/) | Most of the text; the end was cut off |
+| Two sites the owner named as the level to reach | Opened on desktop and phone: one whole home page, one home page only |
+| [Oryzo](https://oryzo.ai) | Whole page on desktop and phone. Some fonts were blocked, so its type was not judged |
+| [Lusion](https://lusion.co) | First screen only: it went back to its loader when scrolled |
+| [CSS Design Awards](https://www.cssdesignawards.com) | Winners lists only |
+| [The FWA](https://thefwa.com) | Menus only: the content did not load |
+| [Awwwards](https://www.awwwards.com) | **Failed** (server error). Search summaries of its 2026 winners only |
+| [Active Theory](https://activetheory.net) and four other winners | **Did not display here**: unsupported browser or blocked files |
+| Clay perfume craft of Kannauj, for the demonstration | Search summaries only |
+| Unsplash, Pexels | **Refused automated access.** No photos were taken from them |
+| Wikimedia Commons | Refused at first, then allowed slowly. Three photos chosen; the licence and author were read on each photo's own page |
