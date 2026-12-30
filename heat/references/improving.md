@@ -23,14 +23,19 @@ Read this for `.heat improve` and `.heat learn` (also typed `/heat …`). The us
 
 ## The demo
 
-After every `improve`, build **one small, original demo** that shows what was learned.
+After every `improve`, build **one original demo** that shows what was learned. It may be short, but it must look like a premium studio made it. A tidy diagram or a page of boxes is not a demo.
 
-1. Pick one idea from the new lessons that people can see or try. Made-up data only, no real database or account, and say on the page that it is made up.
-2. No client names, copied designs or personal details.
-3. Build it outside the repository, so nothing is published by accident. Test it on phone and desktop sizes, by keyboard, with reduced motion and for console errors. If it claims to show how something behaves, check it against the real thing where possible.
-4. Show screenshots of both sizes and a private preview, say what was not tested, then stop and wait.
-5. Only if the user likes it, ask **"Add this to GitHub?"**. This is a separate question from "Ready to push?", and a yes to one is not a yes to the other.
-6. Only after that yes: put it in `demos/<name>/`, beside the `heat` folder and never inside it, so installing heat stays small. Add its picture, one line and a live link to the README. Check that the live link works. If hosting must be switched on for the link to work, say so and ask first.
+1. Follow `studio-design.md`: read the design log, show **three very different directions** with their scores and what was rejected, and wait for a choice. Nothing under 9 is shown.
+2. Pick one idea from the new lessons that people can see or try. Made-up data only, no real database or account, and say on the page that it is made up.
+3. No client names, copied designs or personal details.
+4. Build it outside the repository, so nothing is published by accident. Test it on phone and desktop sizes, by keyboard, with reduced motion and for console errors. If it claims to show how something behaves, check it against the real thing where possible.
+5. Show screenshots of both sizes and a private preview, say what was not tested, then stop and wait.
+6. Only if the user likes it, ask **"Add this to GitHub?"**. This is a separate question from "Ready to push?", and a yes to one is not a yes to the other.
+7. Only after that yes: put it in `demos/<name>/`, beside the `heat` folder and never inside it, so installing heat stays small. Add its picture, one line and a live link to the README. Check that the live link works. If hosting must be switched on for the link to work, say so and ask first.
+
+## Rounds and stages
+
+The long plan is in `ROADMAP.md`, beside the `heat` folder. `/heat continue` does its next unfinished round and `/heat next stage` moves on after a check and a yes. Each round is saved on its own branch, never straight on `main`, and `ROADMAP.md` is updated in the same change. An installed copy of heat may not have the file: read it from the repository listed as `origin`, or ask the user for it.
 
 ## Where to save
 

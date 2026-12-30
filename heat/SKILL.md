@@ -1,6 +1,6 @@
 ---
 name: heat
-description: A developer playbook for building websites, web apps, back ends (including Cloudflare and Supabase) and mobile apps with modern design, animation, security and testing, and for writing and editing anything on them, such as web pages, blog posts, articles, product and service copy, emails, interface text and SEO. Use this skill whenever the user writes ".heat" or "/heat", or says "use heat" or "heat skill", anywhere in a message, even with no other instructions or in the middle of other work. Also use it when they say "/heat learn", "/heat improve" (or with a dot, with or without a topic) or ask to add something to heat, which updates the skill itself.
+description: A developer playbook for building websites, web apps, back ends (including Cloudflare and Supabase) and mobile apps with modern design, animation, security and testing, and for writing and editing anything on them, such as web pages, blog posts, articles, product and service copy, emails, interface text and SEO. Use this skill whenever the user writes ".heat" or "/heat", or says "use heat" or "heat skill", anywhere in a message, even with no other instructions or in the middle of other work. Also use it when they say "/heat learn", "/heat improve" (or with a dot, with or without a topic) "/heat next stage", "/heat continue", "/heat monthly update", or ask to add something to heat.
 ---
 
 # heat
@@ -16,6 +16,8 @@ A playbook built from studying top-rated GitHub repositories and advanced CodePe
 | `.heat improve` | Find the weakest area of this skill and improve it. Follow `references/improving.md` |
 | `.heat improve` and a topic | The same, for that topic only |
 | `.heat learn:` and a lesson or link | Save that one lesson. Follow `references/improving.md` |
+| `.heat next stage`, `.heat continue` | Carry on teaching heat, following `ROADMAP.md` in the skill's repository, beside the `heat` folder. A plain "continue" is not this |
+| `.heat monthly update` | Monthly care of a live site or shop. See the same file |
 
 `/heat …` means the same as `.heat …`.
 
@@ -23,7 +25,7 @@ A playbook built from studying top-rated GitHub repositories and advanced CodePe
 
 1. **Look before building.** Read the existing site or code first. If they already have a design, keep it and change only what they asked for. A redesign nobody requested wastes their time, even a good one.
 2. **Pick the sections that apply.** A landing page does not need the database rules. Do not recite the rules; let them show in the work.
-3. **Aim higher than a template.** For visual work, choose one memorable idea that suits the subject and build it well. When looking for inspiration, search by specific keywords for advanced work; trending pages alone are too shallow. Ordinary stacked sections with small effects read as amateur, however tidy they are.
+3. **Look like a premium studio made it.** For any new site, page or demo, read `references/studio-design.md` and `references/design-log.md` first. One strong idea from the brand's story, three very different directions, then wait for a choice. Score the work like a strict art director and never show anything under 9. Ordinary stacked sections with small effects read as amateur, however tidy they are.
 4. **Write original code.** Learn how an effect works, then build your own version. Check the licence before using anyone's code or components.
 5. **Check the result.** Open it at phone and desktop widths, use it by keyboard, try bad data, and look for console errors. For anything people sign in to, book, buy or cancel, go through the awkward situations in `references/quality.md` too: repeats, too late, already done, signed out, failed half way. If you cannot run it here, say what was not checked.
 6. **Preview before publishing.** Show the result and wait for a yes before anything goes live. Save the old version first so it can be restored, then test the real address afterwards.
@@ -43,6 +45,7 @@ The rules in this file are the short version. Before starting, read the guides t
 | **Anything on Cloudflare or Supabase** | `references/cloudflare-supabase.md` |
 | Back end, APIs, login, security, releases, moving a site, monitoring, test planning | `references/engineering.md` |
 | Fixing a bug, reviewing code, writing tests, checking a feature before release | `references/quality.md` |
+| **A website, landing page or demo where the look matters** | `references/studio-design.md` and `references/design-log.md` |
 | Choosing a look, colours, a dashboard or staff screen, or a design that feels generic | `references/design-quality.md` |
 | Ads, analytics, A/B tests, email sending, shops, subscriptions, marketplaces, bookings, app stores | `references/growth-commerce.md` |
 | A chatbot, AI feature or agent, or safe use of AI for coding | `references/ai-features.md` |
@@ -54,7 +57,7 @@ The rules in this file are the short version. Before starting, read the guides t
 
 ## Improving heat
 
-This skill does not change by itself. For `improve` and `learn`, read `references/improving.md` first and follow all of it. Always: pick the best few sources over thousands, say what was really read, keep private details out, show the changes, and ask "Ready to push?" before pushing. After an `improve`, make one small demo and show it; it goes on GitHub only after its own yes.
+This skill does not change by itself. For `improve` and `learn`, read `references/improving.md` first and follow all of it. Always: pick the best few sources over thousands, say what was really read, keep private details out, show the changes, and ask "Ready to push?" before pushing. After an `improve`, make one demo that passes `references/studio-design.md` and show it; it goes on GitHub only after its own yes.
 
 If the user corrects you while heat is in use and the correction would help next time, offer once, at the end, to add it. Where the rules came from is in `references/sources.md`; it is not needed for a job.
 

@@ -4,7 +4,7 @@ A developer skill for [Claude](https://claude.com/claude-code). The skill is cal
 
 ## heat
 
-It helps Claude plan, design, build, write and check websites and apps. It is a set of short rules, plus twelve detailed guides that Claude opens only when a job needs them.
+It helps Claude plan, design, build, write and check websites and apps. It is a set of short rules, plus thirteen detailed guides that Claude opens only when a job needs them.
 
 ![The first screen of a demonstration site built with heat: a cross-section of a rocky shore under water, with the headline "Walk where the sea was"](docs/example-desktop.png)
 
@@ -21,6 +21,7 @@ It helps Claude plan, design, build, write and check websites and apps. It is a 
 | [cloudflare-supabase.md](heat/references/cloudflare-supabase.md) | Workers, D1, Turnstile, R2, row level security, keys, launch checks |
 | [engineering.md](heat/references/engineering.md) | Architecture, access, security, releases, incidents |
 | [quality.md](heat/references/quality.md) | Fixing bugs, awkward situations, business-rule abuse, tests that notice, code review |
+| [studio-design.md](heat/references/studio-design.md) | Studio-level websites: finding the idea, type, motion, WebGL, phone design, scoring |
 | [design-quality.md](heat/references/design-quality.md) | Avoiding the generic AI look, colour, dashboards, charts |
 | [writing.md](heat/references/writing.md) | Every kind of web copy, and which format to use when |
 | [content-seo.md](heat/references/content-seo.md) | Keywords, technical SEO, audits |
@@ -28,7 +29,7 @@ It helps Claude plan, design, build, write and check websites and apps. It is a 
 | [ai-features.md](heat/references/ai-features.md) | Chatbots, AI features and agents |
 | [laws-and-dates.md](heat/references/laws-and-dates.md) | Laws, deadlines, versions and browser support, with links and the date checked |
 
-Two more files are not guides for a job: [improving.md](heat/references/improving.md) says how the skill improves itself, and [sources.md](heat/references/sources.md) holds the lesson log and an honest record of what was read.
+Three more files are not guides for a job: [improving.md](heat/references/improving.md) says how the skill improves itself, [design-log.md](heat/references/design-log.md) lists past designs so that none is repeated, and [sources.md](heat/references/sources.md) holds the lesson log and an honest record of what was read.
 
 ## Install
 
@@ -59,8 +60,10 @@ If you already have a skill folder called `heat`, rename it first. Start a new s
 | `/heat improve` | Claude finds the weakest part of the skill, researches it and improves it |
 | `/heat improve design` | The same, for one topic |
 | `/heat learn: <something>` | Claude saves one lesson or link to your copy |
+| `/heat continue`, `/heat next stage` | Claude carries on with the [roadmap](ROADMAP.md): websites, shops, apps, money apps |
+| `/heat monthly update` | Monthly care of a live site or shop. The full checklist comes with stage 2 |
 
-Both show you the changes first and never push without a yes.
+Improving and learning show you the changes first and never push without a yes.
 
 To update, run `git pull` in the cloned folder and copy `heat` across again. This replaces any lessons you taught your own copy, so save those first.
 
