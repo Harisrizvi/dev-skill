@@ -26,7 +26,8 @@ Never: flat boxes, plain card grids, toy colours, default fonts, or one of the u
 3. **Aim for cinematic and expensive:** real light, texture and depth, rich controlled colour, refined type, lots of space.
 4. **Nothing covers a headline, logo or price,** at any scroll position or width. This also ends the trick of standing a product in front of its own name.
 5. **Compare side by side** with the best sites the owner has named and with the last demo they approved. If the new one looks weaker than any of them, reject it.
-6. **The owner's opinion beats the maker's score.**
+6. **The colours look professional and the site is complete.** A marketplace with a striking first screen was rejected as "not professional" and "not a complete site". One white or near-white ground, one dark ink, one accent used for buttons. Then the pages people expect: menu, search, list, places, help, about, host, footer, and a home page that answers who, what, how much, how it works and what if it goes wrong.
+7. **The owner's opinion beats the maker's score.**
 
 ## 2. Find the idea
 
@@ -41,7 +42,7 @@ Never: flat boxes, plain card grids, toy colours, default fonts, or one of the u
 
 For a new site or a big redesign, show **three very different directions** and wait for a choice. They must differ in idea, type, colour, picture **and** in what the visitor does. Three colour versions of one layout count as one direction. A useful split is a **place**, an **object** and **language**.
 
-Each needs a working first screen, two or three more moments and its own phone version: enough to judge the feeling, not a finished site. Read `design-log.md` first and do not repeat anything in it. Add the new ones after.
+Each needs a working first screen, two or three more moments and its own phone version: enough to judge the feeling, not a finished site. **For a shop, marketplace or service, build the whole home page and one inner page as well.** People judge those by whether they look like a real business, and a poster cannot show that. Read `design-log.md` first and do not repeat anything in it. Add the new ones after.
 
 ## 4. Type
 

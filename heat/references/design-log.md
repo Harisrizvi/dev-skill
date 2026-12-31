@@ -18,9 +18,12 @@ Read this before starting any design, and add to it after. **Never repeat a desi
 | 2026-12-31 | Fashion shop, direction 2 (made up) | Clothes that look ordinary until a light hits them. The page is almost dark, the visitor fires a camera flash and each flash is another piece | High-contrast Italian serif with a plain geometric sans. Near-black earth, bone, dark pink, deep green | **Chosen by the owner** |
 | 2026-12-31 | The full site of direction 2, with a working shop (made up) | Light decides what you see: a flash on the first screen, one jacket under four lamps, a delivery evening that lights up like a window, an order whose photo gets brighter as the parcel comes nearer | The same serif and sans. Every product page takes its dark colour from its own photo | **Approved by the owner** and published as a demo |
 | 2026-12-31 | Fashion shop, direction 3 (made up) | Every piece exists in black and in white. Two worlds share the screen and the visitor drags the edge; choosing the colour turns the whole page over | Tall narrow light sans. Black, white and greys only | Shown, not chosen |
-| 2026-12-31 | Travel marketplace, direction 1 (made up) | Height. The page climbs from the sea to 4,100 metres; full-screen photos change through haze, and the list is a skyline of photo columns, each as tall as its place | Very narrow heavy sans, thin giant numbers. Photo colour, pale sky, one mustard yellow | Shown, waiting for a choice |
-| 2026-12-31 | Travel marketplace, direction 2 (made up) | Hands. "What would you like to do with your hands?" and six giant verbs beside real hands at work; the price is a photo of loom threads divided between the people it goes to | Soft blackletter-like serif. Madder red, indigo, cool white | Shown, waiting for a choice |
-| 2026-12-31 | Travel marketplace, direction 3 (made up) | Loudness. One sentence is the search, and a slider makes the whole page quieter or louder; each photo is cut into the sound of its hours | One sans from thin and narrow to heavy and wide. Fog, night blue, ember brown | Shown, waiting for a choice |
+| 2026-12-31 | Travel marketplace, direction 1 (made up) | Height. The page climbs from the sea to 4,100 metres; full-screen photos change through haze, and the list is a skyline of photo columns, each as tall as its place | Very narrow heavy sans, thin giant numbers. Photo colour, pale sky, one mustard yellow | Chosen, built in full, then **rejected**: "the design and colors are not professional its not a complete site" |
+| 2026-12-31 | Travel marketplace, direction 2 (made up) | Hands. "What would you like to do with your hands?" and six giant verbs beside real hands at work; the price is a photo of loom threads divided between the people it goes to | Soft blackletter-like serif. Madder red, indigo, cool white | Not chosen |
+| 2026-12-31 | Travel marketplace, direction 3 (made up) | Loudness. One sentence is the search, and a slider makes the whole page quieter or louder; each photo is cut into the sound of its hours | One sans from thin and narrow to heavy and wide. Fog, night blue, ember brown | Not chosen |
+| 2026-12-31 | Travel marketplace, second try, direction 1 (made up) | You are invited. Every listing is an invitation in the host's own words, with a letter; a wide lake photo with the headline under it, then a search bar | Light wide serif with a plain sans. White, deep green, a little brass | Shown, waiting for a choice |
+| 2026-12-31 | Travel marketplace, second try, direction 2 (made up) | The right month. Twelve months under the photo change the picture, headline, accent and list; one chart shows the season of everything | One firm sans. Ink navy, white, one accent for each month | Shown, waiting for a choice |
+| 2026-12-31 | Travel marketplace, second try, direction 3 (made up) | How long have you got? Two hours, half a day, a day or a night, answered at once; "a day" gives full days with road and meals checked | One friendly sans, soft corners. Turquoise photo, teal, white | Shown, waiting for a choice |
 
 ## Rejected before showing
 
@@ -94,3 +97,11 @@ From the full marketplace (direction 1 of 3, "height", was chosen; the red panel
 - A message bar along the bottom that covered the price and the book button while the page was loading. Now a thin line.
 - Columns two screens tall on a seller's page with two offers: empty space. The same idea needs its own scale for two items and for fifteen.
 - The footer drawn before the page: everything jumped. Hold the space until the page is there.
+
+From the rejected marketplace and its three replacements:
+
+- The full build kept the idea of the direction (haze, giant numbers, a mustard button) on every page. The owner found it unprofessional and incomplete. Our reading: boldness belongs in one place, and everything else must look like a business people trust with money.
+- "A day" gave the same list as "half a day". Try every option of a choice and compare the answers, not only that each gives one.
+- Nonsense in the search still said "These fit". When nothing was understood, say so and show an example.
+- Two bars fixed to the bottom of a phone, compare and book: one hid the other. Only one at a time, and on a page with a price the booking bar wins.
+- Columns of a comparison table grew with their text, so the photos had different sizes. Fix the column widths.
