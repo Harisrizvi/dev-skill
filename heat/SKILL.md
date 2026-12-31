@@ -17,7 +17,7 @@ A playbook built from studying top-rated GitHub repositories and advanced CodePe
 | `.heat improve` and a topic | The same, for that topic only |
 | `.heat learn:` and a lesson or link | Save that one lesson. Follow `references/improving.md` |
 | `.heat next stage`, `.heat continue` | Carry on teaching heat, following `ROADMAP.md` in the skill's repository, beside the `heat` folder. A plain "continue" is not this |
-| `.heat monthly update` | Monthly care of a live site or shop. See the same file |
+| `.heat monthly update` | Monthly care of a live site or shop. Follow `references/shop.md`, section 10 |
 
 `/heat …` means the same as `.heat …`.
 
@@ -25,7 +25,7 @@ A playbook built from studying top-rated GitHub repositories and advanced CodePe
 
 1. **Look before building.** Read the existing site or code first. If they already have a design, keep it and change only what they asked for. A redesign nobody requested wastes their time, even a good one.
 2. **Pick the sections that apply.** A landing page does not need the database rules. Do not recite the rules; let them show in the work.
-3. **Look like a premium studio made it.** For any new site, page or demo, read `references/studio-design.md` and `references/design-log.md` first. One strong idea from the brand's story, three very different directions, then wait for a choice. Score the work like a strict art director and never show anything under 9. Ordinary stacked sections with small effects read as amateur, however tidy they are.
+3. **Look like a premium studio made it.** For any new site, page or demo, read `references/studio-design.md` and `references/design-log.md` first. One strong idea from the brand's story, three very different directions, then wait for a choice. Real things are shown in real, licensed photos, never drawn; nothing covers a headline, logo or price. Compare it side by side with the sites the owner admires: weaker than any means rejected, whatever score you gave. Ordinary stacked sections with small effects read as amateur, however tidy they are.
 4. **Write original code.** Learn how an effect works, then build your own version. Check the licence before using anyone's code or components.
 5. **Check the result.** Open it at phone and desktop widths, use it by keyboard, try bad data, and look for console errors. For anything people sign in to, book, buy or cancel, go through the awkward situations in `references/quality.md` too: repeats, too late, already done, signed out, failed half way. If you cannot run it here, say what was not checked.
 6. **Preview before publishing.** Show the result and wait for a yes before anything goes live. Save the old version first so it can be restored, then test the real address afterwards.
@@ -41,13 +41,20 @@ The rules in this file are the short version. Before starting, read the guides t
 | --- | --- |
 | A new product, scope, user research, forms, accessibility, languages, handover | `references/product.md` |
 | HTML, CSS, Tailwind, JavaScript, TypeScript, React, Next.js, Astro, front-end tools and speed | `references/stack-frontend.md` |
+| **Forms, buttons, dialogs, search, accessible parts** | `references/forms-components.md` |
 | Node.js, REST, JWT and OAuth, PostgreSQL, Redis, Git, Linux, Docker, AWS, CI/CD, Terraform, monitoring tools | `references/stack-backend.md` |
+| **A slow page, long lists, product and category pages** | `references/speed.md` |
+| **Accounts, sign-in, password reset, roles** | `references/sign-in.md` |
+| **Orders, payments, bookings, limits, background jobs, backups** | `references/data-recipes.md` |
 | **Anything on Cloudflare or Supabase** | `references/cloudflare-supabase.md` |
 | Back end, APIs, login, security, releases, moving a site, monitoring, test planning | `references/engineering.md` |
+| **The week before launch, launch day, checking a live site** | `references/launch.md`, and run `scripts/check-site.mjs` |
 | Fixing a bug, reviewing code, writing tests, checking a feature before release | `references/quality.md` |
 | **A website, landing page or demo where the look matters** | `references/studio-design.md` and `references/design-log.md` |
+| **A real 3D model on a page**, three.js, React Three Fiber, WebGL | `references/webgl-3d.md` |
 | Choosing a look, colours, a dashboard or staff screen, or a design that feels generic | `references/design-quality.md` |
-| Ads, analytics, A/B tests, email sending, shops, subscriptions, marketplaces, bookings, app stores | `references/growth-commerce.md` |
+| **Anything that sells: shop, basket, checkout, cash on delivery, orders, returns** | `references/shop.md` |
+| Ads, analytics, A/B tests, email sending, subscriptions, marketplaces, bookings, app stores | `references/growth-commerce.md` |
 | A chatbot, AI feature or agent, or safe use of AI for coding | `references/ai-features.md` |
 | Writing or editing any words | `references/writing.md` |
 | Keywords, SEO, content planning and audits | `references/content-seo.md` |
@@ -107,6 +114,7 @@ Write our own versions of these. Do not copy pen code or artwork.
 - Build one continuous world with a camera that travels on scroll, not a separate effect in each section. Real HTML sections set the camera stops, so text, links and keyboard use still work.
 - Pause the camera while a caption is being read, and fade the caption out as the camera leaves.
 - Light sells it more than detail: few light sources, reflections, soft falloff, near-black everywhere else. Add faint noise to dark gradients to hide banding.
+- Metal and glass need something to reflect. Never ship a model as exported, and free its memory when it closes: `references/webgl-3d.md`.
 - Fake the glow with additive planes or sprites. Full-screen bloom is heavy on integrated graphics.
 - Lower the resolution automatically when frames run slow, and move by elapsed time, so a slow screen still shows the opening on time.
 - Give a normal page with real images when WebGL or scripts are missing, and still camera stops for reduced motion.
@@ -116,8 +124,9 @@ Write our own versions of these. Do not copy pen code or artwork.
 ### Front end
 
 - Real HTML first: one `h1`, ordered headings, a `main` element, labelled inputs, alt text, visible keyboard focus.
-- Main content should appear within 2.5 seconds.
+- Main content should appear within 2.5 seconds. Never hide the first heading or picture until a script reveals it: `references/speed.md`.
 - React: do not store what can be calculated. Keep state close to where it is used. Keep components small.
+- After a refusal, a delete, a closed window or a new page, decide where the keyboard goes. Do not disable a submit button. Details: `references/forms-components.md`.
 - A little duplication is cheaper than the wrong abstraction. Think before adding a dependency.
 - Never put untrusted text into `innerHTML`. Never use `eval`.
 
@@ -151,7 +160,8 @@ Write our own versions of these. Do not copy pen code or artwork.
 - Measure first, then optimise.
 - Store money as decimals, never floating point.
 - Change a live database in steps that work with both old and new code; never drop a column in the release that stops using it.
-- A backup counts only after a test restore.
+- Let the database refuse repeats and hold limits (unique keys, one-statement updates). Checking first and saving after fails in a crowd: `references/data-recipes.md`.
+- A backup counts only after a test restore, in which the app signs in.
 - Before any database command, know whether it hits the live one. Local and live are often one flag apart.
 - Start caching with cache-aside plus an expiry time.
 - Sharding, splitting databases and duplicating data all add real complexity. Use them only when measurements demand it.
@@ -165,6 +175,7 @@ Write our own versions of these. Do not copy pen code or artwork.
 - On every request, check on the server that this user may act on this exact record. Being logged in is not enough.
 - A limit per request is not a limit per person. Try to beat each business rule by repeating, going late, going twice at once and skipping steps.
 - When the browser talks straight to the database (Supabase, Firebase), the access rules are the security. Test them as a visitor and as two different people.
+- Sign-in, reset links and email changes: use a maintained library, then attack it with the list in `references/sign-in.md`.
 - Least privilege; never run as root. Check redirects. Hide error details from users.
 - Scan dependencies regularly and use two-factor sign-in on publishing accounts.
 
@@ -200,4 +211,4 @@ These rules always apply:
 - Prove the tests work: break the code on purpose and see a test fail. Tests that never fail are decoration.
 - Fixing a bug: first build one quick check that fails every time because of it. Then find the cause in one sentence, fix it, and keep the check as a test.
 - After any refused or failed form, everything typed is still there.
-- One simple browser test that visits every page is cheap and catches a lot.
+- One simple browser test that visits every page is cheap and catches a lot. Before and after a launch also run `scripts/check-site.mjs`.

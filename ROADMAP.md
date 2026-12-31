@@ -2,7 +2,7 @@
 
 What heat learns next, in order. This file sits outside the `heat` folder, so installing the skill stays small. The rules for each round are in [improving.md](heat/references/improving.md).
 
-**Now:** stage 1. Round 1 is finished. Next is round 2 (3D and WebGL).
+**Now:** stage 2. The seven rounds of stage 1 and the first five of stage 2 are finished, and merged into `main`. The shop behind the full demo is built, tested and kept; its first look was rejected by the owner. The new look, with real photos, was approved and is [a demo](demos/wait-for-dark). Next: ask the owner what is still weak before stage 2 is called finished.
 
 ## Commands
 
@@ -10,7 +10,7 @@ What heat learns next, in order. This file sits outside the `heat` folder, so in
 | --- | --- |
 | `/heat next stage` | Check that the current stage is really finished, list what is still weak, and ask. After a yes, start round 1 of the next stage |
 | `/heat continue` | Carry on with the current stage: the next unfinished round below |
-| `/heat monthly update` | Look after a live shop or site for the month: new products, sale banners, stock, backups, updates, a short report. The full checklist is written in stage 2. Until then, say so and do the parts that can be done safely |
+| `/heat monthly update` | Look after a live shop or site for the month: new products, sale banners, stock, backups, updates, a short report. The checklist is section 10 of [shop.md](heat/references/shop.md) |
 
 A plain "continue", without `/heat`, is not this command. It means whatever the project's own instructions say.
 
@@ -24,17 +24,19 @@ A plain "continue", without `/heat`, is not this command. It means whatever the 
 
 ## Stage 1: Websites
 
-Proof: one full website for a made-up luxury brand.
+Proof: one full website for a made-up luxury brand: [Abgil](https://harisrizvi.com/dev-skill/demos/abgil/).
+
+**Finished 31 December 2026.** Each round was tested by building the same thing twice, from the old rules and from the new. The results, the ties and the first failures are in the [lesson log](heat/references/sources.md). Still weak, and not to be claimed: nothing was tried on a real phone, in Safari or Firefox, or with a real screen reader; the security test was our own; the author of the rules also wrote the tests.
 
 | Round | Topic | State |
 | --- | --- | --- |
 | 1 | Design and motion | Done: guide written, three directions made, the chosen one built whole and approved. Not yet tried on a real phone, Safari or Firefox |
-| 2 | 3D and WebGL: models, light, materials, loading, weak phones | Not started |
-| 3 | Front end: structure, components, forms, accessibility | Not started |
-| 4 | Back end and databases | Not started |
-| 5 | Login and security | Not started |
-| 6 | Speed and SEO | Not started |
-| 7 | Testing and launch | Not started |
+| 2 | 3D and WebGL: models, light, materials, loading, weak phones | Done: new guide `webgl-3d.md`. Not tried on a real phone |
+| 3 | Front end: structure, components, forms, accessibility | Done: new guide `forms-components.md`. Not tried with a real screen reader |
+| 4 | Back end and databases | Done: new guide `data-recipes.md`, tested on PostgreSQL 16 |
+| 5 | Login and security | Done: new guide `sign-in.md`. A test by ourselves, not a professional audit |
+| 6 | Speed and SEO | Done: new guide `speed.md`. Measured on one computer, not on real visitors |
+| 7 | Testing and launch | Done: new guide `launch.md` and a site checker |
 
 ## Stage 2: E-commerce websites
 
@@ -48,6 +50,14 @@ A normal website with a shop built in, not a shop with a website stuck on.
 - **Awkward cases:** the last item bought twice, a payment that arrives late or twice, a parcel refused at the door, a discount used again, a return after a sale
 
 Proof: a working shop for a made-up brand, ordered from on a phone by each payment type in test mode.
+
+| Round | Topic | State |
+| --- | --- | --- |
+| 1 | Learning: choosing, checkout, payments, wrong money, cash on delivery, owner's page, monthly update | Done: new guide `shop.md`, seven awkward money cases tested on PostgreSQL. Not read: the guides JazzCash and Easypaisa give to merchants |
+| 2 | Three directions for a made-up brand with a shop | Built and tested on desktop and phone sizes. The owner chose direction 3, the dark orchard |
+| 3 | The chosen one, built whole, with a working shop | Built: home, five products, checkout, order page, owner's page, server and database. Ordered from at phone and desktop size by all five payment types in our own test mode. **The owner kept the shop and rejected the look** as bland and cartoonish. Not done: the real test accounts of JazzCash, Easypaisa or a bank; a real phone; product search, left out because there are five products |
+| 4 | Three new directions with real photos, for a made-up fashion brand on the same shop | Built with licensed photos, home and product page, tested at six screen sizes. The owner chose direction 2 |
+| 5 | The chosen direction as a full website on the shop engine | Built: seven pieces in sizes, five ways to pay in test mode, order page, owner's page. Tested on PostgreSQL and in the browser, at six screen sizes. **Approved and published.** Not done: a real phone, Safari, Firefox, real payment accounts |
 
 ## Stage 3: Apps
 

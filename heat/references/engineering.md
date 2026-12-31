@@ -26,7 +26,7 @@ Contents: 1 Architecture · 2 APIs and webhooks · 3 Access and login · 4 Web s
 - Errors: one standard format (`application/problem+json`, RFC 9457). Never leak stack traces.
 - **What breaks clients:** removing or renaming a field, changing what it means, making an optional input required, stricter checks, or a **new value in a returned list of choices**, which old clients may not expect. Clients ignore fields they do not know and have a default for unknown values.
 - Adding returned fields or optional inputs is safe. Make a new version only for breaking changes, with an end date. Before removing the old one, move its users across and confirm from the logs that nobody calls it. Installed mobile apps keep calling old versions.
-- Writes that may be retried take a random idempotency key, stored per user with the request and the saved reply. Reject the same key with different data. A timeout does not mean the write failed.
+- Writes that may be retried take a random idempotency key, stored per user with the request and the saved reply. Reject the same key with different data. A timeout does not mean the write failed. Exact steps: `data-recipes.md`.
 - An action that calls an outside service: save your own state first, call, then save the result, so a retry knows where it stopped.
 - Over a limit: `429` with `Retry-After`. Clients retry only safe calls, with growing random delays and a cap. Every outgoing call has a timeout.
 - Accept and return only listed fields. Never bind a whole request to a model or return a whole record.
@@ -41,7 +41,8 @@ Contents: 1 Architecture · 2 APIs and webhooks · 3 Access and login · 4 Web s
 - Prefer a maintained login provider or framework. Offer passkeys first, then an authenticator app; SMS only as a fallback.
 - **Passwords:** 15 or more characters when the password is the only factor, 8 or more with a second factor, and allow at least 64. No forced symbols or scheduled changes. Check against known leaked passwords and allow pasting. (NIST 800-63B-4: a benchmark, binding only on US federal systems.)
 - **Hashing:** Argon2id (at least 19 MiB, 2 iterations, 1 lane). scrypt (N=2^17, r=8, p=1) if unavailable. bcrypt only in older systems. Upgrade old hashes when people next log in.
-- Same reply for "no account" and "wrong password". Protect recovery as strongly as login. Ask again before changing email, password, payout details or deleting an account.
+- Exact steps and an attack list: `sign-in.md`.
+- Same reply, in the same time, for "no account" and "wrong password". Protect recovery as strongly as login. Ask again before changing email, password, payout details or deleting an account.
 - **Sessions:** `__Host-` cookie with `Secure`, `HttpOnly`, `SameSite`; new ID at login; real logout. No tokens in `localStorage`.
 - **CSRF:** framework protection or tokens. `SameSite` alone is not enough, and GET never changes anything.
 
@@ -80,7 +81,7 @@ Contents: 1 Architecture · 2 APIs and webhooks · 3 Access and login · 4 Web s
 - Do not move and redesign at the same time if it can be avoided.
 - **DNS:** export every record first, lower the TTL a day or more ahead, and keep the email records (MX, SPF, DKIM, DMARC). Keep the old host until traffic stops.
 - The client owns the domain, with auto-renew, two-factor login and a lock. Certificate renewal must be automatic and monitored.
-- **Launch check:** staging `noindex` removed · forms reach a person · payments with a real small order · 404 page · redirects · analytics and consent · backups · monitoring · rollback ready · people available. Avoid launching just before a weekend or holiday.
+- **Launch check** (the full version is `launch.md`): staging `noindex` removed · forms reach a person · payments with a real small order · 404 page · redirects · analytics and consent · backups · monitoring · rollback ready · people available. Avoid launching just before a weekend or holiday.
 
 ## 8. Reliability
 

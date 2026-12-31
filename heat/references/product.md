@@ -56,7 +56,7 @@ For selling, payments and bookings read `growth-commerce.md`. For building and s
 
 - Ask only for what is needed now, and say why when it is not obvious.
 - Keep visible labels, mark both required and optional fields, and accept different formats for phones, cards and names. **(source)**
-- On an error: keep what was typed, show a message at the field and a summary at the top, and always check on the server too. Do not show an error before the person has finished typing.
+- On an error: keep what was typed, show a message at the field and a summary at the top, and always check on the server too. Do not show an error before the person has finished typing. How to build it: `forms-components.md`.
 - Checkout: guest option, full cost early, delivery *date* rather than speed, account offered after purchase. **(source)**
 - Fix the interface before adding a tutorial. Swipe-through intro cards did not improve performance. Help people in the moment instead. **(source)**
 - Empty states explain what goes there and offer the first action. Never show "no records" while still loading. **(source)**

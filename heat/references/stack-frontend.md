@@ -109,6 +109,7 @@ After saving, refresh the affected data. For instant updates, show the change at
 - **Response to taps (INP):** short event handlers, split long work, fewer elements, fewer outside scripts.
 - **Jumping (CLS):** reserve space for images, ads, embeds and late content. Check on a slow connection with an empty cache, and after loading too: error messages that push the button down, "Save" becoming "Saving…", a menu that removes the scrollbar. Give the fallback font matching sizes (`size-adjust`).
 - Fonts: one or two families, only needed weights, WOFF2, hosted with the site, preload the main one.
+- Finding the slow part, instant Back, long lists: `speed.md`.
 - Load heavy parts (maps, editors, charts, 3D) when needed. Check the size of a package before adding it.
 - Test on a mid-range phone with a slow connection, then trust field data over lab scores.
 

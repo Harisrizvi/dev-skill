@@ -12,12 +12,21 @@ It should look as if a very good studio made it. Every site needs:
 - a first screen people could describe to a friend the next day
 - type with a voice, not a default font
 - motion that tells the story, not motion added to a finished page
-- real photos, video or carefully made 3D. Never stand-ins built from simple shapes
+- real photos or video. Never stand-ins built from simple shapes
 - an answer to every hover, press and key
 - a phone version that was designed, not squeezed
 - and it is still fast, clear, accessible and calm under reduced motion
 
 Never: flat boxes, plain card grids, toy colours, default fonts, or one of the usual AI looks.
+
+**The owner's rules, from a design they rejected as bland and cartoonish. These win over anything below:**
+
+1. **Real things are sold with real photos or video,** properly licensed. No computer-made products unless they pass for real photos. If no photo site can be reached, ask for access. Never draw them instead.
+2. **No illustrated scenery, flat cartoon colours or toy shapes** unless the owner asks: no drawn hills, circle suns, blob buttons or chunky letters.
+3. **Aim for cinematic and expensive:** real light, texture and depth, rich controlled colour, refined type, lots of space.
+4. **Nothing covers a headline, logo or price,** at any scroll position or width. This also ends the trick of standing a product in front of its own name.
+5. **Compare side by side** with the best sites the owner has named and with the last demo they approved. If the new one looks weaker than any of them, reject it.
+6. **The owner's opinion beats the maker's score.**
 
 ## 2. Find the idea
 
@@ -37,7 +46,8 @@ Each needs a working first screen, two or three more moments and its own phone v
 ## 4. Type
 
 - Choose the typeface from the subject: its signs, labels, scripts, tools, period. Say why in one sentence. If the reason is "clean and modern", choose again.
-- Give type a job in the picture. Light falls on it, water fills it, it passes behind the product. That reads as designed. The same words laid on top of a photo do not.
+- Give type a job in the picture: light falls on it, water fills it, the photo leaves room for it. Every letter stays readable.
+- Large type can be drawn into the canvas so that light falls on it, but nothing may cover it. Keep the real heading in the page, in the same place and see-through, for screen readers, search and copying.
 - Set display type very large and tight, and text plain and readable. Two families at most.
 - Load only what is used: one weight, one language, cut down to the needed letters where the licence allows.
 - Other scripts are shapes with their own rules. Never break up joined letters, and have a reader check them.
@@ -53,7 +63,8 @@ Each needs a working first screen, two or three more moments and its own phone v
 - Hold gestures build up and fall back when let go. Say on the button that it is a hold.
 - Pin a scene only while something is changing. Leave a stop with nothing arriving, so people can read.
 - **Stop the scroll anywhere and look.** Headlines tied directly to scroll freeze half cut. Let the scroll start them and let them run on their own clock.
-- **One line at a time.** When headlines take turns in the same place, the old one must be fully gone before the next starts. On a fast scroll, jump to the newest and skip the ones between. Prove it: scroll slowly, fast, and back and forth while a script counts the visible headlines on every frame. The answer must never be two.
+- **One line at a time.** When headlines take turns in the same place, the old one must be fully gone before the next starts. On a fast scroll, jump to the newest and skip the ones between. Prove it: scroll slowly, fast, and back and forth while a script counts the visible headlines on every frame. The answer must never be two. Test a jump from far above as well: an "on enter" event can fire after the update and switch the first headline back on.
+- An animation library may take over the CSS position of what it moves. Shake a wrapper, not the centred element itself, or it jumps out of place.
 - Reveals should come from the subject. Fading up in every section is the generic one.
 - Reduced motion is its own design: the same story in still frames. It is not a blank page or a missing button.
 
@@ -66,20 +77,28 @@ Use it when the idea needs matter: liquid, light, smoke, cloth, depth. If CSS ca
 - Paint or light needs two layers: colour that stays fixed to the world, and texture that moves. Move both and it looks like a filter.
 - For a fixed camera, a sequence of rendered frames driven by scroll gives film quality. Load a few frames spread over the whole sequence first, then fill in between. If you make in-between frames by software, rest only on the truly rendered ones.
 - **Lighter frame sequences:** send only the true frames, plus one small picture that says how things move between each pair, and let a shader bend one frame into the next. In one test this cut the opening on phones from 4.4 MB to 1.1 MB. Check it by leaving out every second true frame, rebuilding it, and comparing with the real one: it must beat a plain fade.
+- **A light the visitor can move over a still picture:** render the scene once as plain colour, once as surface direction and depth, once as daylight. A small shader can then light it from any point, with real shadows, and go from night to sunrise. Three small pictures, no 3D model, and it runs on a phone.
 - Two renders of one scene, one shaded and one in full light, joined through a moving shape, let a light travel across the picture for the price of two pictures.
 - Simulations: run them small, draw them large. Limit the time step, or a slow frame makes them explode.
 - Steps down, never up: resolution first, effects next. A quality change in the middle of a scroll is noticed. Stop drawing when off screen.
 - Give the smallest screens their own settings from the first day. Use `highp` and simple noise, because sine-based noise breaks on some phones.
 - Compile shaders and upload pictures before they are needed, or the first scroll stutters.
-- Always have an answer for: no WebGL, a lost context, a slow connection.
+- The first heading and picture are visible before any script runs. Let the entrance move them, not reveal them from nothing (`speed.md`, section 2).
+- Always have an answer for: no WebGL, a lost context, a slow connection. When graphics come back after being lost, anything you drew yourself (a simulation, an environment) is empty and must be made again.
+- Real models the visitor can turn or change: `webgl-3d.md`.
 
 ## 7. Pictures
 
 - Ask the owner for photos and video first. Say exactly which: subject, angle, light, shape, room for text.
-- Otherwise use properly licensed ones and keep the licence, the author and the link. "Found online" is not a licence. If a library blocks automated access, do not work around it: ask.
-- 3D renders are fine for a product that does not exist yet. Say on the page that they are renders. Spend the time on material and light: small dents, uneven roughness, one strong low light, something out of focus.
+- Otherwise use properly licensed ones and keep the licence, the author and the link. "Found online" is not a licence. If a library blocks automated access, do not work around it: ask. Check photo access before designing: the big libraries need a free key for searching, and open collections such as Wikimedia limit how fast you may load. Openly licensed is not the same as good enough: holiday and blog photos never look expensive.
+- 3D renders are only for a product that does not exist yet, and only when they pass for real photos beside a real one. Say on the page that they are renders. Spend the time on material and light: small dents, uneven roughness, one strong low light, something out of focus.
 - Read the licence on the photo's own page, not in a search list. CC BY needs the author, the licence and a note of changes. CC BY-SA also asks you to share your edited version under the same licence, so ask before using it for a client.
 - Bright flat shapes in a render, such as a flame, look like paper. Give them a coloured edge, a pale centre and a soft glow.
+- **Look for a series, not single pictures.** Several photos of the same clothes and person by one photographer look like a campaign; the best single photos from ten people look like a mood board. Choose the series first and let it suggest the idea, the colours and the words.
+- **One piece in several real lights** (the same shoot under a street lamp, a sign, brake lights) is a strong control for a product page: the visitor changes the lamp, not a filter. Use only photos that exist; do not recolour one photo and call it another light.
+- Photo beside empty page: take the photo's own edge colours, from top to bottom, carry them on as the page background and fade the photo's edge into it. The words then stand in the photo's own air.
+- Unsplash: search with a free access key, load each picture from the address the service gives, credit the photographer and Unsplash with links, and report each photo you use to its download address. A licence for the photo is not permission from the people, brands or places in it: ask before a real shop suggests they endorse it.
+- Text over photos: the automatic accessibility checker skips it. Photograph the page with the words hidden and measure against the real pixels, in every state and width.
 - Grade everything to one palette so that photos, renders and page colours feel like one place.
 - Never fake people, places, reviews or results.
 
@@ -89,6 +108,7 @@ Use it when the idea needs matter: liquid, light, smoke, cloth, depth. If CSS ca
 - Button words say what happens, and change while it happens.
 - Give curious people one or two things to find. Nothing important may be hidden there.
 - Sound is off until asked for.
+- **In a shop, the best moment and the choosing are the same thing.** Pressing the fruit, packing the crate or picking from the tree puts it in the basket. A beautiful opening followed by an ordinary product grid is two sites.
 - **No weak section.** After the opening, put a screenshot of every section side by side. If one looks like it came from a plainer site, it is not finished. Give each section its own trick, but take every trick from the same material, such as one light seen at different hours.
 - Look at the joins: the end of a pinned scene, the menu over changing colours, the last line of text, the footer.
 
@@ -123,7 +143,7 @@ Before anyone sees the work, take screenshots of every moment on desktop and pho
 
 - **Anything under 9: fix it or start again.** Three fixes to the same weak idea means the idea is the problem.
 - Beside each score, write what was seen that earned it. A number alone is worth nothing.
-- Put it beside the best sites in its field and say honestly which is better, and why.
+- Put screenshots beside the owner's named sites and the last approved demo, at the same size. Weaker than any of them means rejected, whatever the numbers say.
 - Show the scores, what was rejected and what is still untested. The maker's own score is a filter, not proof. The owner decides.
 
 ## 12. Sources

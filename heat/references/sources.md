@@ -14,6 +14,13 @@ Nothing here is needed to do a job. It records where the rules came from. Guides
 - 2026-12-30: Cloudflare and Supabase guide; better steps for finding bugs, API and database changes, stretch-testing screens, newer browser features, and missing pages in single-page apps. The improvement process is now written down in `improving.md`. This log and the sources moved here so `SKILL.md` loads faster.
 - 2026-12-30: Every `improve` now ends with one small original demo, shown first and added to GitHub only after its own yes.
 - 2026-12-30: Stage 1, round 1. The first demo was rejected for looking basic, so the bar was raised: new `studio-design.md` and `design-log.md`, three directions before any build, strict scoring, and a long plan in `ROADMAP.md`.
+- 2026-12-31: Stage 1, round 2. New `webgl-3d.md`. Tested on one product viewer built twice. Download 24.7 to 0.5 MB, draw calls 74 to 3, memory after closing 67 MB a time to 0, frames while still 6 to 0. Ties: colour of a flat label, answer to lost graphics. **Lost at first:** the filmic tone curve looked worse than no curve, so the rule now says neutral.
+- 2026-12-31: Stage 1, round 3. New `forms-components.md`. Tested on one order page built twice in React 19, 16 checks: old rules 4, new rules 16. Ties: message tied to its field, axe, sent once, no sideways scroll. Both versions were written by the same author, who knew the checks.
+- 2026-12-31: Stage 1, round 4. New `data-recipes.md`. Nine checks on PostgreSQL 16 with crowds and crashes. Better in seven: same order 20 times (20 charges to 1), crash after charging (2 to 1), opposite baskets (185 of 200 lost to 0), coupon (10 uses to 1), lost job, reason of a failure kept, restore with a working login. Ties: same key with other data refused, and `lock_timeout`, which the old rules already had. The old version was a plain reading of the old rules; a careful developer could have done better with them.
+- 2026-12-31: Stage 1, round 5. New `sign-in.md`. One small sign-in service built twice on our own machine and attacked in 19 ways: old rules 5, new 19. Ties: used link, guessing from many addresses, form from another site, new session, sign-out. The first version is a plain reading of the old rules, which advise using a ready library; a good library would have passed many of these.
+- 2026-12-31: Stage 1, round 6. New `speed.md`. One list page with 1,500 products built twice, slow phone settings. Main picture 2,760 to 816 ms, press on a filter 128 to 56 ms, next page 224 to 24 ms, Back kept in memory no to yes, page without scripts empty to complete. Tie: nothing jumped in either. The product-page advice was not tested.
+- 2026-12-31: Stage 1, round 7. New `launch.md` and `scripts/check-site.mjs`. Tested on a small site with nineteen planted faults: all found, and nothing reported on the repaired copy. The old rules named about half of these faults but had no way to look for them. On our own live demo it found one real fault. We planted the faults ourselves, so strange new ones may slip through.
+- 2026-12-31: Stage 2, round 3. The full fruit shop, built by the rules of `shop.md`. New section 11 there, from what broke. `check-site.mjs` did not follow `<base href>` and reported 23 files missing that were there; now none. Nothing new was read for this round. The shop's rules pass 96 checks on PostgreSQL and 88 in the browser's PostgreSQL, the server 51, and a test buyer and owner 210 steps at desktop and phone size. **Broke at first:** an order lost by a quick reload in the demo, a mistyped code that blocked the order, an answer drawn on a page already left. The tests are our own, and the payment pages are our own test pages, not a provider's.
 
 ## Read on 30 December 2026
 
@@ -70,5 +77,77 @@ What was really read, and how much. "Last change" is the newest change in the re
 | [Awwwards](https://www.awwwards.com) | **Failed** (server error). Search summaries of its 2026 winners only |
 | [Active Theory](https://activetheory.net) and four other winners | **Did not display here**: unsupported browser or blocked files |
 | Clay perfume craft of Kannauj, for the demonstration | Search summaries only |
-| Unsplash, Pexels | **Refused automated access.** No photos were taken from them |
+| Unsplash | Refused at first. Later used through its official interface with the owner's key: 16 photos for the three fashion directions, credited on the pages |
+| Pexels | **Not used.** No new keys were being given |
 | Wikimedia Commons | Refused at first, then allowed slowly. Three photos chosen; the licence and author were read on each photo's own page |
+
+## Read for stage 1, round 2 (3D and WebGL), 31 December 2026
+
+| Source | Read |
+| --- | --- |
+| [three.js manual](https://github.com/mrdoob/three.js/tree/dev/manual): disposal, loading models, WebGPURenderer | Whole pages |
+| The same: colour management, transparency, drawing on demand | Most of each page |
+| three.js reference: renderer, environment maps, physical material, instances, batches, KTX2 loader | Part: the opening of each page |
+| [WebGL best practices](https://github.com/mdn/content), MDN | Most |
+| [KTX artist guide](https://github.com/KhronosGroup/3D-Formats-Guidelines) | Most |
+| [React Three Fiber](https://github.com/pmndrs/react-three-fiber): pitfalls, scaling | One whole, one in part |
+| [glTF Transform](https://github.com/donmccurdy/glTF-Transform) command line | Whole main file |
+
+## Read for stage 1, round 3 (front end), 31 December 2026
+
+| Source | Read |
+| --- | --- |
+| [GOV.UK Design System](https://github.com/alphagov/govuk-design-system): validation, names, error summary, error message | Most of each page |
+| The same: addresses, question pages, phone codes, passwords | Part of each |
+| [ARIA Authoring Practices](https://github.com/w3c/aria-practices): dialog, combobox, "read me first" | Part of each |
+| [WCAG 2.2 Understanding](https://github.com/w3c/wcag): seven rules on focus, size, dragging, repeats, sign-in, status | The first half of each |
+| [React](https://github.com/reactjs/react.dev): the form element | Part |
+
+## Read for stage 1, round 4 (back end and databases), 31 December 2026
+
+| Source | Read |
+| --- | --- |
+| [PostgreSQL manual](https://github.com/postgres/postgres/tree/master/doc/src/sgml): read committed, advisory locks, SQL dump, `alter table` notes | Those parts |
+| [Idempotency keys](https://brandur.org/idempotency-keys), Brandur Leach | About the first half |
+| [Queues in PostgreSQL](https://brandur.org/postgres-queues), the same (2015; the cause is still true, the tools have changed) | Most |
+| [Strong Migrations](https://github.com/ankane/strong_migrations) | Part |
+
+## Read for stage 1, round 5 (login and security), 31 December 2026
+
+| Source | Read |
+| --- | --- |
+| [The Copenhagen Book](https://github.com/pilcrowonpaper/copenhagen): password reset | Whole page |
+| The same: sessions, email, passwords, OAuth, passkeys, two steps, tokens, forged requests | Most of each page |
+| [OWASP cheat sheets](https://github.com/OWASP/CheatSheetSeries): forgotten password, forged requests, content security policy | Part of each |
+
+## Read for stage 1, round 6 (speed and SEO), 31 December 2026
+
+| Source | Read |
+| --- | --- |
+| [web.dev's open copy](https://github.com/GoogleChrome/web.dev) (last changed 29 October 2023): largest picture | Most |
+| The same: instant Back, long tasks, page size | Part of each |
+| Google Search and Chrome documentation | **Blocked** from this computer |
+
+## Read for stage 1, round 7 (testing and launch), 31 December 2026
+
+| Source | Read |
+| --- | --- |
+| [Playwright](https://github.com/microsoft/playwright) documentation: best practices | Most |
+| The same: clock, accessibility | The opening of each |
+| [Testing for Node](https://github.com/goldbergyoni/nodejs-testing-best-practices) | The list of rules, not each explanation |
+
+## Read for stage 2, round 1 (shops), 31 December 2026
+
+| Source | Read |
+| --- | --- |
+| Google Search: [filters](https://developers.google.com/crawling/docs/faceted-navigation) | Whole page |
+| Google Search: merchant listings, variants, addresses, paging | Part of each |
+| [Google Merchant Center](https://support.google.com/merchants/answer/7052112) product data | Only the list of what is required |
+| Chrome on [opening pages in advance](https://developer.chrome.com/docs/web-platform/prerender-pages) | The first half |
+| OWASP: [payment gateways](https://github.com/OWASP/CheatSheetSeries) | Whole page |
+| OWASP: webhooks | Most |
+| [WooCommerce developer docs](https://github.com/woocommerce/woocommerce): payment gateways, large order tables | Part of each |
+| JazzCash test site | **Refused** |
+| Baymard, Shopify, Easypaisa, refused-parcel figures | Search summaries only |
+
+**Test.** Seven situations on PostgreSQL 16, once by the old rules and once by the new: paid late after the last one was sold, a wrong amount, one bank receipt used twice, a refused parcel reported twice, cash still with the courier, a price that changed while buying, and three returns after a discount. Old 0 of 7, new 7 of 7. The old side was given everything the old rules already said, such as ignoring a repeated message. The same author wrote both sides, and chose cases where the old rules looked thin. The first run gave an empty answer for the last case, because of a fault in the test itself; it was fixed on both sides.
