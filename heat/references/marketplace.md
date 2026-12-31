@@ -71,7 +71,22 @@ For sites where other people sell: tours, classes, rooms, services, second-hand 
 8. At the end: places taken equal the people booked, and every booking's ledger adds up to zero after a refund.
 9. As another seller and as a stranger, open someone's booking by changing the number in the address.
 
-## 9. What the big sites do
+## 9. Learned by building one
+
+A full demo with fifteen experiences, a host's page and an owner's page. These faults were found by testing it, not by thinking about it.
+
+- **Keep the rules in one file** that only knows "ask the database" and "do this in one transaction". The same file then runs on the server and, for a demo, on a small database inside the browser. Tests on the real database cover both.
+- **The first date with one place left is a trap.** If the page picks the nearest date, the "+" for people can do nothing, and people think it is broken. Let them ask for two, move to the nearest date that has two, and say so.
+- **After someone pays their share, take them back to the group**, not to a finished booking. They want to see who is still missing.
+- A friend's link shows the friend's own share only. It must not hold the key to the whole booking.
+- **Words about light must match the clock.** The page said "the sky goes orange" at a time when the sun had been down for an hour. Work out sunset for the place and date and compare each sentence with it.
+- A day plan needs four checks, each with the numbers shown: overlap, time on the road against time free, a meal, and a big climb in height. Say that road times are estimates.
+- On a phone, fold the filters into one line and put results first. Sentence search does most of the work.
+- Compare at 320 px wide with four items, and with the longest name.
+- A seller can never pass a name to the server. It comes from the sign-in, whatever the page sends.
+- Test two real browsers pressing "book" on the last place at the same moment, not only twenty calls to the function.
+
+## 10. What the big sites do
 
 Checked on 31 December 2026, and it changes quickly: look again before building.
 

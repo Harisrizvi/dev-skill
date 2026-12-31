@@ -86,3 +86,11 @@ From the three marketplace directions:
 - A calm red panel with polite small verbs: a menu. At six times the size the words became the picture.
 - Sound bars drawn beside a photo: a decoration. Cutting the photo itself into the bars made it one thing.
 - A headline over the boat it was talking about. The photo moved, not the words.
+
+From the full marketplace (direction 1 of 3, "height", was chosen; the red panel with verbs and the loudness slider were not):
+
+- White words straight on bright photos: they looked fine and measured 1.6 to 1. Hide the words, take a picture, and measure the pixels behind each line, at every stop of the scroll. An automatic checker cannot see photos: it missed some and reported others wrongly.
+- A blue-black shade over a sunset: grey mud. A stronger colour filter on top: green. A warm layer multiplied into that one photo, under the shade, kept it gold.
+- A message bar along the bottom that covered the price and the book button while the page was loading. Now a thin line.
+- Columns two screens tall on a seller's page with two offers: empty space. The same idea needs its own scale for two items and for fifteen.
+- The footer drawn before the page: everything jumped. Hold the space until the page is there.
