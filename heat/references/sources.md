@@ -14,6 +14,7 @@ Nothing here is needed to do a job. It records where the rules came from. Guides
 - 2026-12-30: Cloudflare and Supabase guide; better steps for finding bugs, API and database changes, stretch-testing screens, newer browser features, and missing pages in single-page apps. The improvement process is now written down in `improving.md`. This log and the sources moved here so `SKILL.md` loads faster.
 - 2026-12-30: Every `improve` now ends with one small original demo, shown first and added to GitHub only after its own yes.
 - 2026-12-30: Stage 1, round 1. The first demo was rejected for looking basic, so the bar was raised: new `studio-design.md` and `design-log.md`, three directions before any build, strict scoring, and a long plan in `ROADMAP.md`.
+- 2026-12-31: Stage 1, round 2. New `webgl-3d.md`. Tested on one product viewer built twice. Download 24.7 to 0.5 MB, draw calls 74 to 3, memory after closing 67 MB a time to 0, frames while still 6 to 0. Ties: colour of a flat label, answer to lost graphics. **Lost at first:** the filmic tone curve looked worse than no curve, so the rule now says neutral.
 
 ## Read on 30 December 2026
 
@@ -72,3 +73,15 @@ What was really read, and how much. "Last change" is the newest change in the re
 | Clay perfume craft of Kannauj, for the demonstration | Search summaries only |
 | Unsplash, Pexels | **Refused automated access.** No photos were taken from them |
 | Wikimedia Commons | Refused at first, then allowed slowly. Three photos chosen; the licence and author were read on each photo's own page |
+
+## Read for stage 1, round 2 (3D and WebGL), 31 December 2026
+
+| Source | Read |
+| --- | --- |
+| [three.js manual](https://github.com/mrdoob/three.js/tree/dev/manual): disposal, loading models, WebGPURenderer | Whole pages |
+| The same: colour management, transparency, drawing on demand | Most of each page |
+| three.js reference: renderer, environment maps, physical material, instances, batches, KTX2 loader | Part: the opening of each page |
+| [WebGL best practices](https://github.com/mdn/content), MDN | Most |
+| [KTX artist guide](https://github.com/KhronosGroup/3D-Formats-Guidelines) | Most |
+| [React Three Fiber](https://github.com/pmndrs/react-three-fiber): pitfalls, scaling | One whole, one in part |
+| [glTF Transform](https://github.com/donmccurdy/glTF-Transform) command line | Whole main file |

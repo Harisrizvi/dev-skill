@@ -46,6 +46,7 @@ The rules in this file are the short version. Before starting, read the guides t
 | Back end, APIs, login, security, releases, moving a site, monitoring, test planning | `references/engineering.md` |
 | Fixing a bug, reviewing code, writing tests, checking a feature before release | `references/quality.md` |
 | **A website, landing page or demo where the look matters** | `references/studio-design.md` and `references/design-log.md` |
+| **A real 3D model on a page**, three.js, React Three Fiber, WebGL | `references/webgl-3d.md` |
 | Choosing a look, colours, a dashboard or staff screen, or a design that feels generic | `references/design-quality.md` |
 | Ads, analytics, A/B tests, email sending, shops, subscriptions, marketplaces, bookings, app stores | `references/growth-commerce.md` |
 | A chatbot, AI feature or agent, or safe use of AI for coding | `references/ai-features.md` |
@@ -107,6 +108,7 @@ Write our own versions of these. Do not copy pen code or artwork.
 - Build one continuous world with a camera that travels on scroll, not a separate effect in each section. Real HTML sections set the camera stops, so text, links and keyboard use still work.
 - Pause the camera while a caption is being read, and fade the caption out as the camera leaves.
 - Light sells it more than detail: few light sources, reflections, soft falloff, near-black everywhere else. Add faint noise to dark gradients to hide banding.
+- Metal and glass need something to reflect. Never ship a model as exported, and free its memory when it closes: `references/webgl-3d.md`.
 - Fake the glow with additive planes or sprites. Full-screen bloom is heavy on integrated graphics.
 - Lower the resolution automatically when frames run slow, and move by elapsed time, so a slow screen still shows the opening on time.
 - Give a normal page with real images when WebGL or scripts are missing, and still camera stops for reduced motion.
