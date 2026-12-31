@@ -12,12 +12,21 @@ It should look as if a very good studio made it. Every site needs:
 - a first screen people could describe to a friend the next day
 - type with a voice, not a default font
 - motion that tells the story, not motion added to a finished page
-- real photos, video or carefully made 3D. Never stand-ins built from simple shapes
+- real photos or video. Never stand-ins built from simple shapes
 - an answer to every hover, press and key
 - a phone version that was designed, not squeezed
 - and it is still fast, clear, accessible and calm under reduced motion
 
 Never: flat boxes, plain card grids, toy colours, default fonts, or one of the usual AI looks.
+
+**The owner's rules, from a design they rejected as bland and cartoonish. These win over anything below:**
+
+1. **Real things are sold with real photos or video,** properly licensed. No computer-made products unless they pass for real photos. If no photo site can be reached, ask for access. Never draw them instead.
+2. **No illustrated scenery, flat cartoon colours or toy shapes** unless the owner asks: no drawn hills, circle suns, blob buttons or chunky letters.
+3. **Aim for cinematic and expensive:** real light, texture and depth, rich controlled colour, refined type, lots of space.
+4. **Nothing covers a headline, logo or price,** at any scroll position or width. This also ends the trick of standing a product in front of its own name.
+5. **Compare side by side** with the best sites the owner has named and with the last demo they approved. If the new one looks weaker than any of them, reject it.
+6. **The owner's opinion beats the maker's score.**
 
 ## 2. Find the idea
 
@@ -37,8 +46,8 @@ Each needs a working first screen, two or three more moments and its own phone v
 ## 4. Type
 
 - Choose the typeface from the subject: its signs, labels, scripts, tools, period. Say why in one sentence. If the reason is "clean and modern", choose again.
-- Give type a job in the picture. Light falls on it, water fills it, it passes behind the product. That reads as designed. The same words laid on top of a photo do not.
-- Large type that stands behind an object can be drawn into the canvas, so that things cover it and light falls on it. Keep the real heading in the page, in the same place and see-through, for screen readers, search and copying.
+- Give type a job in the picture: light falls on it, water fills it, the photo leaves room for it. Every letter stays readable.
+- Large type can be drawn into the canvas so that light falls on it, but nothing may cover it. Keep the real heading in the page, in the same place and see-through, for screen readers, search and copying.
 - Set display type very large and tight, and text plain and readable. Two families at most.
 - Load only what is used: one weight, one language, cut down to the needed letters where the licence allows.
 - Other scripts are shapes with their own rules. Never break up joined letters, and have a reader check them.
@@ -81,8 +90,8 @@ Use it when the idea needs matter: liquid, light, smoke, cloth, depth. If CSS ca
 ## 7. Pictures
 
 - Ask the owner for photos and video first. Say exactly which: subject, angle, light, shape, room for text.
-- Otherwise use properly licensed ones and keep the licence, the author and the link. "Found online" is not a licence. If a library blocks automated access, do not work around it: ask.
-- 3D renders are fine for a product that does not exist yet. Say on the page that they are renders. Spend the time on material and light: small dents, uneven roughness, one strong low light, something out of focus.
+- Otherwise use properly licensed ones and keep the licence, the author and the link. "Found online" is not a licence. If a library blocks automated access, do not work around it: ask. Check photo access before designing: the big libraries need a free key for searching, and open collections such as Wikimedia limit how fast you may load. Openly licensed is not the same as good enough: holiday and blog photos never look expensive.
+- 3D renders are only for a product that does not exist yet, and only when they pass for real photos beside a real one. Say on the page that they are renders. Spend the time on material and light: small dents, uneven roughness, one strong low light, something out of focus.
 - Read the licence on the photo's own page, not in a search list. CC BY needs the author, the licence and a note of changes. CC BY-SA also asks you to share your edited version under the same licence, so ask before using it for a client.
 - Bright flat shapes in a render, such as a flame, look like paper. Give them a coloured edge, a pale centre and a soft glow.
 - Grade everything to one palette so that photos, renders and page colours feel like one place.
@@ -129,7 +138,7 @@ Before anyone sees the work, take screenshots of every moment on desktop and pho
 
 - **Anything under 9: fix it or start again.** Three fixes to the same weak idea means the idea is the problem.
 - Beside each score, write what was seen that earned it. A number alone is worth nothing.
-- Put it beside the best sites in its field and say honestly which is better, and why.
+- Put screenshots beside the owner's named sites and the last approved demo, at the same size. Weaker than any of them means rejected, whatever the numbers say.
 - Show the scores, what was rejected and what is still untested. The maker's own score is a filter, not proof. The owner decides.
 
 ## 12. Sources
