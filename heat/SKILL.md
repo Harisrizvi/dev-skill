@@ -43,6 +43,7 @@ The rules in this file are the short version. Before starting, read the guides t
 | HTML, CSS, Tailwind, JavaScript, TypeScript, React, Next.js, Astro, front-end tools and speed | `references/stack-frontend.md` |
 | **Forms, buttons, dialogs, search, accessible parts** | `references/forms-components.md` |
 | Node.js, REST, JWT and OAuth, PostgreSQL, Redis, Git, Linux, Docker, AWS, CI/CD, Terraform, monitoring tools | `references/stack-backend.md` |
+| **Orders, payments, bookings, limits, background jobs, backups** | `references/data-recipes.md` |
 | **Anything on Cloudflare or Supabase** | `references/cloudflare-supabase.md` |
 | Back end, APIs, login, security, releases, moving a site, monitoring, test planning | `references/engineering.md` |
 | Fixing a bug, reviewing code, writing tests, checking a feature before release | `references/quality.md` |
@@ -155,7 +156,8 @@ Write our own versions of these. Do not copy pen code or artwork.
 - Measure first, then optimise.
 - Store money as decimals, never floating point.
 - Change a live database in steps that work with both old and new code; never drop a column in the release that stops using it.
-- A backup counts only after a test restore.
+- Let the database refuse repeats and hold limits (unique keys, one-statement updates). Checking first and saving after fails in a crowd: `references/data-recipes.md`.
+- A backup counts only after a test restore, in which the app signs in.
 - Before any database command, know whether it hits the live one. Local and live are often one flag apart.
 - Start caching with cache-aside plus an expiry time.
 - Sharding, splitting databases and duplicating data all add real complexity. Use them only when measurements demand it.

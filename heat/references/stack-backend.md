@@ -99,7 +99,7 @@ Contents: 1 Choosing · 2 Git and GitHub · 3 npm · 4 Node.js · 5 REST and oth
 
 - Asking again every 30 seconds is fine for much. **Server-sent events** for one-way updates (status, AI text): simple and reconnects itself, but needs HTTP/2 or browsers allow only about six per site. **WebSockets** for two-way (chat, shared editing): needs login checks, heartbeats, reconnecting and a shared channel between servers.
 - Jobs may run twice, so make them safe to repeat. Limit retries, wait longer each time, and move failures to a place someone looks at.
-- A table-based queue in PostgreSQL or BullMQ on Redis is enough for most. Kafka is for very large streams.
+- A table-based queue in PostgreSQL (tested query in `data-recipes.md`) or BullMQ on Redis is enough for most. Kafka is for very large streams.
 - To save data and send a message reliably, write both in one transaction (an "outbox" table) and send from there.
 
 ## 10. Linux server

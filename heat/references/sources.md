@@ -16,6 +16,7 @@ Nothing here is needed to do a job. It records where the rules came from. Guides
 - 2026-12-30: Stage 1, round 1. The first demo was rejected for looking basic, so the bar was raised: new `studio-design.md` and `design-log.md`, three directions before any build, strict scoring, and a long plan in `ROADMAP.md`.
 - 2026-12-31: Stage 1, round 2. New `webgl-3d.md`. Tested on one product viewer built twice. Download 24.7 to 0.5 MB, draw calls 74 to 3, memory after closing 67 MB a time to 0, frames while still 6 to 0. Ties: colour of a flat label, answer to lost graphics. **Lost at first:** the filmic tone curve looked worse than no curve, so the rule now says neutral.
 - 2026-12-31: Stage 1, round 3. New `forms-components.md`. Tested on one order page built twice in React 19, 16 checks: old rules 4, new rules 16. Ties: message tied to its field, axe, sent once, no sideways scroll. Both versions were written by the same author, who knew the checks.
+- 2026-12-31: Stage 1, round 4. New `data-recipes.md`. Nine checks on PostgreSQL 16 with crowds and crashes. Better in seven: same order 20 times (20 charges to 1), crash after charging (2 to 1), opposite baskets (185 of 200 lost to 0), coupon (10 uses to 1), lost job, reason of a failure kept, restore with a working login. Ties: same key with other data refused, and `lock_timeout`, which the old rules already had. The old version was a plain reading of the old rules; a careful developer could have done better with them.
 
 ## Read on 30 December 2026
 
@@ -96,3 +97,12 @@ What was really read, and how much. "Last change" is the newest change in the re
 | [ARIA Authoring Practices](https://github.com/w3c/aria-practices): dialog, combobox, "read me first" | Part of each |
 | [WCAG 2.2 Understanding](https://github.com/w3c/wcag): seven rules on focus, size, dragging, repeats, sign-in, status | The first half of each |
 | [React](https://github.com/reactjs/react.dev): the form element | Part |
+
+## Read for stage 1, round 4 (back end and databases), 31 December 2026
+
+| Source | Read |
+| --- | --- |
+| [PostgreSQL manual](https://github.com/postgres/postgres/tree/master/doc/src/sgml): read committed, advisory locks, SQL dump, `alter table` notes | Those parts |
+| [Idempotency keys](https://brandur.org/idempotency-keys), Brandur Leach | About the first half |
+| [Queues in PostgreSQL](https://brandur.org/postgres-queues), the same (2015; the cause is still true, the tools have changed) | Most |
+| [Strong Migrations](https://github.com/ankane/strong_migrations) | Part |

@@ -26,7 +26,7 @@ Contents: 1 Architecture · 2 APIs and webhooks · 3 Access and login · 4 Web s
 - Errors: one standard format (`application/problem+json`, RFC 9457). Never leak stack traces.
 - **What breaks clients:** removing or renaming a field, changing what it means, making an optional input required, stricter checks, or a **new value in a returned list of choices**, which old clients may not expect. Clients ignore fields they do not know and have a default for unknown values.
 - Adding returned fields or optional inputs is safe. Make a new version only for breaking changes, with an end date. Before removing the old one, move its users across and confirm from the logs that nobody calls it. Installed mobile apps keep calling old versions.
-- Writes that may be retried take a random idempotency key, stored per user with the request and the saved reply. Reject the same key with different data. A timeout does not mean the write failed.
+- Writes that may be retried take a random idempotency key, stored per user with the request and the saved reply. Reject the same key with different data. A timeout does not mean the write failed. Exact steps: `data-recipes.md`.
 - An action that calls an outside service: save your own state first, call, then save the result, so a retry knows where it stopped.
 - Over a limit: `429` with `Retry-After`. Clients retry only safe calls, with growing random delays and a cap. Every outgoing call has a timeout.
 - Accept and return only listed fields. Never bind a whole request to a model or return a whole record.
