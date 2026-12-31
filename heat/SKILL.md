@@ -41,6 +41,7 @@ The rules in this file are the short version. Before starting, read the guides t
 | --- | --- |
 | A new product, scope, user research, forms, accessibility, languages, handover | `references/product.md` |
 | HTML, CSS, Tailwind, JavaScript, TypeScript, React, Next.js, Astro, front-end tools and speed | `references/stack-frontend.md` |
+| **Forms, buttons, dialogs, search, accessible parts** | `references/forms-components.md` |
 | Node.js, REST, JWT and OAuth, PostgreSQL, Redis, Git, Linux, Docker, AWS, CI/CD, Terraform, monitoring tools | `references/stack-backend.md` |
 | **Anything on Cloudflare or Supabase** | `references/cloudflare-supabase.md` |
 | Back end, APIs, login, security, releases, moving a site, monitoring, test planning | `references/engineering.md` |
@@ -120,6 +121,7 @@ Write our own versions of these. Do not copy pen code or artwork.
 - Real HTML first: one `h1`, ordered headings, a `main` element, labelled inputs, alt text, visible keyboard focus.
 - Main content should appear within 2.5 seconds.
 - React: do not store what can be calculated. Keep state close to where it is used. Keep components small.
+- After a refusal, a delete, a closed window or a new page, decide where the keyboard goes. Do not disable a submit button. Details: `references/forms-components.md`.
 - A little duplication is cheaper than the wrong abstraction. Think before adding a dependency.
 - Never put untrusted text into `innerHTML`. Never use `eval`.
 

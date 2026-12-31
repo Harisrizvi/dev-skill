@@ -15,6 +15,7 @@ Nothing here is needed to do a job. It records where the rules came from. Guides
 - 2026-12-30: Every `improve` now ends with one small original demo, shown first and added to GitHub only after its own yes.
 - 2026-12-30: Stage 1, round 1. The first demo was rejected for looking basic, so the bar was raised: new `studio-design.md` and `design-log.md`, three directions before any build, strict scoring, and a long plan in `ROADMAP.md`.
 - 2026-12-31: Stage 1, round 2. New `webgl-3d.md`. Tested on one product viewer built twice. Download 24.7 to 0.5 MB, draw calls 74 to 3, memory after closing 67 MB a time to 0, frames while still 6 to 0. Ties: colour of a flat label, answer to lost graphics. **Lost at first:** the filmic tone curve looked worse than no curve, so the rule now says neutral.
+- 2026-12-31: Stage 1, round 3. New `forms-components.md`. Tested on one order page built twice in React 19, 16 checks: old rules 4, new rules 16. Ties: message tied to its field, axe, sent once, no sideways scroll. Both versions were written by the same author, who knew the checks.
 
 ## Read on 30 December 2026
 
@@ -85,3 +86,13 @@ What was really read, and how much. "Last change" is the newest change in the re
 | [KTX artist guide](https://github.com/KhronosGroup/3D-Formats-Guidelines) | Most |
 | [React Three Fiber](https://github.com/pmndrs/react-three-fiber): pitfalls, scaling | One whole, one in part |
 | [glTF Transform](https://github.com/donmccurdy/glTF-Transform) command line | Whole main file |
+
+## Read for stage 1, round 3 (front end), 31 December 2026
+
+| Source | Read |
+| --- | --- |
+| [GOV.UK Design System](https://github.com/alphagov/govuk-design-system): validation, names, error summary, error message | Most of each page |
+| The same: addresses, question pages, phone codes, passwords | Part of each |
+| [ARIA Authoring Practices](https://github.com/w3c/aria-practices): dialog, combobox, "read me first" | Part of each |
+| [WCAG 2.2 Understanding](https://github.com/w3c/wcag): seven rules on focus, size, dragging, repeats, sign-in, status | The first half of each |
+| [React](https://github.com/reactjs/react.dev): the form element | Part |
