@@ -48,6 +48,7 @@ The rules in this file are the short version. Before starting, read the guides t
 | **Orders, payments, bookings, limits, background jobs, backups** | `references/data-recipes.md` |
 | **Anything on Cloudflare or Supabase** | `references/cloudflare-supabase.md` |
 | Back end, APIs, login, security, releases, moving a site, monitoring, test planning | `references/engineering.md` |
+| **The week before launch, launch day, checking a live site** | `references/launch.md`, and run `scripts/check-site.mjs` |
 | Fixing a bug, reviewing code, writing tests, checking a feature before release | `references/quality.md` |
 | **A website, landing page or demo where the look matters** | `references/studio-design.md` and `references/design-log.md` |
 | **A real 3D model on a page**, three.js, React Three Fiber, WebGL | `references/webgl-3d.md` |
@@ -209,4 +210,4 @@ These rules always apply:
 - Prove the tests work: break the code on purpose and see a test fail. Tests that never fail are decoration.
 - Fixing a bug: first build one quick check that fails every time because of it. Then find the cause in one sentence, fix it, and keep the check as a test.
 - After any refused or failed form, everything typed is still there.
-- One simple browser test that visits every page is cheap and catches a lot.
+- One simple browser test that visits every page is cheap and catches a lot. Before and after a launch also run `scripts/check-site.mjs`.

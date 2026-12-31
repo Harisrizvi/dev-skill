@@ -19,6 +19,7 @@ Nothing here is needed to do a job. It records where the rules came from. Guides
 - 2026-12-31: Stage 1, round 4. New `data-recipes.md`. Nine checks on PostgreSQL 16 with crowds and crashes. Better in seven: same order 20 times (20 charges to 1), crash after charging (2 to 1), opposite baskets (185 of 200 lost to 0), coupon (10 uses to 1), lost job, reason of a failure kept, restore with a working login. Ties: same key with other data refused, and `lock_timeout`, which the old rules already had. The old version was a plain reading of the old rules; a careful developer could have done better with them.
 - 2026-12-31: Stage 1, round 5. New `sign-in.md`. One small sign-in service built twice on our own machine and attacked in 19 ways: old rules 5, new 19. Ties: used link, guessing from many addresses, form from another site, new session, sign-out. The first version is a plain reading of the old rules, which advise using a ready library; a good library would have passed many of these.
 - 2026-12-31: Stage 1, round 6. New `speed.md`. One list page with 1,500 products built twice, slow phone settings. Main picture 2,760 to 816 ms, press on a filter 128 to 56 ms, next page 224 to 24 ms, Back kept in memory no to yes, page without scripts empty to complete. Tie: nothing jumped in either. The product-page advice was not tested.
+- 2026-12-31: Stage 1, round 7. New `launch.md` and `scripts/check-site.mjs`. Tested on a small site with nineteen planted faults: all found, and nothing reported on the repaired copy. The old rules named about half of these faults but had no way to look for them. On our own live demo it found one real fault. We planted the faults ourselves, so strange new ones may slip through.
 
 ## Read on 30 December 2026
 
@@ -124,3 +125,11 @@ What was really read, and how much. "Last change" is the newest change in the re
 | [web.dev's open copy](https://github.com/GoogleChrome/web.dev) (last changed 29 October 2023): largest picture | Most |
 | The same: instant Back, long tasks, page size | Part of each |
 | Google Search and Chrome documentation | **Blocked** from this computer |
+
+## Read for stage 1, round 7 (testing and launch), 31 December 2026
+
+| Source | Read |
+| --- | --- |
+| [Playwright](https://github.com/microsoft/playwright) documentation: best practices | Most |
+| The same: clock, accessibility | The opening of each |
+| [Testing for Node](https://github.com/goldbergyoni/nodejs-testing-best-practices) | The list of rules, not each explanation |

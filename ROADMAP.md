@@ -2,7 +2,7 @@
 
 What heat learns next, in order. This file sits outside the `heat` folder, so installing the skill stays small. The rules for each round are in [improving.md](heat/references/improving.md).
 
-**Now:** stage 1. Rounds 1 to 6 are finished. Next is round 7 (testing and launch).
+**Now:** stage 2. All seven rounds of stage 1 are finished, each on its own branch and waiting to be merged. Stage 2 starts with learning, then three directions for a made-up brand with a shop, then a choice by the owner.
 
 ## Commands
 
@@ -24,7 +24,9 @@ A plain "continue", without `/heat`, is not this command. It means whatever the 
 
 ## Stage 1: Websites
 
-Proof: one full website for a made-up luxury brand.
+Proof: one full website for a made-up luxury brand: [Abgil](https://harisrizvi.com/dev-skill/demos/abgil/).
+
+**Finished 31 December 2026.** Each round was tested by building the same thing twice, from the old rules and from the new. The results, the ties and the first failures are in the [lesson log](heat/references/sources.md). Still weak, and not to be claimed: nothing was tried on a real phone, in Safari or Firefox, or with a real screen reader; the security test was our own; the author of the rules also wrote the tests.
 
 | Round | Topic | State |
 | --- | --- | --- |
@@ -34,7 +36,7 @@ Proof: one full website for a made-up luxury brand.
 | 4 | Back end and databases | Done: new guide `data-recipes.md`, tested on PostgreSQL 16 |
 | 5 | Login and security | Done: new guide `sign-in.md`. A test by ourselves, not a professional audit |
 | 6 | Speed and SEO | Done: new guide `speed.md`. Measured on one computer, not on real visitors |
-| 7 | Testing and launch | Not started |
+| 7 | Testing and launch | Done: new guide `launch.md` and a site checker |
 
 ## Stage 2: E-commerce websites
 

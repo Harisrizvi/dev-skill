@@ -81,7 +81,7 @@ Contents: 1 Architecture · 2 APIs and webhooks · 3 Access and login · 4 Web s
 - Do not move and redesign at the same time if it can be avoided.
 - **DNS:** export every record first, lower the TTL a day or more ahead, and keep the email records (MX, SPF, DKIM, DMARC). Keep the old host until traffic stops.
 - The client owns the domain, with auto-renew, two-factor login and a lock. Certificate renewal must be automatic and monitored.
-- **Launch check:** staging `noindex` removed · forms reach a person · payments with a real small order · 404 page · redirects · analytics and consent · backups · monitoring · rollback ready · people available. Avoid launching just before a weekend or holiday.
+- **Launch check** (the full version is `launch.md`): staging `noindex` removed · forms reach a person · payments with a real small order · 404 page · redirects · analytics and consent · backups · monitoring · rollback ready · people available. Avoid launching just before a weekend or holiday.
 
 ## 8. Reliability
 
