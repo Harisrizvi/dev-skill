@@ -2,7 +2,7 @@
 
 What heat learns next, in order. This file sits outside the `heat` folder, so installing the skill stays small. The rules for each round are in [improving.md](heat/references/improving.md).
 
-**Now:** stage 1. Rounds 1 to 4 are finished. Next is round 5 (login and security).
+**Now:** stage 1. Rounds 1 to 5 are finished. Next is round 6 (speed and SEO).
 
 ## Commands
 
@@ -32,7 +32,7 @@ Proof: one full website for a made-up luxury brand.
 | 2 | 3D and WebGL: models, light, materials, loading, weak phones | Done: new guide `webgl-3d.md`. Not tried on a real phone |
 | 3 | Front end: structure, components, forms, accessibility | Done: new guide `forms-components.md`. Not tried with a real screen reader |
 | 4 | Back end and databases | Done: new guide `data-recipes.md`, tested on PostgreSQL 16 |
-| 5 | Login and security | Not started |
+| 5 | Login and security | Done: new guide `sign-in.md`. A test by ourselves, not a professional audit |
 | 6 | Speed and SEO | Not started |
 | 7 | Testing and launch | Not started |
 

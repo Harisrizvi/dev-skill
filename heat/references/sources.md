@@ -17,6 +17,7 @@ Nothing here is needed to do a job. It records where the rules came from. Guides
 - 2026-12-31: Stage 1, round 2. New `webgl-3d.md`. Tested on one product viewer built twice. Download 24.7 to 0.5 MB, draw calls 74 to 3, memory after closing 67 MB a time to 0, frames while still 6 to 0. Ties: colour of a flat label, answer to lost graphics. **Lost at first:** the filmic tone curve looked worse than no curve, so the rule now says neutral.
 - 2026-12-31: Stage 1, round 3. New `forms-components.md`. Tested on one order page built twice in React 19, 16 checks: old rules 4, new rules 16. Ties: message tied to its field, axe, sent once, no sideways scroll. Both versions were written by the same author, who knew the checks.
 - 2026-12-31: Stage 1, round 4. New `data-recipes.md`. Nine checks on PostgreSQL 16 with crowds and crashes. Better in seven: same order 20 times (20 charges to 1), crash after charging (2 to 1), opposite baskets (185 of 200 lost to 0), coupon (10 uses to 1), lost job, reason of a failure kept, restore with a working login. Ties: same key with other data refused, and `lock_timeout`, which the old rules already had. The old version was a plain reading of the old rules; a careful developer could have done better with them.
+- 2026-12-31: Stage 1, round 5. New `sign-in.md`. One small sign-in service built twice on our own machine and attacked in 19 ways: old rules 5, new 19. Ties: used link, guessing from many addresses, form from another site, new session, sign-out. The first version is a plain reading of the old rules, which advise using a ready library; a good library would have passed many of these.
 
 ## Read on 30 December 2026
 
@@ -106,3 +107,11 @@ What was really read, and how much. "Last change" is the newest change in the re
 | [Idempotency keys](https://brandur.org/idempotency-keys), Brandur Leach | About the first half |
 | [Queues in PostgreSQL](https://brandur.org/postgres-queues), the same (2015; the cause is still true, the tools have changed) | Most |
 | [Strong Migrations](https://github.com/ankane/strong_migrations) | Part |
+
+## Read for stage 1, round 5 (login and security), 31 December 2026
+
+| Source | Read |
+| --- | --- |
+| [The Copenhagen Book](https://github.com/pilcrowonpaper/copenhagen): password reset | Whole page |
+| The same: sessions, email, passwords, OAuth, passkeys, two steps, tokens, forged requests | Most of each page |
+| [OWASP cheat sheets](https://github.com/OWASP/CheatSheetSeries): forgotten password, forged requests, content security policy | Part of each |

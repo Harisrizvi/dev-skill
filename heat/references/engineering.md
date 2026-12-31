@@ -41,7 +41,8 @@ Contents: 1 Architecture · 2 APIs and webhooks · 3 Access and login · 4 Web s
 - Prefer a maintained login provider or framework. Offer passkeys first, then an authenticator app; SMS only as a fallback.
 - **Passwords:** 15 or more characters when the password is the only factor, 8 or more with a second factor, and allow at least 64. No forced symbols or scheduled changes. Check against known leaked passwords and allow pasting. (NIST 800-63B-4: a benchmark, binding only on US federal systems.)
 - **Hashing:** Argon2id (at least 19 MiB, 2 iterations, 1 lane). scrypt (N=2^17, r=8, p=1) if unavailable. bcrypt only in older systems. Upgrade old hashes when people next log in.
-- Same reply for "no account" and "wrong password". Protect recovery as strongly as login. Ask again before changing email, password, payout details or deleting an account.
+- Exact steps and an attack list: `sign-in.md`.
+- Same reply, in the same time, for "no account" and "wrong password". Protect recovery as strongly as login. Ask again before changing email, password, payout details or deleting an account.
 - **Sessions:** `__Host-` cookie with `Secure`, `HttpOnly`, `SameSite`; new ID at login; real logout. No tokens in `localStorage`.
 - **CSRF:** framework protection or tokens. `SameSite` alone is not enough, and GET never changes anything.
 

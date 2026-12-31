@@ -43,6 +43,7 @@ The rules in this file are the short version. Before starting, read the guides t
 | HTML, CSS, Tailwind, JavaScript, TypeScript, React, Next.js, Astro, front-end tools and speed | `references/stack-frontend.md` |
 | **Forms, buttons, dialogs, search, accessible parts** | `references/forms-components.md` |
 | Node.js, REST, JWT and OAuth, PostgreSQL, Redis, Git, Linux, Docker, AWS, CI/CD, Terraform, monitoring tools | `references/stack-backend.md` |
+| **Accounts, sign-in, password reset, roles** | `references/sign-in.md` |
 | **Orders, payments, bookings, limits, background jobs, backups** | `references/data-recipes.md` |
 | **Anything on Cloudflare or Supabase** | `references/cloudflare-supabase.md` |
 | Back end, APIs, login, security, releases, moving a site, monitoring, test planning | `references/engineering.md` |
@@ -171,6 +172,7 @@ Write our own versions of these. Do not copy pen code or artwork.
 - On every request, check on the server that this user may act on this exact record. Being logged in is not enough.
 - A limit per request is not a limit per person. Try to beat each business rule by repeating, going late, going twice at once and skipping steps.
 - When the browser talks straight to the database (Supabase, Firebase), the access rules are the security. Test them as a visitor and as two different people.
+- Sign-in, reset links and email changes: use a maintained library, then attack it with the list in `references/sign-in.md`.
 - Least privilege; never run as root. Check redirects. Hide error details from users.
 - Scan dependencies regularly and use two-factor sign-in on publishing accounts.
 
