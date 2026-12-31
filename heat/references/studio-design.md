@@ -54,7 +54,7 @@ Each needs a working first screen, two or three more moments and its own phone v
 - Hold gestures build up and fall back when let go. Say on the button that it is a hold.
 - Pin a scene only while something is changing. Leave a stop with nothing arriving, so people can read.
 - **Stop the scroll anywhere and look.** Headlines tied directly to scroll freeze half cut. Let the scroll start them and let them run on their own clock.
-- **One line at a time.** When headlines take turns in the same place, the old one must be fully gone before the next starts. On a fast scroll, jump to the newest and skip the ones between. Prove it: scroll slowly, fast, and back and forth while a script counts the visible headlines on every frame. The answer must never be two.
+- **One line at a time.** When headlines take turns in the same place, the old one must be fully gone before the next starts. On a fast scroll, jump to the newest and skip the ones between. Prove it: scroll slowly, fast, and back and forth while a script counts the visible headlines on every frame. The answer must never be two. Test a jump from far above as well: an "on enter" event can fire after the update and switch the first headline back on.
 - An animation library may take over the CSS position of what it moves. Shake a wrapper, not the centred element itself, or it jumps out of place.
 - Reveals should come from the subject. Fading up in every section is the generic one.
 - Reduced motion is its own design: the same story in still frames. It is not a blank page or a missing button.
