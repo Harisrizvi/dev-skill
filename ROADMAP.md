@@ -60,7 +60,7 @@ Proof: a working shop for a made-up brand, ordered from on a phone by each payme
 | 4 | Three new directions with real photos, for a made-up fashion brand on the same shop | Built with licensed photos, home and product page, tested at six screen sizes. The owner chose direction 2 |
 | 5 | The chosen direction as a full website on the shop engine | Built: seven pieces in sizes, five ways to pay in test mode, order page, owner's page. Tested on PostgreSQL and in the browser, at six screen sizes. **Approved and published.** Not done: a real phone, Safari, Firefox, real payment accounts |
 | 6 | `/heat monthly update`, tried on a shop with planted problems | Done: new guide `monthly.md`. The old lines found 7 of 17 problems, the new guide 17. Not tried on a real shop with real customers, on Shopify or on WooCommerce |
-| 7 | Travel marketplace for a made-up brand: learning, then three directions | In progress |
+| 7 | Travel marketplace for a made-up brand: learning, then three directions | Learning done: new guide `marketplace.md`, tested on PostgreSQL 16. Three directions built and shown; **waiting for the owner to choose**. Not built yet: the working marketplace itself. Not tried: a real phone, Safari, Firefox |
 
 ## Stage 3: Apps
 

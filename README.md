@@ -36,7 +36,7 @@ The bottle, ledge and lamp are 3D renders. The three photographs are by Syrio, H
 
 ## heat
 
-It helps Claude plan, design, build, write and check websites and apps. It is a set of short rules, plus twenty-one detailed guides that Claude opens only when a job needs them.
+It helps Claude plan, design, build, write and check websites and apps. It is a set of short rules, plus twenty-two detailed guides that Claude opens only when a job needs them.
 
 ![The first screen of a demonstration site built with heat: a cross-section of a rocky shore under water, with the headline "Walk where the sea was"](docs/example-desktop.png)
 
@@ -55,6 +55,7 @@ It helps Claude plan, design, build, write and check websites and apps. It is a 
 | [quality.md](heat/references/quality.md) | Fixing bugs, awkward situations, business-rule abuse, tests that notice, code review |
 | [studio-design.md](heat/references/studio-design.md) | Studio-level websites: finding the idea, type, motion, WebGL, phone design, scoring |
 | [shop.md](heat/references/shop.md) | Choosing the system, checkout, payments, cash on delivery, returns, the owner's page |
+| [marketplace.md](heat/references/marketplace.md) | Many sellers on one site: finding, places on a date, friends who each pay, weather, payouts |
 | [monthly.md](heat/references/monthly.md) | The monthly update of a live site or shop: what to look at, the report, what to ask first |
 | [launch.md](heat/references/launch.md) | Testing a whole site, launch day and the week after |
 | [check-site.mjs](heat/scripts/check-site.mjs) | A small program that checks a site you own before launch. Needs only Node |

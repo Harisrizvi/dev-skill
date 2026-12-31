@@ -17,7 +17,10 @@ Read this before starting any design, and add to it after. **Never repeat a desi
 | 2026-12-31 | Fashion shop, direction 1 (made up) | Clothes for one temperature. The visitor drags the cold: the snow thickens, the light drops, the advice changes | One quiet wide sans for everything. Pale winter grey, brown wool, brass. Real photos from one series | Shown, waiting for a choice |
 | 2026-12-31 | Fashion shop, direction 2 (made up) | Clothes that look ordinary until a light hits them. The page is almost dark, the visitor fires a camera flash and each flash is another piece | High-contrast Italian serif with a plain geometric sans. Near-black earth, bone, dark pink, deep green | **Chosen by the owner** |
 | 2026-12-31 | The full site of direction 2, with a working shop (made up) | Light decides what you see: a flash on the first screen, one jacket under four lamps, a delivery evening that lights up like a window, an order whose photo gets brighter as the parcel comes nearer | The same serif and sans. Every product page takes its dark colour from its own photo | **Approved by the owner** and published as a demo |
-| 2026-12-31 | Fashion shop, direction 3 (made up) | Every piece exists in black and in white. Two worlds share the screen and the visitor drags the edge; choosing the colour turns the whole page over | Tall narrow light sans. Black, white and greys only | Shown, waiting for a choice |
+| 2026-12-31 | Fashion shop, direction 3 (made up) | Every piece exists in black and in white. Two worlds share the screen and the visitor drags the edge; choosing the colour turns the whole page over | Tall narrow light sans. Black, white and greys only | Shown, not chosen |
+| 2026-12-31 | Travel marketplace, direction 1 (made up) | Height. The page climbs from the sea to 4,100 metres; full-screen photos change through haze, and the list is a skyline of photo columns, each as tall as its place | Very narrow heavy sans, thin giant numbers. Photo colour, pale sky, one mustard yellow | Shown, waiting for a choice |
+| 2026-12-31 | Travel marketplace, direction 2 (made up) | Hands. "What would you like to do with your hands?" and six giant verbs beside real hands at work; the price is a photo of loom threads divided between the people it goes to | Soft blackletter-like serif. Madder red, indigo, cool white | Shown, waiting for a choice |
+| 2026-12-31 | Travel marketplace, direction 3 (made up) | Loudness. One sentence is the search, and a slider makes the whole page quieter or louder; each photo is cut into the sound of its hours | One sans from thin and narrow to heavy and wide. Fog, night blue, ember brown | Shown, waiting for a choice |
 
 ## Rejected before showing
 
@@ -74,3 +77,12 @@ From the full night shop:
 - One shade over the top of every product photo to help the logo: it turned a bright lamp grey. Only the one photo that needed it keeps it.
 - A strip of photos all the same height: stiff. Three heights on one ground line gave it rhythm.
 - A small lamp in the background photo touching a letter of the headline: moved, although every contrast check had passed. Look, do not only measure.
+
+From the three marketplace directions:
+
+- A whole page in one flat colour for "loud": a colour block, not a loud place. The photo now fills the screen and only the shade over it changes.
+- A photo of a rider cropped through the head. Check every crop at each screen width, by eye.
+- Two headlines both visible for a third of a second when jumping between places. The old one must be gone first; a script that jumps through the page and looks for overlapping words finds this, a slow scroll does not.
+- A calm red panel with polite small verbs: a menu. At six times the size the words became the picture.
+- Sound bars drawn beside a photo: a decoration. Cutting the photo itself into the bars made it one thing.
+- A headline over the boat it was talking about. The photo moved, not the words.

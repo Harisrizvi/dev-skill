@@ -87,6 +87,8 @@ Contents: 1 Channels · 2 Analytics · 3 A/B tests · 4 Email delivery · 5 Loca
 
 ## 8. Marketplaces
 
+For building one, read `marketplace.md`. The short version:
+
 - Use a licensed provider for split payments. Do not hold sellers' money yourself.
 - Write down who pays for refunds, chargebacks and negative balances. Pay out after delivery or the dispute window, and later for new sellers.
 - Keep a double-entry ledger: charge, commission, tax, balance, payout, refund.
@@ -95,7 +97,7 @@ Contents: 1 Channels · 2 Analytics · 3 A/B tests · 4 Email delivery · 5 Loca
 ## 9. Bookings
 
 - Store the moment in UTC plus the venue's time zone name (`Europe/London`). For future local events also keep the local time, since clock rules change. Test clock-change days.
-- Prevent double booking in the database itself (PostgreSQL: an exclusion constraint on a `tstzrange`), including buffers. Checking in code alone is not safe.
+- Prevent double booking in the database itself. One room or person: a PostgreSQL exclusion constraint on a `tstzrange`, including buffers. A group with places: a counter on the date's row, raised in one statement that also checks the limit (`marketplace.md`). Checking in code alone is not safe.
 - Hold a slot with an expiry during payment.
 - Show deposit, refund rule and cutoff with its time zone before payment. Refund automatically when the provider cancels.
 

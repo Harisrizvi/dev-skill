@@ -54,6 +54,7 @@ The rules in this file are the short version. Before starting, read the guides t
 | **A real 3D model on a page**, three.js, React Three Fiber, WebGL | `references/webgl-3d.md` |
 | Choosing a look, colours, a dashboard or staff screen, or a design that feels generic | `references/design-quality.md` |
 | **Anything that sells: shop, basket, checkout, cash on delivery, orders, returns** | `references/shop.md` |
+| **Many sellers on one site, or places on a date: tours, classes, hosts, split payments, payouts** | `references/marketplace.md`, with `shop.md` for payment |
 | Ads, analytics, A/B tests, email sending, subscriptions, marketplaces, bookings, app stores | `references/growth-commerce.md` |
 | A chatbot, AI feature or agent, or safe use of AI for coding | `references/ai-features.md` |
 | Writing or editing any words | `references/writing.md` |
