@@ -20,7 +20,7 @@ The bottle, ledge and lamp are 3D renders. The three photographs are by Syrio, H
 
 ## heat
 
-It helps Claude plan, design, build, write and check websites and apps. It is a set of short rules, plus seventeen detailed guides that Claude opens only when a job needs them.
+It helps Claude plan, design, build, write and check websites and apps. It is a set of short rules, plus eighteen detailed guides that Claude opens only when a job needs them.
 
 ![The first screen of a demonstration site built with heat: a cross-section of a rocky shore under water, with the headline "Walk where the sea was"](docs/example-desktop.png)
 
@@ -38,6 +38,7 @@ It helps Claude plan, design, build, write and check websites and apps. It is a 
 | [engineering.md](heat/references/engineering.md) | Architecture, access, security, releases, incidents |
 | [quality.md](heat/references/quality.md) | Fixing bugs, awkward situations, business-rule abuse, tests that notice, code review |
 | [studio-design.md](heat/references/studio-design.md) | Studio-level websites: finding the idea, type, motion, WebGL, phone design, scoring |
+| [speed.md](heat/references/speed.md) | Finding what is slow, instant Back, long lists, product pages |
 | [sign-in.md](heat/references/sign-in.md) | Accounts, reset links, sessions and a list of attacks to try |
 | [data-recipes.md](heat/references/data-recipes.md) | Tested steps for orders, limits, jobs, live changes and backups |
 | [forms-components.md](heat/references/forms-components.md) | Forms, dialogs, search, keyboard focus and accessible parts |

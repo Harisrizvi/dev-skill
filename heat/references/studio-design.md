@@ -71,6 +71,7 @@ Use it when the idea needs matter: liquid, light, smoke, cloth, depth. If CSS ca
 - Steps down, never up: resolution first, effects next. A quality change in the middle of a scroll is noticed. Stop drawing when off screen.
 - Give the smallest screens their own settings from the first day. Use `highp` and simple noise, because sine-based noise breaks on some phones.
 - Compile shaders and upload pictures before they are needed, or the first scroll stutters.
+- The first heading and picture are visible before any script runs. Let the entrance move them, not reveal them from nothing (`speed.md`, section 2).
 - Always have an answer for: no WebGL, a lost context, a slow connection. When graphics come back after being lost, anything you drew yourself (a simulation, an environment) is empty and must be made again.
 - Real models the visitor can turn or change: `webgl-3d.md`.
 
