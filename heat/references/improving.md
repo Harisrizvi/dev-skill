@@ -19,7 +19,7 @@ Read this for `.heat improve` and `.heat learn` (also typed `/heat …`). The us
 5. **Merge, do not pile up.** Own words, never copied text. Improve or replace an old rule before adding one, and delete what is wrong or dated. Put it in the matching guide with a source link and the date read. `SKILL.md` loads every time, so it gets only short rules, stays under 220 lines and never grows without something leaving. A new guide needs a row in the table in `SKILL.md` and in the README. Laws, versions, browser support, fees and deadlines go only in `laws-and-dates.md`.
 6. **Test old against new.** Do one small, realistic task with the old version (`git show HEAD:…`) and the new one, with the same wording. Write the checks before starting, and run the results for real where possible. Report every check, including ties and losses. If the new version is not better, say so and cut the change. Say what weakens the test: the same author, one task, or checks chosen to fit. Separate helpers who see only one version make it fairer, when the user allows helpers.
 7. **Check before showing.** Links and guide names work, no line contradicts another, nothing private is in it: no passwords, client names, personal details or notes from other projects. Add one dated line to the log in `sources.md`.
-8. **Show, then ask.** What changed and why, the reading record, the test result, what is still unchecked. Say if the repository is public. End with **"Ready to push?"** and push only after a yes.
+8. **Show, then ask.** What changed and why, the reading record, the test result, what is still unchecked. Say if the repository is public. End with **"Ready to push?"** and push only after a yes. If the owner has already given a standing yes for rounds that pass, do not ask again: check, merge, push, and say what was pushed. A new demo always needs its own yes.
 
 ## The demo
 
@@ -35,7 +35,7 @@ After every `improve`, build **one original demo** that shows what was learned. 
 
 ## Rounds and stages
 
-The long plan is in `ROADMAP.md`, beside the `heat` folder. `/heat continue` does its next unfinished round and `/heat next stage` moves on after a check and a yes. Each round is saved on its own branch, never straight on `main`, and `ROADMAP.md` is updated in the same change. An installed copy of heat may not have the file: read it from the repository listed as `origin`, or ask the user for it.
+The long plan is in `ROADMAP.md`, beside the `heat` folder. `/heat continue` does its next unfinished round and `/heat next stage` moves on after a check and a yes. Each round is made on its own branch, never straight on `main`, and merged only when its tests pass and the skill is better, and `ROADMAP.md` is updated in the same change. An installed copy of heat may not have the file: read it from the repository listed as `origin`, or ask the user for it.
 
 ## Where to save
 

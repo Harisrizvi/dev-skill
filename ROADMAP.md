@@ -2,7 +2,7 @@
 
 What heat learns next, in order. This file sits outside the `heat` folder, so installing the skill stays small. The rules for each round are in [improving.md](heat/references/improving.md).
 
-**Now:** stage 2. The seven rounds of stage 1 and the first five of stage 2 are finished, and merged into `main`. The shop behind the full demo is built, tested and kept; its first look was rejected by the owner. The new look, with real photos, was approved and is [a demo](demos/wait-for-dark). Next: ask the owner what is still weak before stage 2 is called finished.
+**Now:** stage 2. The seven rounds of stage 1 and the first five of stage 2 are finished, and merged into `main`. The shop behind the full demo is built, tested and kept; its first look was rejected by the owner. The new look, with real photos, was approved and is [a demo](demos/wait-for-dark). Next: one more demo for stage 2, a travel marketplace. Stage 3 has not started.
 
 ## Commands
 
@@ -10,7 +10,7 @@ What heat learns next, in order. This file sits outside the `heat` folder, so in
 | --- | --- |
 | `/heat next stage` | Check that the current stage is really finished, list what is still weak, and ask. After a yes, start round 1 of the next stage |
 | `/heat continue` | Carry on with the current stage: the next unfinished round below |
-| `/heat monthly update` | Look after a live shop or site for the month: new products, sale banners, stock, backups, updates, a short report. The checklist is section 10 of [shop.md](heat/references/shop.md) |
+| `/heat monthly update` | Look after a live shop or site for the month: new products, sale banners, stock, backups, updates, a short report. It follows [monthly.md](heat/references/monthly.md) |
 
 A plain "continue", without `/heat`, is not this command. It means whatever the project's own instructions say.
 
@@ -19,8 +19,9 @@ A plain "continue", without `/heat`, is not this command. It means whatever the 
 1. Work on one topic only, on its own branch: `heat/stage-<n>-round-<n>-<topic>`. Never straight to `main`.
 2. Read the best sources whole. Record honestly what was read, what was read in part, and what was blocked.
 3. Test old against new. Keep only what makes the work better, and say what lost.
-4. Update this file, the guides and the lesson log. Show the changes and ask before pushing.
-5. A stage ends with something real that proves it, not with a longer skill.
+4. Update this file, the guides and the lesson log. If the tests pass and the skill is better, check for secrets, client names and personal details, then merge into `main` and push. The owner gave this OK for all rounds on 31 December 2026.
+5. A new demo is never added without its own yes. The Abgil and "Wait for dark" demos are not changed or removed unless the owner asks.
+6. A stage ends with something real that proves it, not with a longer skill.
 
 ## Stage 1: Websites
 
@@ -58,6 +59,8 @@ Proof: a working shop for a made-up brand, ordered from on a phone by each payme
 | 3 | The chosen one, built whole, with a working shop | Built: home, five products, checkout, order page, owner's page, server and database. Ordered from at phone and desktop size by all five payment types in our own test mode. **The owner kept the shop and rejected the look** as bland and cartoonish. Not done: the real test accounts of JazzCash, Easypaisa or a bank; a real phone; product search, left out because there are five products |
 | 4 | Three new directions with real photos, for a made-up fashion brand on the same shop | Built with licensed photos, home and product page, tested at six screen sizes. The owner chose direction 2 |
 | 5 | The chosen direction as a full website on the shop engine | Built: seven pieces in sizes, five ways to pay in test mode, order page, owner's page. Tested on PostgreSQL and in the browser, at six screen sizes. **Approved and published.** Not done: a real phone, Safari, Firefox, real payment accounts |
+| 6 | `/heat monthly update`, tried on a shop with planted problems | Done: new guide `monthly.md`. The old lines found 7 of 17 problems, the new guide 17. Not tried on a real shop with real customers, on Shopify or on WooCommerce |
+| 7 | Travel marketplace for a made-up brand: learning, then three directions | In progress |
 
 ## Stage 3: Apps
 

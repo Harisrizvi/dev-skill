@@ -17,7 +17,7 @@ A playbook built from studying top-rated GitHub repositories and advanced CodePe
 | `.heat improve` and a topic | The same, for that topic only |
 | `.heat learn:` and a lesson or link | Save that one lesson. Follow `references/improving.md` |
 | `.heat next stage`, `.heat continue` | Carry on teaching heat, following `ROADMAP.md` in the skill's repository, beside the `heat` folder. A plain "continue" is not this |
-| `.heat monthly update` | Monthly care of a live site or shop. Follow `references/shop.md`, section 10 |
+| `.heat monthly update` | Monthly care of a live site or shop. Follow `references/monthly.md` |
 
 `/heat …` means the same as `.heat …`.
 
@@ -64,7 +64,7 @@ The rules in this file are the short version. Before starting, read the guides t
 
 ## Improving heat
 
-This skill does not change by itself. For `improve` and `learn`, read `references/improving.md` first and follow all of it. Always: pick the best few sources over thousands, say what was really read, keep private details out, show the changes, and ask "Ready to push?" before pushing. After an `improve`, make one demo that passes `references/studio-design.md` and show it; it goes on GitHub only after its own yes.
+This skill does not change by itself. For `improve` and `learn`, read `references/improving.md` first and follow all of it. Always: pick the best few sources over thousands, say what was really read, keep private details out, show the changes, and ask "Ready to push?" before pushing, unless the owner gave a standing yes for rounds that pass their tests. After an `improve`, make one demo that passes `references/studio-design.md` and show it; it goes on GitHub only after its own yes.
 
 If the user corrects you while heat is in use and the correction would help next time, offer once, at the end, to add it. Where the rules came from is in `references/sources.md`; it is not needed for a job.
 
