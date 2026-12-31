@@ -46,6 +46,7 @@ async function page(url) {
   pages.set(url, { noindex, ids });
   if (noindex && !testCopy) add('look', 'Hidden from search (noindex). On purpose?', here);
   if (!noindex && testCopy) add('problem', 'Test copy can be found by search engines', here);
+  const at = attr(tags(html, 'base')[0] || '', 'href'), from = at ? new URL(at, url).href : url; // <base href> changes where every short address points
   const title = decode((html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1] || '').trim());
   if (!title) add('problem', 'No title', here); else if (!noindex) (titles.get(title) || titles.set(title, []).get(title)).push(here);
   const desc = meta(html, 'description');
@@ -65,12 +66,12 @@ async function page(url) {
     const src = attr(t, 'src') || attr(t, 'srcset')?.trim().split(/[\s,]/)[0]; const name = (src || 'no src').slice(0, 60);
     if (attr(t, 'alt') === null) add('problem', 'Picture without alt', `${here}: ${name}`);
     if (src && !src.startsWith('data:') && attr(t, 'width') === null && attr(t, 'height') === null && !/aspect-ratio|height/.test(attr(t, 'style') || '')) add('look', 'Picture without width and height in the HTML', `${here}: ${name}`);
-    if (src) link(src, url, here, true);
+    if (src) link(src, from, here, true);
   }
-  for (const t of tags(html, 'script')) if (attr(t, 'src')) link(attr(t, 'src'), url, here, true);
-  for (const t of tags(html, 'link')) if (/stylesheet|icon|preload|manifest/i.test(attr(t, 'rel') || '')) link(attr(t, 'href'), url, here, true);
-  for (const t of [...tags(plain, 'source'), ...tags(plain, 'video')]) for (const k of ['src', 'poster']) if (attr(t, k)) link(attr(t, k), url, here, true);
-  for (const t of tags(plain, 'a')) { const h = attr(t, 'href'); if (h === '' || h === '#') add('look', 'Link that goes nowhere', here); if (h) link(h, url, here, false); }
+  for (const t of tags(html, 'script')) if (attr(t, 'src')) link(attr(t, 'src'), from, here, true);
+  for (const t of tags(html, 'link')) if (/stylesheet|icon|preload|manifest/i.test(attr(t, 'rel') || '')) link(attr(t, 'href'), from, here, true);
+  for (const t of [...tags(plain, 'source'), ...tags(plain, 'video')]) for (const k of ['src', 'poster']) if (attr(t, k)) link(attr(t, k), from, here, true);
+  for (const t of tags(plain, 'a')) { const h = attr(t, 'href'); if (h === '' || h === '#') add('look', 'Link that goes nowhere', here); if (h) link(h, from, here, false); }
   for (const m of html.matchAll(/<script[^>]*application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)) try { JSON.parse(m[1]); } catch { add('problem', 'Structured data cannot be read (broken JSON)', here); }
   const words = decode(plain.replace(/<[^>]+>/g, ' '));
   for (const [re, what] of [[/lorem ipsum/i, 'Filler text'], [/\bundefined\b|\[object Object\]|\bNaN\b/, 'Code words shown to visitors'], [/\bTODO\b|\bFIXME\b|\bTBC\b|\bXXX\b/, 'Unfinished note'], [/\{\{.+?\}\}/, 'Unfilled template']]) { const m = words.match(re); if (m) add('problem', what, `${here}: "${words.slice(Math.max(0, m.index - 20), m.index + 30).trim().replace(/\s+/g, ' ')}"`); }

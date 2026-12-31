@@ -10,9 +10,10 @@ Read this before starting any design, and add to it after. **Never repeat a desi
 | 2026-12-30 | Perfume house, direction B (made up) | An object. A perfume is a clock: one bottle, one day of sun through a carved screen, the hour painted on the wall by the light | Sharp light serif with giant numerals. Worn turquoise limewash, fired clay | **Chosen by the owner**, then built as a full site (next rows) |
 | 2026-12-30 | Perfume house, direction C (made up) | Language. Five giant words, each with its own physics: rain runs, dust scatters, smoke rises | One wide grotesque, thin to very heavy. A new flat colour pair for each word | Shown, not chosen |
 | 2026-12-30 | Perfume house, the full site from direction B (made up) | One day of the same light. Morning to evening on the bottle; words cut in the screen and thrown on the wall, longer as the sun drops; through the screen into the real ground and rain; one long ledge for the making; a bottle you turn at noon; an oil lamp after dark, where you choose the hour to keep | As direction B, plus real photographs, copper and lamplight | **Kept.** Approved by the owner, now the live demo in the README |
-| 2026-12-31 | Fruit shop, direction 1 (made up) | An object. One mango ripens over seven days as you scroll. Press it and it gives as much as that day allows; the shop asks "When will you eat it?" | Very wide heavy round letters whose corners melt as the fruit softens. The whole page ripens from green to red | Shown, waiting for a choice |
-| 2026-12-31 | Fruit shop, direction 2 (made up) | A toy. An open crate seen from above: drop fruit in, move it, throw it out, nail the lid, stencil your name | Street-sign stencil. Pale blue floor, bright pink paper, raw wood | Shown, waiting for a choice |
-| 2026-12-31 | Fruit shop, direction 3 (made up) | A place. A dark orchard before sunrise: the pointer is a torch, you find ripe fruit and pick it, then the sun comes up on the shop | Calligraphic slab letters standing behind the fruit, lit by the torch. Night blue to peach and dark red | Shown, waiting for a choice |
+| 2026-12-31 | Fruit shop, direction 1 (made up) | An object. One mango ripens over seven days as you scroll. Press it and it gives as much as that day allows; the shop asks "When will you eat it?" | Very wide heavy round letters whose corners melt as the fruit softens. The whole page ripens from green to red | Shown, not chosen |
+| 2026-12-31 | Fruit shop, direction 2 (made up) | A toy. An open crate seen from above: drop fruit in, move it, throw it out, nail the lid, stencil your name | Street-sign stencil. Pale blue floor, bright pink paper, raw wood | Shown, not chosen |
+| 2026-12-31 | Fruit shop, direction 3 (made up) | A place. A dark orchard before sunrise: the pointer is a torch, you find ripe fruit and pick it, then the sun comes up on the shop | Calligraphic slab letters standing behind the fruit, lit by the torch. Night blue to peach and dark red | **Chosen by the owner**, then built as a full shop (next row) |
+| 2026-12-31 | Fruit shop, the full shop from direction 3 (made up) | The night goes on: the fruit hangs through the shop; each kind gets a page in one colour of the sunrise with its name behind it, and you pull its cheek off to cut it open; a slider ripens the branch from May to September; the order page is a sky where the sun is as high as the crate is far | As direction 3, plus plum, coral, red and morning blue as full pages | Shown, waiting for an answer |
 
 ## Rejected before showing
 
@@ -34,6 +35,14 @@ From the fruit shop directions:
 - A price label over the big headline: neither could be read. The headline now dims while a label is open.
 
 - A shop as a list of rows with a button at the end: tidy, and from a plainer site than the opening above it. Now the fruit hangs through the page on long stalks.
+
+From the full fruit shop:
+
+- Straight fine lines as fibre in the cut mango: it looked like a plank. Soft, cloudy colour with a wet shine looks like fruit.
+- A colour of its own for the menu bar over every section: a stripe across the picture. It takes the section's colour and fades out.
+- One product name size for all: "Ratol" was small and "Dusehri" too wide. The size now comes from the measured width of the letters.
+- A sun that crossed the words of the order page on phones. It rises only in the space above the crate.
+- A date in one line on phones: "27 September" ran off the screen. Test the longest value, not today's.
 
 From the full site:
 

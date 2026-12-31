@@ -2,7 +2,7 @@
 
 Read this for any site that sells things. `data-recipes.md` has the exact database steps for stock and repeats, `growth-commerce.md` the short rules, `forms-components.md` the form fields, `sign-in.md` the accounts. Payment provider details, fees and laws change: check them on the day.
 
-Contents: 1 Choose the system · 2 The shop inside the site · 3 Checkout · 4 Payments · 5 Money that arrives wrong · 6 Cash on delivery · 7 Returns and discounts · 8 The owner's page · 9 Google · 10 Monthly update · 11 Test before launch · 12 Sources
+Contents: 1 Choose the system · 2 The shop inside the site · 3 Checkout · 4 Payments · 5 Money that arrives wrong · 6 Cash on delivery · 7 Returns and discounts · 8 The owner's page · 9 Google · 10 Monthly update · 11 Build it so that it can be tested · 12 Test before launch · 13 Sources
 
 ## 1. Choose the system
 
@@ -27,6 +27,8 @@ A normal website with a shop in it, not a shop with a website stuck on.
 - Adding answers at the product itself and says what is now in the basket. It does not throw people onto another page.
 - Out of stock stays visible with its price and a true way forward: the next date, a similar product, or "tell me". Never a fake countdown or "3 people are looking".
 - "Only 4 left" comes from the stock count or is not shown.
+- The basket holds only what and how many. Prices, names and stock always come fresh from the shop.
+- Redraw a product page after a stock update only if that product changed, or the picture jumps while someone is using it.
 - The basket survives a closed tab. On opening it, check price and stock again and say in words what changed.
 
 ## 3. Checkout
@@ -86,6 +88,7 @@ An order has separate states, each with its own list of allowed next steps:
 - Say who pays the return delivery, how long it takes and how the money comes back. Cash customers have no card to refund: ask for the account at that moment, keep it out of emails, and delete it after.
 - Exchange for a size: hold the new one before the old one arrives.
 - A discount code has a start, an end, a limit in total and per customer, a smallest order, and an answer to "with sale prices too?". Counting safely is in `data-recipes.md`.
+- A code that does not work is explained once. After that the order must go through without it. In our own shop a mistyped code blocked the order for good, and only a full test buyer noticed.
 - A cancelled or refused order gives the code back once.
 - A crossed-out price is a price that was really asked before.
 
@@ -126,13 +129,26 @@ This is `.heat monthly update`. Ask which site if it is not clear. Look first, c
 7. **Site.** Run `scripts/check-site.mjs`. Look at speed for real visitors, pages not found, searches without a result, domain and certificate dates.
 8. **Report** on one page: what was sold compared with last month and the same month last year, five best products, refused parcels in percent, what was fixed, what the owner must decide. Real figures only. Say if a month is too small to compare.
 
-## 11. Test before launch
+## 11. Build it so that it can be tested
+
+What our own full shop taught us (31 December 2026, a made-up brand):
+
+- **One set of rules.** Price, stock, codes, holds and payments live in one file that knows nothing about pages. The server, the tests and a demo without a server all use the same file.
+- **Free old holds before every new answer.** A timer alone is not enough: an unpaid order whose time was over still kept the last crate from the next buyer until the timer came round. Do it at the start of the catalogue, the quote and the order.
+- **The order carries the total the buyer saw.** If the shop now gets another total, refuse, show the new one and keep everything typed.
+- **Rules of cash apply again on a change.** Someone who switches from card to cash must meet the same city and amount limits.
+- **The database refuses too** (stock not below zero, code uses not above the limit). When we removed the check in the code, this still held.
+- **Leaving early.** An answer that arrives after the visitor went to another page must not draw on it.
+- **A demo without a server** can run PostgreSQL inside the browser (PGlite, about 18 MB before compression, so load it only when the shop is used). Set up all sample data in one transaction: it took 4 seconds instead of 12. Wait for the write to disk before saying "ordered", or a quick reload loses the order. Allow one tab to write at a time, and give the old page a second to let go after a reload.
+- **Test as a buyer and as the owner,** from the first page to the last, on both sizes, and then break six rules on purpose. Two of our six were not noticed at first; one was a missing test.
+
+## 12. Test before launch
 
 Buy, on a phone, with each method. Then: the last item from two phones at once; pay, then close the page before it returns; pay after the hold ended; pay a wrong amount in the test account; press the button five times; go back after paying; refuse a parcel; return one item of three after a discount; change a price while someone is at checkout; lose the connection in the middle.
 
 Then one real order with real money, sent to a real address, and refunded.
 
-## 12. Sources
+## 13. Sources
 
 Read on 31 December 2026, in our own words: Google on [merchant listings](https://developers.google.com/search/docs/appearance/structured-data/merchant-listing), [variants](https://developers.google.com/search/docs/appearance/structured-data/product-variants), [addresses](https://developers.google.com/search/docs/specialty/ecommerce/designing-a-url-structure-for-ecommerce-sites), [paging](https://developers.google.com/search/docs/specialty/ecommerce/pagination-and-incremental-page-loading), [filters](https://developers.google.com/crawling/docs/faceted-navigation); OWASP on [payment gateways](https://cheatsheetseries.owasp.org/cheatsheets/Third_Party_Payment_Gateway_Integration_Cheat_Sheet.html) and [webhooks](https://cheatsheetseries.owasp.org/cheatsheets/Webhook_Security_Cheat_Sheet.html); part of the [WooCommerce developer docs](https://developer.woocommerce.com/docs/).
 
