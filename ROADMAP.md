@@ -2,7 +2,7 @@
 
 What heat learns next, in order. This file sits outside the `heat` folder, so installing the skill stays small. The rules for each round are in [improving.md](heat/references/improving.md).
 
-**Now:** stage 2. The seven rounds of stage 1 are finished, and so are the first eight of stage 2; the lessons are merged into `main`. The shop behind the full demo is built, tested and kept; its first look was rejected by the owner. The new look, with real photos, was approved and is [a demo](demos/wait-for-dark). The last demo of stage 2, a travel marketplace, is built and waits for the owner's opinion. Stage 3 has not started.
+**Now:** stage 2. The seven rounds of stage 1 are finished, and so are the first nine of stage 2; the lessons are merged into `main`. The shop behind the full demo is built, tested and kept; its first look was rejected by the owner. The new look, with real photos, was approved and is [a demo](demos/wait-for-dark). The last demo of stage 2, a travel marketplace, works, but the owner rejected its look. Three new directions are shown and wait for a choice. Stage 3 has not started.
 
 ## Commands
 
@@ -61,7 +61,8 @@ Proof: a working shop for a made-up brand, ordered from on a phone by each payme
 | 5 | The chosen direction as a full website on the shop engine | Built: seven pieces in sizes, five ways to pay in test mode, order page, owner's page. Tested on PostgreSQL and in the browser, at six screen sizes. **Approved and published.** Not done: a real phone, Safari, Firefox, real payment accounts |
 | 6 | `/heat monthly update`, tried on a shop with planted problems | Done: new guide `monthly.md`. The old lines found 7 of 17 problems, the new guide 17. Not tried on a real shop with real customers, on Shopify or on WooCommerce |
 | 7 | Travel marketplace for a made-up brand: learning, then three directions | Done: new guide `marketplace.md`, tested on PostgreSQL 16. Three directions built and shown. The owner chose direction 1 |
-| 8 | The chosen direction as a full marketplace | Built: search by a sentence, filters, map, compare, booking, shared payment, voting, day plan, weather choices, host's page, owner's page, server. Tested on PostgreSQL, with two browsers on one server, and at five screen sizes. **Waiting for the owner's opinion; not in the repository.** Not done: a real phone, Safari, Firefox, a real payment account, a professional security test |
+| 8 | The chosen direction as a full marketplace | Built: search by a sentence, filters, map, compare, booking, shared payment, voting, day plan, weather choices, host's page, owner's page, server. Tested on PostgreSQL, with two browsers on one server, and at five screen sizes. **The owner rejected the look, so it is not in the repository; the working parts are kept.** Not done: a real phone, Safari, Firefox, a real payment account, a professional security test |
+| 9 | A new look for the marketplace | Three new directions, each with a complete home page, an experience page, compare, one feature of its own and a phone version. New rule in `studio-design.md`: professional colours and a complete site. **Waiting for a choice** |
 
 ## Stage 3: Apps
 
