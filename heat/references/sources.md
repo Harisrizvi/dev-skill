@@ -151,3 +151,7 @@ What was really read, and how much. "Last change" is the newest change in the re
 | Baymard, Shopify, Easypaisa, refused-parcel figures | Search summaries only |
 
 **Test.** Seven situations on PostgreSQL 16, once by the old rules and once by the new: paid late after the last one was sold, a wrong amount, one bank receipt used twice, a refused parcel reported twice, cash still with the courier, a price that changed while buying, and three returns after a discount. Old 0 of 7, new 7 of 7. The old side was given everything the old rules already said, such as ignoring a repeated message. The same author wrote both sides, and chose cases where the old rules looked thin. The first run gave an empty answer for the last case, because of a fault in the test itself; it was fixed on both sides.
+
+## Stage 2, round 6 (the monthly update), 31 December 2026
+
+No new reading: this round was a trial. The ten old lines were followed on a made-up shop on PostgreSQL 16 with seventeen planted problems, then the new guide was. Old: 7 found. New: 17. The guide was written after seeing what the old lines missed, by the person who planted the problems, so the score shows that the steps work, not that they catch everything. The site checker was run on both live demos. Not tried: a real shop, Shopify, WooCommerce.

@@ -118,16 +118,7 @@ From Google's own pages, read on 31 December 2026:
 
 ## 10. Monthly update
 
-This is `.heat monthly update`. Ask which site if it is not clear. Look first, change second, and ask before anything goes live.
-
-1. **Safety first.** Restore the last backup into a test copy and open an order in it. If that fails, stop and fix it before the rest.
-2. **Orders.** List: paid but not sent, sent but not delivered after the usual time, cash not received from the courier, refunds promised and not made, orders marked "check".
-3. **A real order** by each payment method, in test mode, on a phone width. Then cancel it and see the stock return.
-4. **Products.** Sold out for over a month, no photo, no description, price of zero, stock below zero. Ask the owner for what is new.
-5. **Sales and banners.** Take down what has ended. Put up the next with a start and end time, and the shop's time zone.
-6. **Updates.** On a copy first, then checkout again, then live. Read what a major version changes.
-7. **Site.** Run `scripts/check-site.mjs`. Look at speed for real visitors, pages not found, searches without a result, domain and certificate dates.
-8. **Report** on one page: what was sold compared with last month and the same month last year, five best products, refused parcels in percent, what was fixed, what the owner must decide. Real figures only. Say if a month is too small to compare.
+This is `/heat monthly update`. It has its own guide: `monthly.md`. When you build a shop, build what that guide asks for: a login that can only read, a stock list with counts, an end date on every code and banner, and returns in the same list as orders.
 
 ## 11. Build it so that it can be tested
 
