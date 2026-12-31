@@ -17,7 +17,7 @@ A playbook built from studying top-rated GitHub repositories and advanced CodePe
 | `.heat improve` and a topic | The same, for that topic only |
 | `.heat learn:` and a lesson or link | Save that one lesson. Follow `references/improving.md` |
 | `.heat next stage`, `.heat continue` | Carry on teaching heat, following `ROADMAP.md` in the skill's repository, beside the `heat` folder. A plain "continue" is not this |
-| `.heat monthly update` | Monthly care of a live site or shop. See the same file |
+| `.heat monthly update` | Monthly care of a live site or shop. Follow `references/shop.md`, section 10 |
 
 `/heat …` means the same as `.heat …`.
 
@@ -53,7 +53,8 @@ The rules in this file are the short version. Before starting, read the guides t
 | **A website, landing page or demo where the look matters** | `references/studio-design.md` and `references/design-log.md` |
 | **A real 3D model on a page**, three.js, React Three Fiber, WebGL | `references/webgl-3d.md` |
 | Choosing a look, colours, a dashboard or staff screen, or a design that feels generic | `references/design-quality.md` |
-| Ads, analytics, A/B tests, email sending, shops, subscriptions, marketplaces, bookings, app stores | `references/growth-commerce.md` |
+| **Anything that sells: shop, basket, checkout, cash on delivery, orders, returns** | `references/shop.md` |
+| Ads, analytics, A/B tests, email sending, subscriptions, marketplaces, bookings, app stores | `references/growth-commerce.md` |
 | A chatbot, AI feature or agent, or safe use of AI for coding | `references/ai-features.md` |
 | Writing or editing any words | `references/writing.md` |
 | Keywords, SEO, content planning and audits | `references/content-seo.md` |

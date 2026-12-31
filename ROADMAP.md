@@ -10,7 +10,7 @@ What heat learns next, in order. This file sits outside the `heat` folder, so in
 | --- | --- |
 | `/heat next stage` | Check that the current stage is really finished, list what is still weak, and ask. After a yes, start round 1 of the next stage |
 | `/heat continue` | Carry on with the current stage: the next unfinished round below |
-| `/heat monthly update` | Look after a live shop or site for the month: new products, sale banners, stock, backups, updates, a short report. The full checklist is written in stage 2. Until then, say so and do the parts that can be done safely |
+| `/heat monthly update` | Look after a live shop or site for the month: new products, sale banners, stock, backups, updates, a short report. The checklist is section 10 of [shop.md](heat/references/shop.md) |
 
 A plain "continue", without `/heat`, is not this command. It means whatever the project's own instructions say.
 
@@ -50,6 +50,12 @@ A normal website with a shop built in, not a shop with a website stuck on.
 - **Awkward cases:** the last item bought twice, a payment that arrives late or twice, a parcel refused at the door, a discount used again, a return after a sale
 
 Proof: a working shop for a made-up brand, ordered from on a phone by each payment type in test mode.
+
+| Round | Topic | State |
+| --- | --- | --- |
+| 1 | Learning: choosing, checkout, payments, wrong money, cash on delivery, owner's page, monthly update | Done: new guide `shop.md`, seven awkward money cases tested on PostgreSQL. Not read: the guides JazzCash and Easypaisa give to merchants |
+| 2 | Three directions for a made-up brand with a shop | Working on it. Then the owner chooses |
+| 3 | The chosen one, built whole, with a working shop | Waiting for the choice |
 
 ## Stage 3: Apps
 

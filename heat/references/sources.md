@@ -133,3 +133,19 @@ What was really read, and how much. "Last change" is the newest change in the re
 | [Playwright](https://github.com/microsoft/playwright) documentation: best practices | Most |
 | The same: clock, accessibility | The opening of each |
 | [Testing for Node](https://github.com/goldbergyoni/nodejs-testing-best-practices) | The list of rules, not each explanation |
+
+## Read for stage 2, round 1 (shops), 31 December 2026
+
+| Source | Read |
+| --- | --- |
+| Google Search: [filters](https://developers.google.com/crawling/docs/faceted-navigation) | Whole page |
+| Google Search: merchant listings, variants, addresses, paging | Part of each |
+| [Google Merchant Center](https://support.google.com/merchants/answer/7052112) product data | Only the list of what is required |
+| Chrome on [opening pages in advance](https://developer.chrome.com/docs/web-platform/prerender-pages) | The first half |
+| OWASP: [payment gateways](https://github.com/OWASP/CheatSheetSeries) | Whole page |
+| OWASP: webhooks | Most |
+| [WooCommerce developer docs](https://github.com/woocommerce/woocommerce): payment gateways, large order tables | Part of each |
+| JazzCash test site | **Refused** |
+| Baymard, Shopify, Easypaisa, refused-parcel figures | Search summaries only |
+
+**Test.** Seven situations on PostgreSQL 16, once by the old rules and once by the new: paid late after the last one was sold, a wrong amount, one bank receipt used twice, a refused parcel reported twice, cash still with the courier, a price that changed while buying, and three returns after a discount. Old 0 of 7, new 7 of 7. The old side was given everything the old rules already said, such as ignoring a repeated message. The same author wrote both sides, and chose cases where the old rules looked thin. The first run gave an empty answer for the last case, because of a fault in the test itself; it was fixed on both sides.
