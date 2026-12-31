@@ -148,6 +148,7 @@ What changed when the same shop engine moved from fruit to clothes (31 December 
 - **Sizes are separate stock.** Show a sold-out size crossed out, do not hide it; say "only 2 left" for the size, not for the piece; never choose a size for the buyer; keep the chosen size when stock refreshes.
 - **A return has three answers, not two:** money back and on sale again, money back but not fit to sell, or no. The first one puts the piece back in stock and writes down why.
 - **Styles leak between the shop and the owner's page.** A rule that hid the round buttons in "size" also hid the owner's price box. Only using the page like a person showed it. Give each area its own class.
+- **A demo on plain file hosting:** store the browser database already compressed and unpack it in the page (18 MB became 6 MB), and load it only when the shop is used.
 - **Send pages compressed.** Responsive photo addresses repeat a lot: one product page went from 65 KB to 14 KB.
 
 ## 12. Test before launch

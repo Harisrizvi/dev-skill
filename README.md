@@ -2,7 +2,23 @@
 
 A developer skill for [Claude](https://claude.com/claude-code). The skill is called **heat**, so you start it with `/heat`.
 
-## See what it makes: Abgil, one day
+## See what it makes: Halvane, wait for dark
+
+**[Open the live demo](https://harisrizvi.github.io/dev-skill/demos/wait-for-dark/)** on a computer or a phone.
+
+[![The first screen of the Halvane demo: a person in a dark jacket and fur hat under a stormy evening sky, a round camera button, and the headline "Wait for dark."](docs/halvane-desktop.jpg)](https://harisrizvi.github.io/dev-skill/demos/wait-for-dark/)
+
+**Halvane is a made-up brand.** Nothing is for sale. It is a full shop to play with: sizes, basket, checkout, order page and owner's page all work, but the payments are a test and your order never leaves your own browser.
+
+Clothes that look ordinary until a light hits them. You fire the flash, change the lamp, and choose an evening that lights up like a window.
+
+![Four more desktop screens: a velvet jacket in red brake light, the same jacket in a cold blue doorway, a sequin dress in a flash, and an order page](docs/halvane-sections.jpg)
+
+![Four phone screens: the opening, the first jacket in the row of clothes, the lamp choice, and the page of a dress in deep green light](docs/halvane-phone.jpg)
+
+The photographs are by [Amari Shutters](https://unsplash.com/@asnanya), [Lhon Karwan](https://unsplash.com/@lhonkarwanhamasalih), [Allan Lainez](https://unsplash.com/@17allansfilms), [Y.A](https://unsplash.com/@_ya) and [Faheem Ahmed](https://unsplash.com/@faheem_2911) on [Unsplash](https://unsplash.com/). The [files and all licences](demos/wait-for-dark) are in this repository.
+
+## Abgil, one day
 
 **[Open the live demo](https://harisrizvi.github.io/dev-skill/demos/abgil/)** on a computer or a phone.
 
@@ -95,7 +111,7 @@ To update, run `git pull` in the cloned folder and copy `heat` across again. Thi
 
 - It is guidance, not a guarantee. Check the result, above all for security, accessibility and anything legal.
 - Laws were checked on 24 December 2026, package versions and browser support on 30 December 2026. All go out of date. Lines marked † still need confirming.
-- It has been tried on two full demonstration projects only: Slackwater, and Abgil for design. Abgil has not been tested on a real phone, in Safari or in Firefox. We rebuilt parts of Slackwater after adding the quality guides and compared:
+- It has been tried on three full demonstration projects only: Slackwater, Abgil for design, and Halvane for shops. Abgil and Halvane have not been tested on a real phone, in Safari or in Firefox. We rebuilt parts of Slackwater after adding the quality guides and compared:
 
   | Same project | Before | After |
   | --- | --- | --- |
@@ -110,7 +126,7 @@ To update, run `git pull` in the cloned folder and copy `heat` across again. Thi
   | Passed | 2 | 13 |
 
   This flatters the new rules. The old ones never mentioned Supabase, and only what they say was applied; Claude would often add some protection from its own knowledge. The same author wrote the rules, both versions and the checks. The Cloudflare half was read from official documentation but not tried.
-- The guides for Next.js, Tailwind, PostgreSQL, Kubernetes, Docker, AWS, mobile apps, shops, pricing and AI features have not been tried on a project yet.
+- The guides for Next.js, Tailwind, PostgreSQL, Kubernetes, Docker, AWS, mobile apps, pricing and AI features have not been tried on a project yet.
 - It is not made or endorsed by Anthropic or by the projects listed as sources.
 
 ## Help improve it
@@ -119,4 +135,4 @@ Open an issue or pull request. A good rule is short, general, gives its reason a
 
 ## Credit and licence
 
-The rules are written in our own words. The projects and documentation they draw on are listed in [sources.md](heat/references/sources.md) and at the end of [quality.md](heat/references/quality.md), [design-quality.md](heat/references/design-quality.md) and [cloudflare-supabase.md](heat/references/cloudflare-supabase.md). Released under the [MIT licence](LICENSE), except the photographs, fonts and libraries in the demo, which keep [their own licences](demos/abgil/README.md#licences).
+The rules are written in our own words. The projects and documentation they draw on are listed in [sources.md](heat/references/sources.md) and at the end of [quality.md](heat/references/quality.md), [design-quality.md](heat/references/design-quality.md) and [cloudflare-supabase.md](heat/references/cloudflare-supabase.md). Released under the [MIT licence](LICENSE), except the photographs, fonts and libraries in the demos and the pictures of them, which keep their own licences: [Abgil](demos/abgil/README.md#licences), [Halvane](demos/wait-for-dark/README.md#licences).
