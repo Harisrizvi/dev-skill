@@ -47,6 +47,10 @@ Contents: 1 Is it worth it · 2 The model file · 3 Colour and light · 4 Drawin
 - Move by elapsed time, never by a fixed step per frame: screens run at 60, 90 and 120.
 - Create no new vectors or objects inside the loop. Reading pixels back from the chip stops everything.
 
+- A model that looks pale, hollow or lit from the wrong side is often being drawn inside out. Turning one axis of the camera upside down does this. Turn the positions instead.
+- A canvas cut off in a straight line under or opposite a solid fixed bar is the browser skipping what it thinks is hidden. Making the bar 98% solid cured it in Chrome.
+- A picture with a soft shadow around it often has a faint rectangle at its edge. Subtract the shadow level found at the edge, then fade the last tenth.
+
 ## 5. Loading
 
 - Show the photo of the product first, at the same size and angle. The model replaces it when ready, so nobody watches a spinner and nobody without WebGL misses out.

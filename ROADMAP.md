@@ -54,7 +54,7 @@ Proof: a working shop for a made-up brand, ordered from on a phone by each payme
 | Round | Topic | State |
 | --- | --- | --- |
 | 1 | Learning: choosing, checkout, payments, wrong money, cash on delivery, owner's page, monthly update | Done: new guide `shop.md`, seven awkward money cases tested on PostgreSQL. Not read: the guides JazzCash and Easypaisa give to merchants |
-| 2 | Three directions for a made-up brand with a shop | Working on it. Then the owner chooses |
+| 2 | Three directions for a made-up brand with a shop | Built and tested on desktop and phone sizes. Shown to the owner, waiting for a choice |
 | 3 | The chosen one, built whole, with a working shop | Waiting for the choice |
 
 ## Stage 3: Apps

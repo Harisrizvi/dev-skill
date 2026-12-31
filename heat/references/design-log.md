@@ -10,6 +10,9 @@ Read this before starting any design, and add to it after. **Never repeat a desi
 | 2026-12-30 | Perfume house, direction B (made up) | An object. A perfume is a clock: one bottle, one day of sun through a carved screen, the hour painted on the wall by the light | Sharp light serif with giant numerals. Worn turquoise limewash, fired clay | **Chosen by the owner**, then built as a full site (next rows) |
 | 2026-12-30 | Perfume house, direction C (made up) | Language. Five giant words, each with its own physics: rain runs, dust scatters, smoke rises | One wide grotesque, thin to very heavy. A new flat colour pair for each word | Shown, not chosen |
 | 2026-12-30 | Perfume house, the full site from direction B (made up) | One day of the same light. Morning to evening on the bottle; words cut in the screen and thrown on the wall, longer as the sun drops; through the screen into the real ground and rain; one long ledge for the making; a bottle you turn at noon; an oil lamp after dark, where you choose the hour to keep | As direction B, plus real photographs, copper and lamplight | **Kept.** Approved by the owner, now the live demo in the README |
+| 2026-12-31 | Fruit shop, direction 1 (made up) | An object. One mango ripens over seven days as you scroll. Press it and it gives as much as that day allows; the shop asks "When will you eat it?" | Very wide heavy round letters whose corners melt as the fruit softens. The whole page ripens from green to red | Shown, waiting for a choice |
+| 2026-12-31 | Fruit shop, direction 2 (made up) | A toy. An open crate seen from above: drop fruit in, move it, throw it out, nail the lid, stencil your name | Street-sign stencil. Pale blue floor, bright pink paper, raw wood | Shown, waiting for a choice |
+| 2026-12-31 | Fruit shop, direction 3 (made up) | A place. A dark orchard before sunrise: the pointer is a torch, you find ripe fruit and pick it, then the sun comes up on the shop | Calligraphic slab letters standing behind the fruit, lit by the torch. Night blue to peach and dark red | Shown, waiting for a choice |
 
 ## Rejected before showing
 
@@ -20,6 +23,17 @@ Read this before starting any design, and add to it after. **Never repeat a desi
 - White numerals laid on top of the picture: a caption, not a design. Letting the light and shadow fall across them fixed it.
 - Three small columns of facts as the ending of direction B: the plainest part of the page. Now the words grow with how long each smell lasts, and the light passes through them.
 - Headlines moved directly by the scroll in direction A: they stopped half cut whenever a visitor paused.
+
+From the fruit shop directions:
+
+- A mango seen from its end: people read it as a melon. The side outline is what makes it a mango.
+- A condensed stencil letter with a broken L: "FILL" read as "FIII". Check the awkward letters of the real words before choosing a face.
+- One size for five giant words: the long one ran off the screen. Measure each word.
+- Round hills for a distant orchard: read as mountains. Overlapping tree tops fixed it.
+- Dark red words over the sunrise: hidden by the fruit, and heavy. Moved down onto the dark trees.
+- A price label over the big headline: neither could be read. The headline now dims while a label is open.
+
+- A shop as a list of rows with a button at the end: tidy, and from a plainer site than the opening above it. Now the fruit hangs through the page on long stalks.
 
 From the full site:
 

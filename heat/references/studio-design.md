@@ -38,6 +38,7 @@ Each needs a working first screen, two or three more moments and its own phone v
 
 - Choose the typeface from the subject: its signs, labels, scripts, tools, period. Say why in one sentence. If the reason is "clean and modern", choose again.
 - Give type a job in the picture. Light falls on it, water fills it, it passes behind the product. That reads as designed. The same words laid on top of a photo do not.
+- Large type that stands behind an object can be drawn into the canvas, so that things cover it and light falls on it. Keep the real heading in the page, in the same place and see-through, for screen readers, search and copying.
 - Set display type very large and tight, and text plain and readable. Two families at most.
 - Load only what is used: one weight, one language, cut down to the needed letters where the licence allows.
 - Other scripts are shapes with their own rules. Never break up joined letters, and have a reader check them.
@@ -54,6 +55,7 @@ Each needs a working first screen, two or three more moments and its own phone v
 - Pin a scene only while something is changing. Leave a stop with nothing arriving, so people can read.
 - **Stop the scroll anywhere and look.** Headlines tied directly to scroll freeze half cut. Let the scroll start them and let them run on their own clock.
 - **One line at a time.** When headlines take turns in the same place, the old one must be fully gone before the next starts. On a fast scroll, jump to the newest and skip the ones between. Prove it: scroll slowly, fast, and back and forth while a script counts the visible headlines on every frame. The answer must never be two.
+- An animation library may take over the CSS position of what it moves. Shake a wrapper, not the centred element itself, or it jumps out of place.
 - Reveals should come from the subject. Fading up in every section is the generic one.
 - Reduced motion is its own design: the same story in still frames. It is not a blank page or a missing button.
 
@@ -66,6 +68,7 @@ Use it when the idea needs matter: liquid, light, smoke, cloth, depth. If CSS ca
 - Paint or light needs two layers: colour that stays fixed to the world, and texture that moves. Move both and it looks like a filter.
 - For a fixed camera, a sequence of rendered frames driven by scroll gives film quality. Load a few frames spread over the whole sequence first, then fill in between. If you make in-between frames by software, rest only on the truly rendered ones.
 - **Lighter frame sequences:** send only the true frames, plus one small picture that says how things move between each pair, and let a shader bend one frame into the next. In one test this cut the opening on phones from 4.4 MB to 1.1 MB. Check it by leaving out every second true frame, rebuilding it, and comparing with the real one: it must beat a plain fade.
+- **A light the visitor can move over a still picture:** render the scene once as plain colour, once as surface direction and depth, once as daylight. A small shader can then light it from any point, with real shadows, and go from night to sunrise. Three small pictures, no 3D model, and it runs on a phone.
 - Two renders of one scene, one shaded and one in full light, joined through a moving shape, let a light travel across the picture for the price of two pictures.
 - Simulations: run them small, draw them large. Limit the time step, or a slow frame makes them explode.
 - Steps down, never up: resolution first, effects next. A quality change in the middle of a scroll is noticed. Stop drawing when off screen.
@@ -91,6 +94,7 @@ Use it when the idea needs matter: liquid, light, smoke, cloth, depth. If CSS ca
 - Button words say what happens, and change while it happens.
 - Give curious people one or two things to find. Nothing important may be hidden there.
 - Sound is off until asked for.
+- **In a shop, the best moment and the choosing are the same thing.** Pressing the fruit, packing the crate or picking from the tree puts it in the basket. A beautiful opening followed by an ordinary product grid is two sites.
 - **No weak section.** After the opening, put a screenshot of every section side by side. If one looks like it came from a plainer site, it is not finished. Give each section its own trick, but take every trick from the same material, such as one light seen at different hours.
 - Look at the joins: the end of a pinned scene, the menu over changing colours, the last line of text, the footer.
 
