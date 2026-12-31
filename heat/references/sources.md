@@ -77,7 +77,8 @@ What was really read, and how much. "Last change" is the newest change in the re
 | [Awwwards](https://www.awwwards.com) | **Failed** (server error). Search summaries of its 2026 winners only |
 | [Active Theory](https://activetheory.net) and four other winners | **Did not display here**: unsupported browser or blocked files |
 | Clay perfume craft of Kannauj, for the demonstration | Search summaries only |
-| Unsplash, Pexels | **Refused automated access.** No photos were taken from them |
+| Unsplash | Refused at first. Later used through its official interface with the owner's key: 16 photos for the three fashion directions, credited on the pages |
+| Pexels | **Not used.** No new keys were being given |
 | Wikimedia Commons | Refused at first, then allowed slowly. Three photos chosen; the licence and author were read on each photo's own page |
 
 ## Read for stage 1, round 2 (3D and WebGL), 31 December 2026

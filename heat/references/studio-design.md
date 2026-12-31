@@ -94,6 +94,10 @@ Use it when the idea needs matter: liquid, light, smoke, cloth, depth. If CSS ca
 - 3D renders are only for a product that does not exist yet, and only when they pass for real photos beside a real one. Say on the page that they are renders. Spend the time on material and light: small dents, uneven roughness, one strong low light, something out of focus.
 - Read the licence on the photo's own page, not in a search list. CC BY needs the author, the licence and a note of changes. CC BY-SA also asks you to share your edited version under the same licence, so ask before using it for a client.
 - Bright flat shapes in a render, such as a flame, look like paper. Give them a coloured edge, a pale centre and a soft glow.
+- **Look for a series, not single pictures.** Several photos of the same clothes and person by one photographer look like a campaign; the best single photos from ten people look like a mood board. Choose the series first and let it suggest the idea, the colours and the words.
+- Photo beside empty page: take the photo's own edge colours, from top to bottom, carry them on as the page background and fade the photo's edge into it. The words then stand in the photo's own air.
+- Unsplash: search with a free access key, load each picture from the address the service gives, credit the photographer and Unsplash with links, and report each photo you use to its download address. A licence for the photo is not permission from the people, brands or places in it: ask before a real shop suggests they endorse it.
+- Text over photos: the automatic accessibility checker skips it. Photograph the page with the words hidden and measure against the real pixels, in every state and width.
 - Grade everything to one palette so that photos, renders and page colours feel like one place.
 - Never fake people, places, reviews or results.
 

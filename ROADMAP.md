@@ -56,7 +56,7 @@ Proof: a working shop for a made-up brand, ordered from on a phone by each payme
 | 1 | Learning: choosing, checkout, payments, wrong money, cash on delivery, owner's page, monthly update | Done: new guide `shop.md`, seven awkward money cases tested on PostgreSQL. Not read: the guides JazzCash and Easypaisa give to merchants |
 | 2 | Three directions for a made-up brand with a shop | Built and tested on desktop and phone sizes. The owner chose direction 3, the dark orchard |
 | 3 | The chosen one, built whole, with a working shop | Built: home, five products, checkout, order page, owner's page, server and database. Ordered from at phone and desktop size by all five payment types in our own test mode. **The owner kept the shop and rejected the look** as bland and cartoonish. Not done: the real test accounts of JazzCash, Easypaisa or a bank; a real phone; product search, left out because there are five products |
-| 4 | Three new directions with real photos, for a made-up fashion brand on the same shop | Waiting for access to a photo library |
+| 4 | Three new directions with real photos, for a made-up fashion brand on the same shop | Built with licensed photos, home and product page, tested at six screen sizes. **Waiting for the owner to choose.** Not done: joining the chosen look to the shop engine; a real phone |
 
 ## Stage 3: Apps
 

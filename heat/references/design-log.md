@@ -14,6 +14,9 @@ Read this before starting any design, and add to it after. **Never repeat a desi
 | 2026-12-31 | Fruit shop, direction 2 (made up) | A toy. An open crate seen from above: drop fruit in, move it, throw it out, nail the lid, stencil your name | Street-sign stencil. Pale blue floor, bright pink paper, raw wood | Shown, not chosen |
 | 2026-12-31 | Fruit shop, direction 3 (made up) | A place. A dark orchard before sunrise: the pointer is a torch, you find ripe fruit and pick it, then the sun comes up on the shop | Calligraphic slab letters standing behind the fruit, lit by the torch. Night blue to peach and dark red | **Chosen by the owner**, then built as a full shop (next row) |
 | 2026-12-31 | Fruit shop, the full shop from direction 3 (made up) | The night goes on: the fruit hangs through the shop; each kind gets a page in one colour of the sunrise with its name behind it, and you pull its cheek off to cut it open; a slider ripens the branch from May to September; the order page is a sky where the sun is as high as the crate is far | As direction 3, plus plum, coral, red and morning blue as full pages | **Rejected by the owner:** "bland and cartoonish". Flat hills, a circle for a sun, plastic-looking 3D fruit, flat peach and orange blocks, chunky letters, blob buttons, fruit covering the headlines, the logo over text. Its maker had scored it 9 to 9.5. The shop behind it was kept |
+| 2026-12-31 | Fashion shop, direction 1 (made up) | Clothes for one temperature. The visitor drags the cold: the snow thickens, the light drops, the advice changes | One quiet wide sans for everything. Pale winter grey, brown wool, brass. Real photos from one series | Shown, waiting for a choice |
+| 2026-12-31 | Fashion shop, direction 2 (made up) | Clothes that look ordinary until a light hits them. The page is almost dark, the visitor fires a camera flash and each flash is another piece | High-contrast Italian serif with a plain geometric sans. Near-black earth, bone, dark pink, deep green | Shown, waiting for a choice |
+| 2026-12-31 | Fashion shop, direction 3 (made up) | Every piece exists in black and in white. Two worlds share the screen and the visitor drags the edge; choosing the colour turns the whole page over | Tall narrow light sans. Black, white and greys only | Shown, waiting for a choice |
 
 ## Rejected before showing
 
@@ -35,6 +38,14 @@ From the fruit shop directions:
 - A price label over the big headline: neither could be read. The headline now dims while a label is open.
 
 - A shop as a list of rows with a button at the end: tidy, and from a plainer site than the opening above it. Now the fruit hangs through the page on long stalks.
+
+From the three fashion directions:
+
+- A wide photo of a seated model in a field as the opening of the night page: raw rather than expensive, and the headline sat on the horizon line. A portrait under a storm sky took its place.
+- Snow as hard round discs: party lights. Small soft flakes, slanted by the wind, with a few large faint ones, look like weather.
+- A black set shown beside a different white set: two garments called one. A pair must look like a pair.
+- A sky that darkened evenly as the slider moved: half way it was a mid grey on which neither dark nor light words can be read. Cross that point in one quick step.
+- A photo narrower than the screen by a few pixels: a hard line down the opening. Check the edges of every melted photo.
 
 From the full fruit shop:
 
