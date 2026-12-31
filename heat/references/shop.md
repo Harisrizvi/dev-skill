@@ -142,6 +142,14 @@ What our own full shop taught us (31 December 2026, a made-up brand):
 - **A demo without a server** can run PostgreSQL inside the browser (PGlite, about 18 MB before compression, so load it only when the shop is used). Set up all sample data in one transaction: it took 4 seconds instead of 12. Wait for the write to disk before saying "ordered", or a quick reload loses the order. Allow one tab to write at a time, and give the old page a second to let go after a reload.
 - **Test as a buyer and as the owner,** from the first page to the last, on both sizes, and then break six rules on purpose. Two of our six were not noticed at first; one was a missing test.
 
+What changed when the same shop engine moved from fruit to clothes (31 December 2026):
+
+- **The rules file survived a full change of trade and look.** Only sizes, prices, limits and words changed, and its tests found what we forgot. Keep those tests on their own plain test products, not on what the shop happens to sell this season.
+- **Sizes are separate stock.** Show a sold-out size crossed out, do not hide it; say "only 2 left" for the size, not for the piece; never choose a size for the buyer; keep the chosen size when stock refreshes.
+- **A return has three answers, not two:** money back and on sale again, money back but not fit to sell, or no. The first one puts the piece back in stock and writes down why.
+- **Styles leak between the shop and the owner's page.** A rule that hid the round buttons in "size" also hid the owner's price box. Only using the page like a person showed it. Give each area its own class.
+- **Send pages compressed.** Responsive photo addresses repeat a lot: one product page went from 65 KB to 14 KB.
+
 ## 12. Test before launch
 
 Buy, on a phone, with each method. Then: the last item from two phones at once; pay, then close the page before it returns; pay after the hold ended; pay a wrong amount in the test account; press the button five times; go back after paying; refuse a parcel; return one item of three after a discount; change a price while someone is at checkout; lose the connection in the middle.

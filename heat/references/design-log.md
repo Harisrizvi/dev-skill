@@ -15,7 +15,8 @@ Read this before starting any design, and add to it after. **Never repeat a desi
 | 2026-12-31 | Fruit shop, direction 3 (made up) | A place. A dark orchard before sunrise: the pointer is a torch, you find ripe fruit and pick it, then the sun comes up on the shop | Calligraphic slab letters standing behind the fruit, lit by the torch. Night blue to peach and dark red | **Chosen by the owner**, then built as a full shop (next row) |
 | 2026-12-31 | Fruit shop, the full shop from direction 3 (made up) | The night goes on: the fruit hangs through the shop; each kind gets a page in one colour of the sunrise with its name behind it, and you pull its cheek off to cut it open; a slider ripens the branch from May to September; the order page is a sky where the sun is as high as the crate is far | As direction 3, plus plum, coral, red and morning blue as full pages | **Rejected by the owner:** "bland and cartoonish". Flat hills, a circle for a sun, plastic-looking 3D fruit, flat peach and orange blocks, chunky letters, blob buttons, fruit covering the headlines, the logo over text. Its maker had scored it 9 to 9.5. The shop behind it was kept |
 | 2026-12-31 | Fashion shop, direction 1 (made up) | Clothes for one temperature. The visitor drags the cold: the snow thickens, the light drops, the advice changes | One quiet wide sans for everything. Pale winter grey, brown wool, brass. Real photos from one series | Shown, waiting for a choice |
-| 2026-12-31 | Fashion shop, direction 2 (made up) | Clothes that look ordinary until a light hits them. The page is almost dark, the visitor fires a camera flash and each flash is another piece | High-contrast Italian serif with a plain geometric sans. Near-black earth, bone, dark pink, deep green | Shown, waiting for a choice |
+| 2026-12-31 | Fashion shop, direction 2 (made up) | Clothes that look ordinary until a light hits them. The page is almost dark, the visitor fires a camera flash and each flash is another piece | High-contrast Italian serif with a plain geometric sans. Near-black earth, bone, dark pink, deep green | **Chosen by the owner** |
+| 2026-12-31 | The full site of direction 2, with a working shop (made up) | Light decides what you see: a flash on the first screen, one jacket under four lamps, a delivery evening that lights up like a window, an order whose photo gets brighter as the parcel comes nearer | The same serif and sans. Every product page takes its dark colour from its own photo | Shown, waiting for the owner's opinion |
 | 2026-12-31 | Fashion shop, direction 3 (made up) | Every piece exists in black and in white. Two worlds share the screen and the visitor drags the edge; choosing the colour turns the whole page over | Tall narrow light sans. Black, white and greys only | Shown, waiting for a choice |
 
 ## Rejected before showing
@@ -66,3 +67,10 @@ From the full site:
 - Heavy noise removal on the rain photograph: it lost the rain.
 - A star that covered the screen except one far corner: measure to the farthest corner from where it opens, not from the middle.
 - A quarter turn of the bottle played as a loop: the glass is a slab, not a cube, so it jumped. Compare the first and last frame before calling anything a loop.
+
+From the full night shop:
+
+- A large headline across a photo of sequins: unreadable, however strong the shade. It moved below the photo, onto the page colour.
+- One shade over the top of every product photo to help the logo: it turned a bright lamp grey. Only the one photo that needed it keeps it.
+- A strip of photos all the same height: stiff. Three heights on one ground line gave it rhythm.
+- A small lamp in the background photo touching a letter of the headline: moved, although every contrast check had passed. Look, do not only measure.
