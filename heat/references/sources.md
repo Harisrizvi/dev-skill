@@ -155,3 +155,20 @@ What was really read, and how much. "Last change" is the newest change in the re
 ## Stage 2, round 6 (the monthly update), 31 December 2026
 
 No new reading: this round was a trial. The ten old lines were followed on a made-up shop on PostgreSQL 16 with seventeen planted problems, then the new guide was. Old: 7 found. New: 17. The guide was written after seeing what the old lines missed, by the person who planted the problems, so the score shows that the steps work, not that they catch everything. The site checker was run on both live demos. Not tried: a real shop, Shopify, WooCommerce.
+
+## Read for stage 2, round 7 (marketplaces), 31 December 2026
+
+| Source | Read |
+| --- | --- |
+| Airbnb: [2026 summer release](https://news.airbnb.com/airbnb-2026-summer-release/), [split payments, 2017](https://news.airbnb.com/airbnb-makes-group-travel-easy-with-global-launch-of-split-payments/), [social features](https://news.airbnb.com/introducing-social-features-for-airbnb-experiences/), [fees for experiences](https://www.airbnb.com/help/article/3164/airbnb-service-fees-for-experiences) | Most of each |
+| Withlocals: [cancelling and refunds](https://helpcenter.withlocals.com/en/articles/627941-cancellation-and-refund-policy) | Whole page |
+| FareHarbor: [bad weather](https://fareharbor.com/blog/how-to-turn-tour-weather-disruptions-into-loyalty-building-moments) | Most |
+| Viator for partners: [cancelling](https://partnerresources.viator.com/travel-commerce/merchant/cancellation-policies/) | The parts on refunds and reasons |
+| Baymard: [tours and experiences](https://baymard.com/blog/tours-and-experiences-launch), [meeting place map](https://baymard.com/research-articles/tours-and-experiences-provide-a-route-map) | About half of each. The full study is paid and was not read |
+| G Adventures: [Ripple Score](https://www.gadventures.com/about-us/ripple-score/); Much Better Adventures: [Fair Share Rate](https://www.muchbetteradventures.com/about/fair-share-rate/) | Most |
+| GuruWalk: [AI planner](https://www.guruwalk.com/ai); Trip.com: [planner](https://us.trip.com/blog/trip-planner-tool/) | Parts |
+| Tripadvisor and Viator summer update; GetYourGuide's April 2026 news | **Refused.** Search summaries only |
+
+These are mostly the companies' own words about themselves. None of the sites was used as a customer.
+
+**Test.** Eight situations on PostgreSQL 16, once by the eight old lines on marketplaces and bookings, read literally, and once by the new guide: twenty buyers for the last places, a price split three ways, a friend who never pays, a friend who pays late, a move to a full date, a commission changed later, weather with no answer, and places cut below what is sold. Old 0 of 8, new 8 of 8. The old side did not get the stock and money rules that other guides in this skill already had, which would have helped it with some, and the same author wrote both sides. Then only on the new side: payouts early, five at once and followed by a refund, and 48 moves both ways at once, with places and people still equal at the end. One check first counted wrongly because the test script made too many bookings; it was fixed and run again.
