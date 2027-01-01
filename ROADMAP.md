@@ -2,7 +2,7 @@
 
 What heat learns next, in order. This file sits outside the `heat` folder, so installing the skill stays small. The rules for each round are in [improving.md](heat/references/improving.md).
 
-**Now:** stage 2. The seven rounds of stage 1 are finished, and so are the first ten of stage 2; the lessons are merged into `main`. The shop behind the full demo is built, tested and kept; its first look was rejected by the owner. The new look, with real photos, was approved and is [a demo](demos/wait-for-dark). The last demo of stage 2, a travel marketplace, had its first look rejected. The owner then chose a new one, "The right month", and it is now on every page; it waits for the owner's opinion. Stage 3 has not started.
+**Now:** stage 3, apps. The seven rounds of stage 1 and the ten of stage 2 are finished, and the lessons are merged into `main`. Two demos are approved and live. The last one of stage 2, a travel marketplace with a new look, waits for the owner's opinion. Round 1 of stage 3 is done; three directions for a booking app come next, and the owner chooses.
 
 ## Commands
 
@@ -70,6 +70,12 @@ Proof: a working shop for a made-up brand, ordered from on a phone by each payme
 Gym, health and booking apps: accounts, plans, reminders, working offline, store rules, and extra care with health data.
 
 Proof: one booking app running on a phone.
+
+| Round | Topic | State |
+| --- | --- | --- |
+| 1 | Learning: kind of app, offline, two phones, reminders, plans and the door, health data, screens, stores | Done: new guide `apps.md`. Twelve awkward situations with simulated phones on PostgreSQL 16: old rules 2, new 12. Not tried on a real phone. Not read: the US health breach rule, whose pages refused to open |
+| 2 | Three directions for a made-up booking app | Next. The owner chooses |
+| 3 | The chosen one, built whole and running on a phone | Waiting for round 2 |
 
 ## Stage 4: Money apps
 

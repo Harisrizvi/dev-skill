@@ -58,6 +58,10 @@ Search and training use different names, so a site can allow one and refuse the 
 
 - **Google Play:** new apps and updates target API level 36 since 31 August 2026. [Android](https://developer.android.com/google/play/requirements/target-sdk) Personal accounts created after 13 November 2023 need 12 testers for 14 continuous days first. [Play](https://support.google.com/googleplay/android-developer/answer/14151465) Allow for this in the launch date.
 - **Apple:** builds use Xcode 26 and its SDKs since 28 April 2026. [Apple](https://developer.apple.com/news/upcoming-requirements/)
+- **Paying for real-world services on Apple:** goods and services used outside the app must not use Apple's purchase system; one-to-one live services may use another way; one-to-few and one-to-many live services inside the app must use Apple's. Rule 3.1.3, with exceptions for the United States shop. [Apple](https://developer.apple.com/app-store/review/guidelines/)
+- **Health on Google Play:** every app fills in the Health apps form, including those with no health features. Health apps that are not medical devices say so in the store text, and the privacy page is a normal web page, not a PDF. [Play](https://support.google.com/googleplay/android-developer/answer/16679511)
+- **Exact alarms on Google Play:** `USE_EXACT_ALARM` only for alarm, timer and calendar apps. [Play](https://support.google.com/googleplay/android-developer/answer/16558241)
+- **Health app breaches, US †:** the FTC's rule covers health apps outside HIPAA, and sharing health data without permission can count as a breach. Its pages refused to open, so get the current duties from a lawyer.
 - **Fees and outside payment links:** different by region and still in court in the US. Always look them up.
 
 ## Versions

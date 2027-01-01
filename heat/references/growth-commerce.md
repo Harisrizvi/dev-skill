@@ -103,6 +103,8 @@ For building one, read `marketplace.md`. The short version:
 
 ## 10. App stores
 
+Building the app itself: `apps.md`.
+
 - Check current store rules at the start and again before submitting. Fees and outside-payment rules differ by country and changed several times in 2026, so keep payment options in a server setting per country.
 - Accounts created in the app must be deletable in the app. Google Play also needs a web link for it.
 - Privacy labels must match what every SDK really sends. Check the network traffic.

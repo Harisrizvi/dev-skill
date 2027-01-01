@@ -117,7 +117,7 @@ After saving, refresh the affected data. For instant updates, show the change at
 
 - Add a service worker only when offline use or push is a real need. A bad one can keep serving an old site for a long time.
 - Save versioned files first; ask the network first for pages. Delete old caches, and tell users a new version is ready. Know how to remove it before shipping it.
-- **Apps that must work without a signal:** decide what works in aeroplane mode, then test that, after the app is force-closed, and after updating from the previous version with old data on the phone. Save on the device first and send later, give records their ID on the device, make sending safe to repeat, and decide what wins when two devices changed the same thing. Show what is not sent yet.
+- **Apps that must work without a signal:** decide what works in aeroplane mode, then test that, after the app is force-closed, and after updating from the previous version with old data on the phone. Save on the device first and send later, give records their ID on the device, make sending safe to repeat, and decide what wins when two devices changed the same thing. Show what is not sent yet. Bookings and payments are not saved for later: `apps.md`.
 
 ## 12. Tools and tests
 

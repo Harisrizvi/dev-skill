@@ -21,6 +21,7 @@ Nothing here is needed to do a job. It records where the rules came from. Guides
 - 2026-12-31: Stage 1, round 6. New `speed.md`. One list page with 1,500 products built twice, slow phone settings. Main picture 2,760 to 816 ms, press on a filter 128 to 56 ms, next page 224 to 24 ms, Back kept in memory no to yes, page without scripts empty to complete. Tie: nothing jumped in either. The product-page advice was not tested.
 - 2026-12-31: Stage 1, round 7. New `launch.md` and `scripts/check-site.mjs`. Tested on a small site with nineteen planted faults: all found, and nothing reported on the repaired copy. The old rules named about half of these faults but had no way to look for them. On our own live demo it found one real fault. We planted the faults ourselves, so strange new ones may slip through.
 - 2026-12-31: Stage 2, round 3. The full fruit shop, built by the rules of `shop.md`. New section 11 there, from what broke. `check-site.mjs` did not follow `<base href>` and reported 23 files missing that were there; now none. Nothing new was read for this round. The shop's rules pass 96 checks on PostgreSQL and 88 in the browser's PostgreSQL, the server 51, and a test buyer and owner 210 steps at desktop and phone size. **Broke at first:** an order lost by a quick reload in the demo, a mistyped code that blocked the order, an answer drawn on a page already left. The tests are our own, and the payment pages are our own test pages, not a provider's.
+- 2027-01-01: Stage 3, round 1. New `apps.md`: what may wait offline and what may not, reminders planned again after each sync, clearing the phone, door codes, health data, stores. Twelve situations with simulated phones: old 2, new 12. The old advice to save everything on the phone first was wrong for bookings and is corrected.
 
 ## Read on 30 December 2026
 
@@ -174,3 +175,23 @@ These are mostly the companies' own words about themselves. None of the sites wa
 **Test.** Eight situations on PostgreSQL 16, once by the eight old lines on marketplaces and bookings, read literally, and once by the new guide: twenty buyers for the last places, a price split three ways, a friend who never pays, a friend who pays late, a move to a full date, a commission changed later, weather with no answer, and places cut below what is sold. Old 0 of 8, new 8 of 8. The old side did not get the stock and money rules that other guides in this skill already had, which would have helped it with some, and the same author wrote both sides. Then only on the new side: payouts early, five at once and followed by a refund, and 48 moves both ways at once, with places and people still equal at the end. One check first counted wrongly because the test script made too many bookings; it was fixed and run again.
 
 **Building it (stage 2, round 8).** No new sources were read; these lessons come from building and testing. Results on one computer: 33 rule tests on PostgreSQL 16; eleven journeys in Chromium; 24 checks with two phone-sized browsers on one server, including both booking the last place at once; five screen sizes for overlaps, cut text and sideways scrolling. With the check on places removed on purpose, four tests failed, as they should. The author of the rules also wrote the tests. Not tested: a real phone, Safari, Firefox, a screen reader, a real payment company.
+
+## Read for stage 3, round 1 (apps), 1 January 2027
+
+| Source | Read |
+| --- | --- |
+| Android: [offline first](https://developer.android.com/topic/architecture/data-layer/offline-first), [alarms](https://developer.android.com/develop/background-work/services/alarms), [Doze](https://developer.android.com/training/monitoring-device-state/doze-standby) | Whole pages, nearly |
+| Android: message permission, channels, backup, Health Connect | The parts used |
+| Apple: [notifications](https://developer.apple.com/design/human-interface-guidelines/notifications), local messages, asking permission, [protecting health data](https://developer.apple.com/documentation/healthkit/protecting-user-privacy), file encryption, background work, web push, tabs, onboarding | Most of each, without the code |
+| Apple: [review rules](https://developer.apple.com/app-store/review/guidelines/) | The rules on health, payment, accounts, messages and templates, not the whole |
+| Apple: [deleting accounts](https://developer.apple.com/support/offering-account-deletion-in-your-app/) | Whole page |
+| Google Play: health apps, health form, account deletion, testing for new accounts | Most of each |
+| Google Play: target version, exact alarms | The parts used |
+| Expo: local first, secure store, updates, web apps | Most of each |
+| Expo: notifications, SQLite | The parts used; both are long |
+| WebKit: [web push](https://webkit.org/blog/13878/web-push-for-web-apps-on-ios-and-ipados/), [storage](https://webkit.org/blog/14403/updates-to-storage-policy/), the seven-day limit | Most of each; the last in part. They are from 2020 to 2023 |
+| web.dev: updating, installing, lasting storage, offline methods; MDN: background sync, storage limits | Most, except offline methods, of which a small part |
+| OWASP mobile standard: storage and privacy | The two short pages, not the tests behind them |
+| US FTC: health breach rule | **Refused.** Search summary only |
+
+**Test.** One small booking server on PostgreSQL 16 and simulated phones with their own clock, storage and reminders, built once from the old rules and once from the new. Twelve situations: old 2, new 12. Ties: a class after the clocks change, and a reply lost on the way, which the old rules already handled. The old side followed "save on the device first and send later" for bookings too, as the old text said for everything; a careful developer might not have. On the new side only: an edit from an old version, one credit used for two classes at once then cancelled ten times, and forty people for five places. With clearing at sign-out removed, or reminders no longer planned again, tests failed as they should. The same author wrote both sides, chose the situations and wrote the phones. A simulated phone does not show what iPhone or Android really does with a reminder.
