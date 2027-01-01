@@ -2,7 +2,7 @@
 
 What heat learns next, in order. This file sits outside the `heat` folder, so installing the skill stays small. The rules for each round are in [improving.md](heat/references/improving.md).
 
-**Now:** stage 3, apps. The seven rounds of stage 1 and the ten of stage 2 are finished, and the lessons are merged into `main`. Two demos are approved and live. The last one of stage 2, a travel marketplace with a new look, waits for the owner's opinion. Round 1 of stage 3 is done; three directions for a booking app come next, and the owner chooses.
+**Now:** stage 3, apps. The seven rounds of stage 1 and the ten of stage 2 are finished, and the lessons are merged into `main`. Two demos are approved and live. The last one of stage 2, a travel marketplace with a new look, waits for the owner's opinion. Rounds 1 and 2 of stage 3 are done: three directions for a booking app are ready, and the owner chooses.
 
 ## Commands
 
@@ -74,7 +74,7 @@ Proof: one booking app running on a phone.
 | Round | Topic | State |
 | --- | --- | --- |
 | 1 | Learning: kind of app, offline, two phones, reminders, plans and the door, health data, screens, stores | Done: new guide `apps.md`. Twelve awkward situations with simulated phones on PostgreSQL 16: old rules 2, new 12. Not tried on a real phone. Not read: the US health breach rule, whose pages refused to open |
-| 2 | Three directions for a made-up booking app | Next. The owner chooses |
+| 2 | Three directions for a made-up booking app | Done: rooms you walk through, "Today I feel", and a week of effort and rest. Each one books, cancels, works offline and passed the same tests. Waiting for the owner's choice |
 | 3 | The chosen one, built whole and running on a phone | Waiting for round 2 |
 
 ## Stage 4: Money apps

@@ -88,6 +88,9 @@ Not legal advice. Anything that diagnoses, doses or measures needs a specialist 
 - Every screen in six states: first time, loading, empty, offline with old data, refused, and full of data. Design offline as a normal state, not as an error.
 - The main button sits low, near the thumb, above the system bar. Sheets close by dragging and by a button. Android's back gesture closes the top layer first.
 - Text grows with the phone's own setting up to 200% without cutting times and prices. Every control has a name and is at least 44 pt (iPhone) or 48 dp (Android).
+- **Large text breaks small things first.** At 200%, label columns and time columns need a width in `rem`, not in pixels; a long title needs a limit from the screen width (`min(2.9rem, 13.5vw)`); rows with a time, a name and a state must wrap. Otherwise "Thursday" breaks in the middle of the word.
+- Dragging on a chart or a dial: start one drag exactly on every line and label drawn over it, because decoration on top swallows the press. Keep room under it for the longest list; when the list gets shorter the page can move under the finger. Give it arrow keys too.
+- When a choice has no exact answer ("very hard" on a day with nothing very hard), say that this is the closest, and link to everything that day.
 - The look follows `studio-design.md`: an app also needs an idea, real photos and its own type. Platform habits win for back, tabs, sheets and permission windows.
 
 ## 8. Stores
