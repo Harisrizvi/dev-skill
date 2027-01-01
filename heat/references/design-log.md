@@ -24,6 +24,9 @@ Read this before starting any design, and add to it after. **Never repeat a desi
 | 2026-12-31 | Travel marketplace, second try, direction 1 (made up) | You are invited. Every listing is an invitation in the host's own words, with a letter; a wide lake photo with the headline under it, then a search bar | Light wide serif with a plain sans. White, deep green, a little brass | Not chosen |
 | 2026-12-31 | Travel marketplace, second try, direction 2 (made up) | The right month. Twelve months under the photo change the picture, headline, accent and list; one chart shows the season of everything | One firm sans. Ink navy, white, one accent for each month | **Chosen**, built on every page, waiting for an opinion |
 | 2026-12-31 | Travel marketplace, second try, direction 3 (made up) | How long have you got? Two hours, half a day, a day or a night, answered at once; "a day" gives full days with road and meals checked | One friendly sans, soft corners. Turquoise photo, teal, white | Not chosen |
+| 2027-01-01 | Booking app for a training and bathing club, direction 1 (made up) | Rooms. The app is the building: swipe from the pool to the heat to the iron room, each a full-screen photo with its next times; it opens in the room of your next booking | Flared Roman capitals and a round sans. Blue-black, bone buttons, warm light from the photos | Shown, waiting for a choice |
+| 2027-01-01 | The same app, direction 2 (made up) | The body. "Today I feel stiff": one giant word, five choices, one answer with a photo and a button; afterwards one word about how it went | Light old-style serif with a plain sans. White, aubergine, a little rose | Shown, waiting for a choice |
+| 2027-01-01 | The same app, direction 3 (made up) | The week. Effort goes up and rest goes down from one line; pull an empty day up or down and the matching sessions appear; a headline says what the week lacks | One wide firm sans. White, ink, one strong blue | Shown, waiting for a choice |
 
 ## Rejected before showing
 
@@ -114,3 +117,11 @@ From putting a new look on a marketplace that already worked:
 - Some fonts make a comma as wide as a digit when `tabular-nums` is on, and "Rs 4 , 800" looks broken. Look at a price in large type before using it.
 - Keep one left edge on every page. A narrower page centred under a full-width menu looks like another site.
 - The checkout gets the quiet footer: no slogan and no extra buttons beside the payment.
+
+From the three booking app directions:
+
+- A day that changes its light from morning to night was the first idea. It was already in this list twice (the perfume, the twelve months), so it was dropped before drawing. Read the list first.
+- A strip of the next room showing at the edge: it looked like a fault. The wall between rooms now shows only while moving.
+- A giant word sized to fill the width: the dot of the "i" ran into the line above. Test the words with tall letters, not only the longest one.
+- Small white words on the pool and studio photos measured 2.4 to 1 and looked fine. Every photo that can appear there has to be measured, not only the one in the picture.
+- One set of rules and one set of tests under three different interfaces: the comparison is about design only, and the chosen one starts with working parts.
