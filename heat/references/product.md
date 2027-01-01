@@ -25,7 +25,7 @@ These are the parts people forget. Add only what the project calls for.
 | Online store | Stock reservation, separate payment, delivery and return states, taxes, refunds, price history, EU withdrawal function, matching product feeds |
 | SaaS or web app | Tenant isolation, roles, audit log, failed payments, cancellation, data export, account deletion, onboarding |
 | Marketplace | Seller checks, payouts, who covers refunds and negative balances, disputes, moderation with appeals |
-| Mobile app | Account deletion, privacy labels, permission wording, offline state, old versions still in use, store testing time, age rating |
+| Mobile app (see `apps.md`) | Account deletion, privacy labels, permission wording, offline state, old versions still in use, store testing time, age rating |
 | Booking | Time zones, clock changes, slot holds, double-booking prevention, deposits, cancellation cutoff |
 | Publishing or media | Editorial workflow, rights, moderation, corrections, archive, search |
 | Internal tool | Permissions, audit trail, bulk actions, imports and exports, training |

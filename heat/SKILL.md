@@ -55,6 +55,7 @@ The rules in this file are the short version. Before starting, read the guides t
 | Choosing a look, colours, a dashboard or staff screen, or a design that feels generic | `references/design-quality.md` |
 | **Anything that sells: shop, basket, checkout, cash on delivery, orders, returns** | `references/shop.md` |
 | **Many sellers on one site, or places on a date: tours, classes, hosts, split payments, payouts** | `references/marketplace.md`, with `shop.md` for payment |
+| **Phone apps: booking, gym, health, plans, reminders, offline use** | `references/apps.md` |
 | Ads, analytics, A/B tests, email sending, subscriptions, marketplaces, bookings, app stores | `references/growth-commerce.md` |
 | A chatbot, AI feature or agent, or safe use of AI for coding | `references/ai-features.md` |
 | Writing or editing any words | `references/writing.md` |
@@ -144,6 +145,7 @@ Write our own versions of these. Do not copy pen code or artwork.
 - Prefer native navigation, tabs, sheets and menus over rebuilding them.
 - Use Reanimated and Gesture Handler so motion stays off the JavaScript thread.
 - Tab switches should not slide.
+- Nothing looks booked, cancelled or paid until the server says so. Own notes save on the phone first. Offline, reminders, door codes, health data: `references/apps.md`.
 - Judge smoothness on a release build, on the slowest supported phone.
 - Before store submission: a working demo account, a live back end, and a privacy form that matches what the app really does.
 
