@@ -82,6 +82,9 @@ A full demo with fifteen experiences, a host's page and an owner's page. These f
 - **Words about light must match the clock.** The page said "the sky goes orange" at a time when the sun had been down for an hour. Work out sunset for the place and date and compare each sentence with it.
 - A day plan needs four checks, each with the numbers shown: overlap, time on the road against time free, a meal, and a big climb in height. Say that road times are estimates.
 - On a phone, fold the filters into one line and put results first. Sentence search does most of the work.
+- **Seasons belong to the seller.** Ask for the good months in the seller's form, refuse dates outside them, and let a buyer choose the month first. Load the next weeks with the page and fetch other months only when asked, or the first visit becomes slow.
+- A link to a date months away must still work after a reload. The page has not loaded that date yet, so fetch it before saying it does not exist.
+- Write long waits as hours: "you have 3 hours 30 minutes", not "you have 210".
 - Compare at 320 px wide with four items, and with the longest name.
 - A seller can never pass a name to the server. It comes from the sign-in, whatever the page sends.
 - Test two real browsers pressing "book" on the last place at the same moment, not only twenty calls to the function.
