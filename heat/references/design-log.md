@@ -21,9 +21,9 @@ Read this before starting any design, and add to it after. **Never repeat a desi
 | 2026-12-31 | Travel marketplace, direction 1 (made up) | Height. The page climbs from the sea to 4,100 metres; full-screen photos change through haze, and the list is a skyline of photo columns, each as tall as its place | Very narrow heavy sans, thin giant numbers. Photo colour, pale sky, one mustard yellow | Chosen, built in full, then **rejected**: "the design and colors are not professional its not a complete site" |
 | 2026-12-31 | Travel marketplace, direction 2 (made up) | Hands. "What would you like to do with your hands?" and six giant verbs beside real hands at work; the price is a photo of loom threads divided between the people it goes to | Soft blackletter-like serif. Madder red, indigo, cool white | Not chosen |
 | 2026-12-31 | Travel marketplace, direction 3 (made up) | Loudness. One sentence is the search, and a slider makes the whole page quieter or louder; each photo is cut into the sound of its hours | One sans from thin and narrow to heavy and wide. Fog, night blue, ember brown | Not chosen |
-| 2026-12-31 | Travel marketplace, second try, direction 1 (made up) | You are invited. Every listing is an invitation in the host's own words, with a letter; a wide lake photo with the headline under it, then a search bar | Light wide serif with a plain sans. White, deep green, a little brass | Shown, waiting for a choice |
-| 2026-12-31 | Travel marketplace, second try, direction 2 (made up) | The right month. Twelve months under the photo change the picture, headline, accent and list; one chart shows the season of everything | One firm sans. Ink navy, white, one accent for each month | Shown, waiting for a choice |
-| 2026-12-31 | Travel marketplace, second try, direction 3 (made up) | How long have you got? Two hours, half a day, a day or a night, answered at once; "a day" gives full days with road and meals checked | One friendly sans, soft corners. Turquoise photo, teal, white | Shown, waiting for a choice |
+| 2026-12-31 | Travel marketplace, second try, direction 1 (made up) | You are invited. Every listing is an invitation in the host's own words, with a letter; a wide lake photo with the headline under it, then a search bar | Light wide serif with a plain sans. White, deep green, a little brass | Not chosen |
+| 2026-12-31 | Travel marketplace, second try, direction 2 (made up) | The right month. Twelve months under the photo change the picture, headline, accent and list; one chart shows the season of everything | One firm sans. Ink navy, white, one accent for each month | **Chosen**, built on every page, waiting for an opinion |
+| 2026-12-31 | Travel marketplace, second try, direction 3 (made up) | How long have you got? Two hours, half a day, a day or a night, answered at once; "a day" gives full days with road and meals checked | One friendly sans, soft corners. Turquoise photo, teal, white | Not chosen |
 
 ## Rejected before showing
 
@@ -105,3 +105,12 @@ From the rejected marketplace and its three replacements:
 - Nonsense in the search still said "These fit". When nothing was understood, say so and show an example.
 - Two bars fixed to the bottom of a phone, compare and book: one hid the other. Only one at a time, and on a page with a price the booking bar wins.
 - Columns of a comparison table grew with their text, so the photos had different sizes. Fix the column widths.
+
+From putting a new look on a marketplace that already worked:
+
+- Keep the rules and the tests, replace every page. The tests of the rules needed almost no change; the tests that click through pages needed new words and buttons. Plan for both.
+- An idea must be true in the data. "The right month" was only a picture until each experience had its good months, real dates existed for the whole year, and a seller could not add a date outside them. Test it by booking in a month that is not the current one.
+- The sketch shows six screens and the site has thirty. Photograph every page, staff pages too, before polishing any of them: most faults were on pages nobody had drawn.
+- Some fonts make a comma as wide as a digit when `tabular-nums` is on, and "Rs 4 , 800" looks broken. Look at a price in large type before using it.
+- Keep one left edge on every page. A narrower page centred under a full-width menu looks like another site.
+- The checkout gets the quiet footer: no slogan and no extra buttons beside the payment.
