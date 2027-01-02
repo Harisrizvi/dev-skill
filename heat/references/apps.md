@@ -31,6 +31,11 @@ Say this choice and its yearly cost in plain words before building. Do not make 
 - Send when the app opens, when it comes to the front and when the signal returns. Background work is a bonus: the system decides if and when. In web apps, background sync is missing from some main browsers.
 - Web apps: ask for lasting storage (`navigator.storage.persist()`) after the person saves something, and still treat the server as the real copy. Safari deletes a site's data after seven days of use without a visit; an app on the home screen keeps its own count. Each installed copy has its own storage, so it starts signed out.
 
+- **Press again must mean the same booking.** Make the booking's number when the person decides, and keep it until the server answers. If the answer gets lost, the second press finds the first booking instead of making another.
+- **An old answer can arrive last.** A refresh sent before the booking may come back after it, and the new booking vanishes from the screen. The server notes the time before it reads, and the phone ignores an answer older than the one it has.
+- Redraw by comparing with what is **on the screen**, not with the data before this refresh: two refreshes at once otherwise leave the old screen standing. Never redraw under someone who is typing.
+- **Web app, opening without a network:** keep the page, script, styles and fonts in one cache per version, and photos in another that survives updates. Fetch the photos once in the quiet after opening. Never cache the server's answers there. A new version waits until the app is closed; if the server says this version is too old, it takes over at once.
+
 ## 3. Two phones, two people
 
 - **Do not let the phone's clock decide who wins.** One phone with the wrong date beats every later change. Keep a version number on the server: an edit says which version it started from, and if that is old, the person sees both and picks. Most things are better as new lines (a log) than as one line that is changed.
@@ -55,14 +60,16 @@ Say this choice and its yearly cost in plain words before building. Do not make 
 - **A locked phone is read by everyone.** No treatment, doctor, diagnosis or weight: "You have a booking at 18:00". Apple's review rules say the same. Let people choose to show more.
 - Separate switches for reminders, changes and offers. Offers are off until asked for. On Android make a channel for each, since its sound and importance cannot be changed by the app later.
 - One message for one thing. Tapping it opens that booking, also when the app was closed.
+- **Offer "Add to my calendar" too.** A calendar file with an alarm works without permission, without a signal and on every phone. Its title is as quiet as a message ("Booking at 18:30"). Say that it does not change by itself when the booking moves.
 - Web messages on iPhone: only for an app on the home screen, only after a tap, and each must show something, or Safari takes the permission away.
 
 ## 5. Plans and the door
 
 - Keep a **list of credit movements** (bought, used, returned, expired), not one number. The balance is their sum, and every argument at the desk can be answered. Using the last credit and taking the place happen in one transaction.
 - Returning a credit is allowed once per booking, whoever cancels and however many phones they use.
+- **Waiting list:** while cancelling is still free, the first in line gets the place, pays one credit and is told. After that, tell everyone who waits and let the first to press have it: nobody should pay for a place they can no longer leave.
 - Decide and write on the screen: when a pass ends (end of day, in the gym's zone), whether a freeze moves that date, what happens to bookings after the end date, and what a late cancel or no-show costs.
-- **The code at the door:** a fixed code or picture can be sent to a friend. Make a code from a secret on the phone and the time, changing every 30 seconds. The door accepts the current and the previous one, **once each**, and this works without a signal on the phone. Turn the brightness up. A phone with a wrong clock fails, so staff need a name search too.
+- **The code at the door:** a fixed code or picture can be sent to a friend. Make a code from a secret on the phone and the time, changing every 30 seconds. The door accepts the current and the previous one, **once each**, and this works without a signal on the phone. Turn the brightness up. A phone with a wrong clock fails, so staff need a name search too. If the code is typed, six digits do not say whose they are: compare them only with the people booked in the next 45 minutes, and refuse if none or two match.
 - How it must be paid depends on what it is. A gym visit, a class in a room or a treatment is used outside the app, so Apple wants a card or Apple Pay, not its own purchase system. Live lessons for a group inside the app and recorded classes do need its system in most countries. One to one may use either. Look it up for each country (`laws-and-dates.md`).
 
 ## 6. Health data
@@ -89,6 +96,8 @@ Not legal advice. Anything that diagnoses, doses or measures needs a specialist 
 - The main button sits low, near the thumb, above the system bar. Sheets close by dragging and by a button. Android's back gesture closes the top layer first.
 - Text grows with the phone's own setting up to 200% without cutting times and prices. Every control has a name and is at least 44 pt (iPhone) or 48 dp (Android).
 - **Large text breaks small things first.** At 200%, label columns and time columns need a width in `rem`, not in pixels; a long title needs a limit from the screen width (`min(2.9rem, 13.5vw)`); rows with a time, a name and a state must wrap. Otherwise "Thursday" breaks in the middle of the word.
+- **Words over photos: measure on the smallest phone as well.** On a short screen the title moves up into the bright part of the photo, and a shade made for a tall phone misses it. One booking screen had 6:1 at 844 high and 1.3:1 at 568.
+- The line about the home screen on iPhone must say that the new icon starts signed out.
 - Dragging on a chart or a dial: start one drag exactly on every line and label drawn over it, because decoration on top swallows the press. Keep room under it for the longest list; when the list gets shorter the page can move under the finger. Give it arrow keys too.
 - When a choice has no exact answer ("very hard" on a day with nothing very hard), say that this is the closest, and link to everything that day.
 - The look follows `studio-design.md`: an app also needs an idea, real photos and its own type. Platform habits win for back, tabs, sheets and permission windows.
@@ -122,7 +131,7 @@ Try each one on a real phone, on a release build. Write down which were only tri
 13. Update from the previous version with unsent items on the phone.
 14. The largest text size, the smallest phone, and a screen reader for one whole booking.
 
-Items 1 to 11 were run with simulated phones on PostgreSQL, except the restart in 3 and the other zone in 4. None was run on a real phone.
+Items 1 to 11 were run with simulated phones on PostgreSQL, except the restart in 3 and the other zone in 4. Then a whole made-up club app was built: items 1, 5, 7, 9, 10 and 11 again in Chromium or against its server, plus opening with no network at all. None was run on a real phone.
 
 ## 10. Sources
 
